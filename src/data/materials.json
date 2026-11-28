@@ -1954,7 +1954,7 @@
     "image": "/images/materials/frost-etched-warrant.png",
     "sortRank": 10638,
     "order": 181,
-    "family": "Fatui Oprichniki Materials"
+    "family": "Fatui Oprichnik Materials"
   },
   {
     "id": "immaculate-warrant",
@@ -1965,7 +1965,7 @@
     "image": "/images/materials/immaculate-warrant.png",
     "sortRank": 10638,
     "order": 182,
-    "family": "Fatui Oprichniki Materials"
+    "family": "Fatui Oprichnik Materials"
   },
   {
     "id": "tattered-warrant",
@@ -1976,7 +1976,7 @@
     "image": "/images/materials/tattered-warrant.png",
     "sortRank": 10638,
     "order": 183,
-    "family": "Fatui Oprichniki Materials"
+    "family": "Fatui Oprichnik Materials"
   },
   {
     "id": "ethereal-crystalscale-stone",
