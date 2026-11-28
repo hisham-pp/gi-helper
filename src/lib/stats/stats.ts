@@ -4,6 +4,7 @@
  * type; no images or results). Scans of the "Try a sample" files don't count.
  * Server side: scan-stats-server.ts and /api/stats/scans.
  */
+import { incrementUserScanCount } from "@/lib/feedback/prompt";
 
 /** Same list as the stats_private.scan_totals check. */
 export const SCANNERS = ["screenshot", "video", "ai"] as const;
@@ -65,6 +66,7 @@ export function isSampleScan(files: readonly File[]): boolean {
  */
 export function recordScan(scanner: ScannerKind, files: readonly File[]): void {
   if (isSampleScan(files)) return;
+  incrementUserScanCount();
   fetch("/api/stats/scans", {
     method: "POST",
     headers: { "Content-Type": "application/json" },

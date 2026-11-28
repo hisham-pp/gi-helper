@@ -7,7 +7,11 @@ import { Backpack, Download, FileUp, Flower2, PackageCheck, Swords, Users } from
 import { toast } from "sonner";
 import { LazySendFeedbackModal, preloadSendFeedbackModal } from "@/components/feedback/lazy-modals";
 import { PillNav, type PillNavItem } from "@/components/layout/PillNav";
-import { markFeedbackAsked, shouldAskForFeedback } from "@/lib/feedback/prompt";
+import {
+  markFeedbackAsked,
+  shouldAskForFeedback,
+  shouldOfferScanFeedback,
+} from "@/lib/feedback/prompt";
 import { downloadGOOD } from "@gi/good";
 import type { ImportSummary } from "@gi/good";
 import { useGOODInventory } from "@gi/good";
@@ -53,6 +57,18 @@ export function InventoryShell({ children }: { children: React.ReactNode }) {
   const tabsRowRef = useRef<HTMLDivElement>(null);
 
   const currentTab = TABS.find((t) => pathname === TAB_ITEMS[t].href);
+
+  // Offer quick feedback once the user has completed at least 3 scans
+  useEffect(() => {
+    if (!shouldOfferScanFeedback()) return;
+    markFeedbackAsked();
+    preloadSendFeedbackModal();
+    toast.message("Enjoying GI Helper?", {
+      description: "You've completed 3 scans! Quick feedback helps improve the scanner.",
+      action: { label: "Give feedback", onClick: () => setFeedbackOpen(true) },
+      duration: 12000,
+    });
+  }, [pathname]);
 
   // On phones the links scroll sideways: keep the current one in view
   useEffect(() => {

@@ -1,6 +1,6 @@
 {
   "name": "genshin-material-tracker",
-  "version": "0.0.51",
+  "version": "0.0.52",
   "license": "MIT",
   "private": true,
   "packageManager": "pnpm@10.17.1",
@@ -37,6 +37,7 @@
     "@gi/image-scanner": "workspace:*",
     "@gi/scanner": "workspace:*",
     "@gi/video-scanner": "workspace:*",
+    "@number-flow/react": "^0.6.2",
     "@supabase/realtime-js": "^2.117.3",
     "@tesseract.js-data/chi_sim": "1.0.0",
     "@tesseract.js-data/eng": "1.0.0",
