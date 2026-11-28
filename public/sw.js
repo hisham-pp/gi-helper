@@ -10,7 +10,7 @@
  * - Web Share Target: receiving shared screenshot images directly into the scanner
  */
 
-const VERSION = "v0.0.52";
+const VERSION = "v0.0.53";
 const CACHE_STATIC = `gi-helper-static-${VERSION}`;
 const CACHE_DATA = `gi-helper-data-${VERSION}`;
 const CACHE_OCR = `gi-helper-ocr-${VERSION}`;
@@ -301,10 +301,18 @@ self.addEventListener("fetch", (event) => {
   }
 
   // 4. Static Game Assets & Next.js Bundles (/_next/static/*, /icons/*, /images/*, /manifest.webmanifest)
+  // Unhashed /_next/static/ chunks (e.g. `next dev`) use networkFirst so edits aren't masked by SW cache;
+  // content-hashed production bundles and static assets use cacheFirst.
+  if (url.origin === location.origin && url.pathname.startsWith("/_next/static/")) {
+    const isHashedBundle = /-[0-9a-f]{8,}\./i.test(url.pathname) || url.searchParams.has("v");
+    event.respondWith(
+      isHashedBundle ? cacheFirst(request, CACHE_STATIC) : networkFirst(request, CACHE_STATIC),
+    );
+    return;
+  }
   if (
     url.origin === location.origin &&
-    (url.pathname.startsWith("/_next/static/") ||
-      url.pathname.startsWith("/icons/") ||
+    (url.pathname.startsWith("/icons/") ||
       url.pathname.startsWith("/images/") ||
       url.pathname === "/manifest.webmanifest")
   ) {

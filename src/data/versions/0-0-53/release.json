@@ -1,0 +1,23 @@
+{
+  "title": "Location-Aware Seasonal Backdrops & Ambient Weather",
+  "date": "2026-11-28",
+  "summary": "Added automatic regional season detection without GPS permissions, Genshin Impact namecard backdrops matched to your location and season, seasonal particle effects, and a manual override in Settings.",
+  "changes": [
+    {
+      "type": "new",
+      "text": "Regional Season Detection: Resolves local climate seasons (spring, summer, monsoon, post-monsoon, autumn, winter) via /api/season using Vercel geolocation headers, public-IP ipwho.is fallback, and IANA timezone hints without requesting GPS access."
+    },
+    {
+      "type": "new",
+      "text": "Location-Aware Genshin Backdrops & Weather Effects: Dynamically switches background artwork across 10 official Genshin Impact namecard backdrops with falling snow, 3D-tumbling autumn maple leaves, spring sakura petals, sunlit summer motes, and directional monsoon rain."
+    },
+    {
+      "type": "new",
+      "text": "Manual Seasonal Theme Override: Added an Appearance → Seasonal Theme selector in Settings (shared across desktop modal and /settings) to lock any season or follow regional auto-detection."
+    },
+    {
+      "type": "improved",
+      "text": "Viewport-Aware Dropdown Placement & Dev Service Worker Hygiene: Flips PillDropdown upward when space below is tight and disables cache-first Service Worker registration in next dev so local updates reflect immediately."
+    }
+  ]
+}

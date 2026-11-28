@@ -286,15 +286,16 @@ body::before {
   width: 120%;
   height: 120%;
   z-index: -2;
-  /* WebP copy of bg.png (29 KB instead of 516 KB; it's blurred anyway) */
-  background-image: url("/images/bg.webp");
+  /* WebP copy of bg.png (29 KB instead of 516 KB; it's blurred anyway);
+     overridden dynamically by BackgroundEffects via --season-bg-image */
+  background-image: var(--season-bg-image, url("/images/bg.webp"));
   background-size: cover;
   background-position: center;
   animation: pan-bg 60s ease-in-out infinite;
   will-change: transform;
   /* Blur the edges, scale it slightly to avoid white borders */
-  filter: blur(8px) saturate(1.2);
-  opacity: 0.6;
+  filter: blur(6px) saturate(1.25);
+  opacity: 0.72;
 }
 
 /* Hidden under a modal's blur, or while scrolling (see BackgroundEffects), or

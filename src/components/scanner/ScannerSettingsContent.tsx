@@ -14,6 +14,8 @@ import {
   Loader2,
   AlertCircle,
   ArrowLeft,
+  CloudSun,
+  RefreshCw,
 } from "lucide-react";
 import {
   useScannerSettings,
@@ -30,6 +32,13 @@ import { toast } from "sonner";
 import { GlassInput } from "@/components/ui/GlassInput";
 import { PillDropdown } from "@/components/ui/PillDropdown";
 import { triggerHaptic } from "@/lib/haptics";
+import {
+  SEASONS,
+  SEASON_METADATA,
+  resolveSeasonVisuals,
+  useSeason,
+  type SeasonOverride,
+} from "@/lib/season";
 
 export interface ScannerSettingsContentProps {
   onClose?: () => void;
@@ -48,6 +57,11 @@ export function ScannerSettingsContent({
 }: ScannerSettingsContentProps) {
   const router = useRouter();
   const { settings, updateSetting, mounted } = useScannerSettings();
+  const seasonState = useSeason();
+  const activeSeasonVisuals = resolveSeasonVisuals(
+    seasonState.season,
+    seasonState.climateProfile,
+  );
   const [internalServerEnv, setInternalServerEnv] = useState<
     Record<string, ServerEnvProviderInfo>
   >(serverEnvProp || DEFAULT_SERVER_ENV_PROVIDERS);
@@ -582,6 +596,93 @@ export function ScannerSettingsContent({
                 }`}
               />
             </button>
+          </div>
+        </div>
+
+        {/* Appearance & Seasonal Theme */}
+        <div className="space-y-3">
+          <h4 className="text-xs font-bold uppercase tracking-wider text-white/70">
+            Appearance
+          </h4>
+
+          <div className="glass-card space-y-3 rounded-3xl p-4">
+            <div className="flex items-start justify-between gap-4">
+              <div className="flex gap-3.5">
+                <div className="glass-chip mt-0.5 h-8 w-8 shrink-0 justify-center rounded-lg text-cyan-300">
+                  <CloudSun className="h-4 w-4" />
+                </div>
+                <div className="space-y-0.5">
+                  <span className="block text-sm font-semibold text-white drop-shadow-sm">
+                    Seasonal Theme
+                  </span>
+                  <p className="text-xs leading-relaxed text-white/70">
+                    {seasonState.isAuto ? (
+                      <>
+                        Auto-detected:{" "}
+                        <span className="font-semibold text-white">
+                          {SEASON_METADATA[seasonState.detectedSeason].label}
+                        </span>
+                        {" · "}
+                        {[
+                          seasonState.location.city,
+                          seasonState.location.region,
+                          seasonState.location.countryCode,
+                        ]
+                          .filter(Boolean)
+                          .join(", ") || seasonState.climateLabel}
+                      </>
+                    ) : (
+                      <>
+                        Manual override:{" "}
+                        <span className="font-semibold text-white">
+                          {SEASON_METADATA[seasonState.season].label}
+                        </span>
+                        {" · "}
+                        {activeSeasonVisuals.backdropName}
+                      </>
+                    )}
+                  </p>
+                </div>
+              </div>
+
+              {seasonState.isAuto && (
+                <button
+                  type="button"
+                  disabled={seasonState.loading}
+                  onClick={() => {
+                    triggerHaptic("selection");
+                    void seasonState.refresh();
+                  }}
+                  title="Refresh detected region & season"
+                  aria-label="Refresh detected region and season"
+                  className="glass-chip h-8 w-8 shrink-0 justify-center rounded-xl text-white/70 transition-colors hover:text-white disabled:opacity-50"
+                >
+                  <RefreshCw
+                    className={`h-3.5 w-3.5 ${seasonState.loading ? "animate-spin" : ""}`}
+                  />
+                </button>
+              )}
+            </div>
+
+            <PillDropdown<SeasonOverride>
+              block
+              triggerRadius="rounded-xl"
+              value={seasonState.override}
+              onChange={(next) => {
+                triggerHaptic("selection");
+                seasonState.setOverride(next);
+              }}
+              options={[
+                {
+                  value: "auto",
+                  label: `Auto (Detected: ${SEASON_METADATA[seasonState.detectedSeason].label})`,
+                },
+                ...SEASONS.map((s) => ({
+                  value: s,
+                  label: SEASON_METADATA[s].label,
+                })),
+              ]}
+            />
           </div>
         </div>
       </div>
