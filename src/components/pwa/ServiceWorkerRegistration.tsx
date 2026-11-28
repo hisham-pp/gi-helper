@@ -20,6 +20,29 @@ export function ServiceWorkerRegistration() {
       return;
     }
 
+    // Never run the offline cache-first Service Worker in `next dev`, where
+    // unhashed chunks like `/_next/static/chunks/app/layout.js` would otherwise
+    // stay pinned across edits; also clean up any previously installed dev SW.
+    if (process.env.NODE_ENV === "development") {
+      navigator.serviceWorker
+        .getRegistrations()
+        .then((regs) => Promise.all(regs.map((r) => r.unregister())))
+        .catch(() => {});
+      if ("caches" in window) {
+        caches
+          .keys()
+          .then((keys) =>
+            Promise.all(
+              keys
+                .filter((k) => k.startsWith("gi-helper-"))
+                .map((k) => caches.delete(k)),
+            ),
+          )
+          .catch(() => {});
+      }
+      return;
+    }
+
     // 1. Register the Service Worker
     navigator.serviceWorker
       .register("/sw.js", { scope: "/" })

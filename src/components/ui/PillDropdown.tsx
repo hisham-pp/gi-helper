@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { ChevronDown } from "lucide-react";
 import { usePrefersReducedMotion, useWiggleOnChange } from "@/lib/hooks";
@@ -55,42 +55,60 @@ export function PillDropdown<T extends string = string>({
   const [panelStyle, setPanelStyle] = useState<React.CSSProperties>({});
   const triggerRef = useRef<HTMLButtonElement>(null);
   const wrapperRef = useRef<HTMLDivElement>(null);
+  const panelRef = useRef<HTMLDivElement>(null);
 
   // The pill squashes when its value changes (picked here or reset elsewhere)
   useWiggleOnChange(triggerRef, value, usePrefersReducedMotion(), "control");
 
-  // Position the portal panel below the trigger on open
-  useEffect(() => {
-    if (!open || !triggerRef.current) return;
+  const updatePosition = useCallback(() => {
+    if (!triggerRef.current) return;
     const rect = triggerRef.current.getBoundingClientRect();
+    const gap = 8;
+    const margin = 12;
+    const maxAllowed = 288; // matches max-h-72
+    const spaceBelow = Math.max(0, window.innerHeight - rect.bottom - gap - margin);
+    const spaceAbove = Math.max(0, rect.top - gap - margin);
+    const measuredHeight = panelRef.current?.scrollHeight ?? maxAllowed;
+    const desiredHeight = Math.min(maxAllowed, measuredHeight);
+    const openUpward = spaceBelow < desiredHeight && spaceAbove > spaceBelow;
+    const maxHeight = Math.max(120, Math.min(maxAllowed, openUpward ? spaceAbove : spaceBelow));
+
+    const panelWidth = panelRef.current?.offsetWidth ?? rect.width;
+    const left = block
+      ? rect.left
+      : Math.max(margin, Math.min(rect.left, window.innerWidth - panelWidth - margin));
+
     setPanelStyle({
       position: "fixed",
-      top: rect.bottom + 8,
-      left: rect.left,
+      left,
+      maxHeight,
+      ...(openUpward
+        ? { bottom: window.innerHeight - rect.top + gap, top: "auto" }
+        : { top: rect.bottom + gap, bottom: "auto" }),
       ...(block ? { width: rect.width } : {}),
     });
-  }, [open, block]);
+  }, [block]);
 
-  // Reposition on scroll/resize while open
+  // Position the portal panel above or below the trigger based on viewport space
+  useLayoutEffect(() => {
+    if (!open) return;
+    updatePosition();
+  }, [open, updatePosition, options.length]);
+
+  // Reposition on ancestor scroll/resize while open
   useEffect(() => {
     if (!open) return;
-    const update = () => {
-      if (!triggerRef.current) return;
-      const rect = triggerRef.current.getBoundingClientRect();
-      setPanelStyle({
-        position: "fixed",
-        top: rect.bottom + 8,
-        left: rect.left,
-        ...(block ? { width: rect.width } : {}),
-      });
+    const handleScroll = (e: Event) => {
+      if (panelRef.current?.contains(e.target as Node)) return;
+      updatePosition();
     };
-    window.addEventListener("scroll", update, true);
-    window.addEventListener("resize", update);
+    window.addEventListener("scroll", handleScroll, true);
+    window.addEventListener("resize", updatePosition);
     return () => {
-      window.removeEventListener("scroll", update, true);
-      window.removeEventListener("resize", update);
+      window.removeEventListener("scroll", handleScroll, true);
+      window.removeEventListener("resize", updatePosition);
     };
-  }, [open, block]);
+  }, [open, updatePosition]);
 
   // Close on outside click
   useEffect(() => {
@@ -127,10 +145,11 @@ export function PillDropdown<T extends string = string>({
     open && typeof document !== "undefined"
       ? createPortal(
           <div
+            ref={panelRef}
             id="pill-dropdown-portal"
             role="listbox"
             style={panelStyle}
-            className={`glass-card glass-card--raised flex max-h-72 min-w-max flex-col gap-1 overflow-y-auto p-1.5 ${panelRadius} ${panelZIndex}`}
+            className={`glass-card glass-card--raised flex min-w-max flex-col gap-1 overflow-y-auto p-1.5 ${panelRadius} ${panelZIndex}`}
           >
             {options.map((opt) => (
               <button

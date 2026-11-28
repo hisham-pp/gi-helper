@@ -1,8 +1,23 @@
 "use client";
 
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useMemo, useState } from "react";
+import { useTheme } from "next-themes";
+import Snowfall from "react-snowfall";
+import { usePrefersReducedMotion } from "@/lib/hooks";
+import {
+  getSeasonParticleImages,
+  resolveSeasonVisuals,
+  useSeason,
+} from "@/lib/season";
+import { RainOverlay } from "./RainOverlay";
 
 export function BackgroundEffects() {
+  const { season, climateProfile, mounted } = useSeason();
+  const { resolvedTheme } = useTheme();
+  const activeTheme = resolvedTheme === "light" ? "light" : "dark";
+  const reducedMotion = usePrefersReducedMotion();
+  const [isMobile, setIsMobile] = useState(false);
+  const [modalOpen, setModalOpen] = useState(false);
   const [particles, setParticles] = useState<
     Array<{
       id: number;
@@ -16,25 +31,65 @@ export function BackgroundEffects() {
     }>
   >([]);
 
-  useEffect(() => {
-    // No floating motes for people who turned motion off
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    // Every mote moves behind the glass, which re-blurs whatever moves under
-    // it each frame: fewer motes, and fewer still on phones
-    const count = window.matchMedia("(max-width: 640px)").matches ? 14 : 28;
+  const visuals = useMemo(
+    () => resolveSeasonVisuals(season, climateProfile),
+    [season, climateProfile],
+  );
 
-    // Generate magical, ethereal floating motes
+  const particleImages = useMemo(
+    () => getSeasonParticleImages(visuals.particleMode, visuals.id, activeTheme),
+    [visuals.particleMode, visuals.id, activeTheme],
+  );
+
+  // Track mobile viewport width so glass blur stays smooth on phones
+  useEffect(() => {
+    const mq = window.matchMedia("(max-width: 640px)");
+    setIsMobile(mq.matches);
+    const handleChange = () => setIsMobile(mq.matches);
+    mq.addEventListener("change", handleChange);
+    return () => mq.removeEventListener("change", handleChange);
+  }, []);
+
+  // Pause Snowfall canvas drawing while a modal's blurred backdrop covers the screen
+  useEffect(() => {
+    const root = document.documentElement;
+    setModalOpen(root.hasAttribute("data-modal-open"));
+    const observer = new MutationObserver(() => {
+      setModalOpen(root.hasAttribute("data-modal-open"));
+    });
+    observer.observe(root, { attributes: true, attributeFilter: ["data-modal-open"] });
+    return () => observer.disconnect();
+  }, []);
+
+  // Preload the seasonal/regional backdrop before swapping body::before's image
+  useEffect(() => {
+    if (!mounted) return;
+    const root = document.documentElement;
+    let cancelled = false;
+    const img = new Image();
+    img.onload = () => {
+      if (!cancelled) {
+        root.style.setProperty("--season-bg-image", `url("${visuals.backdropUrl}")`);
+      }
+    };
+    img.src = visuals.backdropUrl;
+    return () => {
+      cancelled = true;
+    };
+  }, [mounted, visuals.backdropUrl]);
+
+  // Ethereal floating motes tinted to the active season/region palette
+  useEffect(() => {
+    if (!mounted || reducedMotion) {
+      setParticles([]);
+      return;
+    }
+
+    // Fewer motes when Snowfall is also active, and fewer still on phones
+    const baseCount = visuals.particleMode === "motes" ? 28 : 14;
+    const count = isMobile ? Math.round(baseCount * 0.5) : baseCount;
+    const colors = visuals.moteColors;
     const newParticles = [];
-    const colors = [
-      "110, 247, 246", // Anemo Teal
-      "255, 215, 0", // Geo Gold
-      "255, 255, 255", // Pure White
-      "186, 120, 255", // Electro Purple
-      "165, 200, 59", // Dendro Green
-      "58, 203, 255", // Hydro Blue
-      "255, 110, 80", // Pyro Red/Orange
-      "153, 255, 255", // Cryo Ice
-    ];
 
     for (let i = 0; i < count; i++) {
       newParticles.push({
@@ -49,7 +104,7 @@ export function BackgroundEffects() {
       });
     }
     setParticles(newParticles);
-  }, []);
+  }, [mounted, reducedMotion, isMobile, visuals.moteColors, visuals.particleMode]);
 
   // While the page scrolls, the glass already has to re-blur what passes under
   // it: freezing the background (motes and pan) until scrolling stops keeps
@@ -72,6 +127,10 @@ export function BackgroundEffects() {
       root.removeAttribute("data-scrolling");
     };
   }, []);
+
+  const activeSnowfallCount = isMobile
+    ? Math.max(10, Math.round(visuals.particleCount * 0.5))
+    : visuals.particleCount;
 
   return (
     <>
@@ -105,7 +164,7 @@ export function BackgroundEffects() {
           animation-timing-function: ease-in-out;
           animation-iteration-count: infinite;
         }
-        /* Hidden behind an open modal's blurred backdrop: freezing the motes
+        /* Hidden under a modal's blurred backdrop: freezing the motes
            spares the GPU re-blurring the whole screen every frame. Same while
            scrolling (data-scrolling, set above). */
         html[data-modal-open] .anim-float-up,
@@ -121,6 +180,40 @@ export function BackgroundEffects() {
         className="pointer-events-none fixed inset-0 overflow-hidden"
         style={{ zIndex: 0 }}
       >
+        {/* Seasonal snow / leaf / petal / sunlit mote canvas via react-snowfall,
+            plus dedicated directional rain canvas for monsoon */}
+        {mounted && !reducedMotion && !modalOpen && visuals.particleCount > 0 && (
+          visuals.particleMode === "rain" ? (
+            <RainOverlay
+              key={`${visuals.id}-${activeTheme}`}
+              count={activeSnowfallCount}
+              theme={activeTheme}
+              speed={visuals.speed}
+              slant={visuals.wind[0]}
+            />
+          ) : (
+            <Snowfall
+              key={`${visuals.id}-${activeTheme}`}
+              snowflakeCount={activeSnowfallCount}
+              images={particleImages}
+              speed={visuals.speed}
+              wind={visuals.wind}
+              radius={visuals.radius}
+              rotationSpeed={visuals.rotationSpeed}
+              opacity={visuals.opacity}
+              enable3DRotation={visuals.enable3DRotation}
+              color={visuals.particleColor[activeTheme]}
+              style={{
+                position: "fixed",
+                inset: 0,
+                width: "100vw",
+                height: "100vh",
+                pointerEvents: "none",
+              }}
+            />
+          )
+        )}
+
         {/* Ethereal Floating Motes */}
         {particles.map((p) => (
           <div
@@ -147,10 +240,6 @@ export function BackgroundEffects() {
             />
           </div>
         ))}
-
-        {/* The full-screen light sweep that was here is gone: at ~1.5%
-            brightness it barely showed, but moving under every glass card it
-            made each one re-blur on every frame. */}
       </div>
     </>
   );
