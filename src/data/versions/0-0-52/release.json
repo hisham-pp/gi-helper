@@ -1,0 +1,19 @@
+{
+  "title": "Top-Bar Live Scan Counter & Scan Feedback Prompt",
+  "date": "2026-11-28",
+  "summary": "Added a minimal animated live scan counter in the top navigation bar powered by NumberFlow, unified live scan stats subscriptions, and introduced a 3-scan local feedback prompt.",
+  "changes": [
+    {
+      "type": "new",
+      "text": "Centered Top-Nav Scan Counter: Added a minimal inline scan counter in the site header using @number-flow/react for smooth digit animations while respecting prefers-reduced-motion."
+    },
+    {
+      "type": "new",
+      "text": "3-Scan Feedback Prompt: Tracks completed non-sample scans in localStorage and offers a non-intrusive feedback prompt on the inventory page after 3 scans, respecting existing feedback cooldowns."
+    },
+    {
+      "type": "improved",
+      "text": "Shared Live Scan Stats Store: Consolidated /api/stats/scans fetching, gi:scan-stats events, and Supabase Realtime updates into a single client subscription shared by the header and footer counters."
+    }
+  ]
+}

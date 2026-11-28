@@ -1,23 +1,12 @@
 "use client";
 
-import React, { useCallback, useEffect, useRef, useState } from "react";
+import React, { useEffect, useRef } from "react";
 import { usePathname } from "next/navigation";
 import { ScanLine } from "lucide-react";
-import {
-  SCAN_STATS_EVENT,
-  type ScanStats,
-  type ScanStatsLive,
-  type ScanStatsResponse,
-} from "@/lib/stats";
-import { subscribeToScanStats } from "@/lib/stats/live";
 import { usePrefersReducedMotion } from "@/lib/hooks";
+import { useScanStats } from "@/lib/stats/use-scan-stats";
 
 const NUMBER = new Intl.NumberFormat("en-US");
-
-/** Keeps the higher total, so a CDN copy a minute old can't undo a scan just recorded. */
-function newer(prev: ScanStats | null, next: ScanStats): ScanStats {
-  return prev && prev.total > next.total ? prev : next;
-}
 
 /**
  * "1,234 scans so far" in the footer of the home page (see lib/scan-stats).
@@ -28,42 +17,10 @@ function newer(prev: ScanStats | null, next: ScanStats): ScanStats {
  */
 export function ScanCounter() {
   const onHome = usePathname() === "/";
-  const [stats, setStats] = useState<ScanStats | null>(null);
-  const [live, setLive] = useState<ScanStatsLive | null>(null);
+  const { stats } = useScanStats(onHome);
   const numberRef = useRef<HTMLElement>(null);
   const shownTotalRef = useRef<number | null>(null);
   const reducedMotion = usePrefersReducedMotion();
-
-  const update = useCallback((next: ScanStats) => setStats((prev) => newer(prev, next)), []);
-
-  const refresh = useCallback(() => {
-    fetch("/api/stats/scans")
-      .then((res) => (res.ok ? (res.json() as Promise<ScanStatsResponse>) : null))
-      .then((body) => {
-        if (!body) return;
-        update(body);
-        const next = body.live;
-        // Same config: keep the object, so the live connection isn't reopened
-        if (next) setLive((prev) => (prev?.url === next.url && prev.key === next.key ? prev : next));
-      })
-      .catch(() => {});
-  }, [update]);
-
-  useEffect(() => {
-    const handleStats = (e: Event) => update((e as CustomEvent<ScanStats>).detail);
-    window.addEventListener(SCAN_STATS_EVENT, handleStats);
-    return () => window.removeEventListener(SCAN_STATS_EVENT, handleStats);
-  }, [update]);
-
-  useEffect(() => {
-    if (onHome) refresh();
-  }, [onHome, refresh]);
-
-  // Live updates only while the home page is open
-  useEffect(() => {
-    if (!onHome || !live) return;
-    return subscribeToScanStats(live, update, refresh);
-  }, [onHome, live, update, refresh]);
 
   // Pop the number when the total goes up after it's on screen
   const total = stats?.total ?? null;
