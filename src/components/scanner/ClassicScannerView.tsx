@@ -86,8 +86,9 @@ export function ClassicScannerView({
   ariaLabelledBy = "scanner-tab",
   onShareScreen,
 }: ClassicScannerViewProps) {
-  // The atlas loads once the page is idle, not during the first render
-  const client = useMaterialScanClient({ preload: "idle" });
+  // Load the 2.7 MB reference bank on scan intent (hover, focus, drop, or click)
+  // rather than on initial idle so first load stays lightweight.
+  const client = useMaterialScanClient({ preload: false });
   const { settings } = useScannerSettings();
 
   // Once a scan's materials are added, the app switches to the /inventory page
@@ -665,6 +666,8 @@ export function ClassicScannerView({
         shareScreenButtonText="Share Screen"
         onSelectThumbnail={(idx) => scanFiles[idx] && setActiveIndex(idx)}
         inputId="classic-screenshot-upload"
+        inputLabel="Upload inventory screenshots"
+        onIntent={() => client.preload()}
         icon={
           <Scan className="h-7 w-7 text-teal-300 drop-shadow-md sm:h-8 sm:w-8" />
         }

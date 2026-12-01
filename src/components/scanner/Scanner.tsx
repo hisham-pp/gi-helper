@@ -84,19 +84,10 @@ export function Scanner() {
     setVisited((prev) => (prev.has(activeTab) ? prev : new Set(prev).add(activeTab)));
   }, [activeTab]);
 
-  // Fetch the other tabs' code once the page is idle, so switching is instant
-  useEffect(() => {
-    const prefetch = () => {
-      loadVideoScanner().catch(() => {});
-      loadAiScanner().catch(() => {});
-    };
-    if ("requestIdleCallback" in window) {
-      const id = window.requestIdleCallback(prefetch, { timeout: 5000 });
-      return () => window.cancelIdleCallback(id);
-    }
-    const timer = setTimeout(prefetch, 2000);
-    return () => clearTimeout(timer);
-  }, []);
+  const handleTabIntent = (index: number) => {
+    if (index === 1) loadVideoScanner().catch(() => {});
+    else if (index === 2) loadAiScanner().catch(() => {});
+  };
 
   useEffect(() => {
     if (typeof window !== "undefined") {
@@ -121,10 +112,10 @@ export function Scanner() {
       {/* Header: mode-neutral Icon + Title & Description shared by all tabs */}
       <div className="space-y-1.5 text-center sm:space-y-2">
         {/* Icon flows inline so it stays beside the first word when the title wraps */}
-        <h1 className="text-balance text-xl font-bold tracking-tight text-white drop-shadow-[0_4px_14px_rgba(0,0,0,0.7)] sm:text-3xl md:text-4xl">
+        <h1 className="text-balance text-xl font-bold tracking-tight text-white dark:drop-shadow-[0_4px_14px_rgba(0,0,0,0.7)] sm:text-3xl md:text-4xl">
           Genshin Impact Inventory Scanner
         </h1>
-        <p className="mx-auto max-w-xl text-[11px] text-cyan-100/80 drop-shadow-[0_2px_4px_rgba(0,0,0,0.6)] sm:text-sm">
+        <p className="mx-auto max-w-xl text-[11px] text-cyan-100/95 dark:text-cyan-100/85 dark:drop-shadow-[0_2px_4px_rgba(0,0,0,0.6)] sm:text-sm">
           Free web-based inventory scanner &amp; Kamera alternative. Upload screenshots, screen recordings or share your screen directly to scan materials, weapons, artifacts and characters right in your browser.
         </p>
       </div>
@@ -135,6 +126,7 @@ export function Scanner() {
           tabs={SCANNER_TABS}
           activeIndex={activeTab}
           onTabChange={handleTabChange}
+          onTabIntent={handleTabIntent}
           ariaLabel="Scanner mode selection"
         />
       </div>

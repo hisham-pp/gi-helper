@@ -12,7 +12,8 @@ import {
   ArrowRight,
   Sparkles,
 } from "lucide-react";
-import { pageMetadata, SITE } from "@/lib/seo";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { breadcrumbJsonLd, pageMetadata, PUBLISHER_ORG, SITE } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
   title: "Genshin Inventory Scanner – Web-Based Online Kamera Alternative",
@@ -50,11 +51,9 @@ export default function GenshinInventoryScannerGuide() {
         description:
           "Complete guide to scanning your Genshin Impact inventory in the browser. Learn how to scan materials, weapons, artifacts, and characters across PC, Mac, and mobile.",
         url: `${SITE.url}/guides/genshin-inventory-scanner`,
-        author: {
-          "@type": "Organization",
-          name: "GI Helper",
-          url: SITE.url,
-        },
+        image: `${SITE.url}/opengraph-image`,
+        author: PUBLISHER_ORG,
+        publisher: PUBLISHER_ORG,
       },
       {
         "@type": "FAQPage",
@@ -67,16 +66,19 @@ export default function GenshinInventoryScannerGuide() {
           },
         })),
       },
+      breadcrumbJsonLd([
+        { name: "Home", path: "/" },
+        { name: "Guides", path: "/guides" },
+        { name: "Inventory Scanner", path: "/guides/genshin-inventory-scanner" },
+      ]),
     ],
   };
 
   return (
     <div className="flex w-full flex-1 flex-col items-center justify-start px-4 pb-12 pt-4 sm:px-6 md:px-8">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
-      />
-      <article className="w-full max-w-4xl space-y-10">
+      <JsonLd data={jsonLd} />
+      <main className="w-full max-w-4xl">
+        <article className="space-y-10">
         {/* Breadcrumb */}
         <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs text-white/50">
           <ShellLink href="/" className="hover:text-cyan-300">
@@ -123,9 +125,9 @@ export default function GenshinInventoryScannerGuide() {
             <table className="w-full min-w-[540px] text-left text-xs sm:text-sm">
               <thead>
                 <tr className="border-b border-white/10 text-cyan-300">
-                  <th className="pb-3 font-semibold">Capability</th>
-                  <th className="pb-3 font-semibold">GI Helper (Web Scanner)</th>
-                  <th className="pb-3 font-semibold text-white/60">Inventory Kamera (.exe)</th>
+                  <th scope="col" className="pb-3 font-semibold">Capability</th>
+                  <th scope="col" className="pb-3 font-semibold">GI Helper (Web Scanner)</th>
+                  <th scope="col" className="pb-3 font-semibold text-white/75 dark:text-white/60">Inventory Kamera (.exe)</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-white/5 text-white/80">
@@ -332,6 +334,7 @@ export default function GenshinInventoryScannerGuide() {
           </div>
         </div>
       </article>
+      </main>
     </div>
   );
 }

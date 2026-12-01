@@ -12,9 +12,10 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import { BrandIcon } from "@/components/layout/BrandIcon";
+import { JsonLd } from "@/components/seo/JsonLd";
 import materials from "@/data/materials.json";
 import otherMaterials from "@/data/other-materials.json";
-import { pageMetadata } from "@/lib/seo";
+import { breadcrumbJsonLd, pageMetadata, SITE } from "@/lib/seo";
 import { getLatestVersion } from "@/lib/versions";
 
 export const metadata: Metadata = pageMetadata({
@@ -65,9 +66,25 @@ const PRIVACY = [
 
 export default function AboutPage() {
   const latest = getLatestVersion();
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "AboutPage",
+        name: "About GI Helper",
+        description: metadata.description,
+        url: `${SITE.url}/about`,
+      },
+      breadcrumbJsonLd([
+        { name: "Home", path: "/" },
+        { name: "About", path: "/about" },
+      ]),
+    ],
+  };
 
   return (
     <div className="flex w-full flex-1 flex-col items-center justify-start px-4 pb-4 pt-2 sm:px-6 sm:pt-4 md:px-8 md:pb-8">
+      <JsonLd data={jsonLd} />
       <main className="w-full max-w-4xl space-y-6 pb-12">
         {/* Hero */}
         <div className="glass-card glass-card--lg p-6 sm:p-8">

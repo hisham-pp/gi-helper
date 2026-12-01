@@ -48,7 +48,7 @@ export function ScanCounter() {
     >
       <ScanLine className="h-3.5 w-3.5 text-cyan-300" aria-hidden="true" />
       <span aria-live="polite">
-        <strong ref={numberRef} className="inline-block font-mono font-semibold text-white/80">
+        <strong ref={numberRef} className="inline-block font-mono font-semibold text-white/95 dark:text-white/85">
           {NUMBER.format(stats.total)}
         </strong>{" "}
         {stats.total === 1 ? "scan" : "scans"} so far

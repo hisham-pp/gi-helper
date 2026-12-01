@@ -16,6 +16,7 @@ interface ScannerTabsProps {
   tabs: TabItem[];
   activeIndex: number;
   onTabChange: (index: number) => void;
+  onTabIntent?: (index: number) => void;
   ariaLabel?: string;
 }
 
@@ -29,6 +30,7 @@ export function ScannerTabs({
   tabs,
   activeIndex,
   onTabChange,
+  onTabIntent,
   ariaLabel = "Scanner modes",
 }: ScannerTabsProps) {
   const tabButtonRefs = useRef<(HTMLButtonElement | null)[]>([]);
@@ -124,6 +126,8 @@ export function ScannerTabs({
                 }
                 onTabChange(index);
               }}
+              onPointerEnter={() => onTabIntent?.(index)}
+              onFocus={() => onTabIntent?.(index)}
               onKeyDown={(e) => handleKeyDown(e, index)}
               className={`relative z-10 flex flex-1 items-center justify-center gap-2 rounded-full px-2.5 py-2 font-semibold transition-[color,transform] duration-200 active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400 select-none sm:px-3 sm:py-2.5 ${
                 isActive
