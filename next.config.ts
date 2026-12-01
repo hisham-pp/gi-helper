@@ -79,7 +79,33 @@ const nextConfig: NextConfig = {
   // Files in public/ default to "max-age=0, must-revalidate", so browsers
   // re-check every icon on every visit. These rarely or never change.
   async headers() {
+    const csp = [
+      "default-src 'self'",
+      "script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' https://va.vercel-scripts.com",
+      "style-src 'self' 'unsafe-inline'",
+      "img-src 'self' data: blob: https://enka.network https://static.wikia.nocookie.net",
+      "media-src 'self' blob:",
+      "font-src 'self' data:",
+      "worker-src 'self' blob:",
+      "connect-src 'self' https://*.supabase.co wss://*.supabase.co https://ipwho.is https://vitals.vercel-insights.com https://va.vercel-scripts.com",
+      "object-src 'none'",
+      "base-uri 'none'",
+      "form-action 'self'",
+      "frame-ancestors 'none'",
+    ].join("; ");
+
     return [
+      {
+        source: "/(.*)",
+        headers: [
+          { key: "Content-Security-Policy", value: csp },
+          { key: "Cross-Origin-Opener-Policy", value: "same-origin" },
+          { key: "X-Frame-Options", value: "DENY" },
+          { key: "X-Content-Type-Options", value: "nosniff" },
+          { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+          { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
+        ],
+      },
       {
         // Service worker must always check for updates and be allowed at root scope
         source: "/sw.js",
@@ -102,11 +128,11 @@ const nextConfig: NextConfig = {
       },
       {
         // Icons, avatars, background, samples and the OCR engine (artifact
-        // panels) keep their names when rebuilt: a week, then refreshed in the
-        // background
-        source: "/:dir(images|samples|ocr)/:path*",
+        // panels) keep their names when rebuilt: 1-year browser/CDN cache with
+        // background revalidation.
+        source: "/:dir(images|icons|samples|ocr)/:path*",
         headers: [
-          { key: "Cache-Control", value: "public, max-age=604800, stale-while-revalidate=2592000" },
+          { key: "Cache-Control", value: "public, max-age=31536000, stale-while-revalidate=86400" },
         ],
       },
     ];

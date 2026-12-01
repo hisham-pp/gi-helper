@@ -13,7 +13,8 @@ import {
   Smartphone,
   Gamepad2,
 } from "lucide-react";
-import { pageMetadata, SITE } from "@/lib/seo";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { breadcrumbJsonLd, pageMetadata, SITE } from "@/lib/seo";
 import type { Route } from "next";
 
 export const metadata: Metadata = pageMetadata({
@@ -69,25 +70,30 @@ const GUIDES: GuideCard[] = [
 export default function GuidesIndexPage() {
   const jsonLd = {
     "@context": "https://schema.org",
-    "@type": "CollectionPage",
-    name: "GI Helper Guides & Tutorials",
-    description:
-      "Guides on Genshin Impact inventory scanning, screenshot-to-GOOD export, and video scanning.",
-    url: `${SITE.url}/guides`,
-    hasPart: GUIDES.map((g) => ({
-      "@type": "Article",
-      headline: g.title,
-      description: g.description,
-      url: `${SITE.url}${g.slug}`,
-    })),
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        name: "GI Helper Guides & Tutorials",
+        description:
+          "Guides on Genshin Impact inventory scanning, screenshot-to-GOOD export, and video scanning.",
+        url: `${SITE.url}/guides`,
+        hasPart: GUIDES.map((g) => ({
+          "@type": "Article",
+          headline: g.title,
+          description: g.description,
+          url: `${SITE.url}${g.slug}`,
+        })),
+      },
+      breadcrumbJsonLd([
+        { name: "Home", path: "/" },
+        { name: "Guides", path: "/guides" },
+      ]),
+    ],
   };
 
   return (
     <div className="flex w-full flex-1 flex-col items-center justify-start px-4 pb-12 pt-4 sm:px-6 md:px-8">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
-      />
+      <JsonLd data={jsonLd} />
       <main className="w-full max-w-4xl space-y-8">
         {/* Header Hero */}
         <div className="glass-card glass-card--lg space-y-4 p-6 sm:p-8">

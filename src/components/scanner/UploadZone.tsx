@@ -24,6 +24,10 @@ export interface UploadZoneProps {
   description?: string;
   subDescription?: string;
   inputId?: string;
+  /** Accessible label for the hidden file input. */
+  inputLabel?: string;
+  /** Called on hover, focus, or drag-enter so callers can warm up scanner assets on intent. */
+  onIntent?: () => void;
   sampleButtonText?: string;
   /** Icon shown on the sample button; defaults to a neutral image icon. */
   sampleButtonIcon?: React.ReactNode;
@@ -72,6 +76,8 @@ export function UploadZone({
   description = "Select multiple inventory screenshots to process them all at once.",
   subDescription = "For best results, use uncompressed 16:9 images.",
   inputId = "screenshot-upload",
+  inputLabel = "Upload inventory screenshots",
+  onIntent,
   sampleButtonText = "Try a sample",
   sampleButtonIcon,
   showSampleButton = true,
@@ -92,12 +98,14 @@ export function UploadZone({
   const fileInputRef = useRef<HTMLInputElement>(null);
 
   const handleZoneClick = (e: React.MouseEvent) => {
-    if ((e.target as HTMLElement).closest("button, a")) return;
+    if ((e.target as HTMLElement).closest("button, a, label")) return;
+    onIntent?.();
     fileInputRef.current?.click();
   };
 
   const handleDragOver = (e: React.DragEvent) => {
     e.preventDefault();
+    onIntent?.();
     if (!isScanning) setIsDragging(true);
   };
 
@@ -159,6 +167,8 @@ export function UploadZone({
     <div
       className="glass-pane overflow-hidden w-full touch-pan-y"
       data-dragging={isDragging}
+      onPointerEnter={onIntent}
+      onFocusCapture={onIntent}
       onDragOver={handleDragOver}
       onDragLeave={handleDragLeave}
       onDrop={handleDrop}
@@ -207,29 +217,32 @@ export function UploadZone({
           </div>
 
           {/* Heading */}
-          <h3
-            className={`mb-2 font-semibold tracking-tight text-white drop-shadow-[0_2px_8px_rgba(0,0,0,0.45)] ${
+          <h2
+            className={`mb-2 font-semibold tracking-tight text-white dark:drop-shadow-[0_2px_8px_rgba(0,0,0,0.45)] ${
               compactOnMobile ? "text-lg sm:text-2xl" : "text-xl sm:text-2xl"
             }`}
           >
             {isDragging ? "Release to upload" : title}
-          </h3>
+          </h2>
 
           {/* Multi-line Subtitles */}
           <div
-            className={`max-w-lg space-y-1 text-xs leading-relaxed text-white/70 drop-shadow-[0_1px_3px_rgba(0,0,0,0.4)] sm:mb-7 sm:text-sm ${
+            className={`max-w-lg space-y-1 text-xs leading-relaxed text-white/75 dark:text-white/70 dark:drop-shadow-[0_1px_3px_rgba(0,0,0,0.4)] sm:mb-7 sm:text-sm ${
               compactOnMobile ? "mb-4" : "mb-7"
             }`}
           >
             <p>{description}</p>
-            {subDescription && <p className="text-white/50">{subDescription}</p>}
+            {subDescription && <p className="text-white/70 dark:text-white/55">{subDescription}</p>}
           </div>
 
           {/* Actions: the whole pane opens the picker; "Browse files" is its visible cue */}
           <div className="relative z-20 flex flex-wrap items-center justify-center gap-2.5">
             <button
               type="button"
-              onClick={() => fileInputRef.current?.click()}
+              onClick={() => {
+                onIntent?.();
+                fileInputRef.current?.click();
+              }}
               className="glass-btn glass-btn--primary"
             >
               <FolderOpen className="h-3.5 w-3.5" />
@@ -268,6 +281,9 @@ export function UploadZone({
             )}
           </div>
 
+          <label htmlFor={inputId} className="sr-only">
+            {inputLabel}
+          </label>
           <input
             ref={fileInputRef}
             id={inputId}

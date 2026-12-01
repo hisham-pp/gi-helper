@@ -186,7 +186,7 @@ export function HomeSeoContent() {
         <div className="space-y-1">
           <div className="flex items-center gap-2 text-cyan-300">
             <PackageCheck className="h-5 w-5" />
-            <h3 className="text-xs font-bold uppercase tracking-wider">Inventory Coverage</h3>
+            <span className="text-xs font-bold uppercase tracking-wider">Inventory Coverage</span>
           </div>
           <h3 className="text-lg font-bold text-white sm:text-xl">
             Supported Genshin Impact Inventory Categories
@@ -201,8 +201,8 @@ export function HomeSeoContent() {
           <div className="rounded-xl border border-white/10 bg-white/5 p-4 space-y-2">
             <div className="flex items-center justify-between">
               <span className="font-bold text-sm text-cyan-300">Character Development &amp; Materials</span>
-              <ShellLink href="/db/materials" className="text-xs text-white/60 hover:text-cyan-200">
-                Browse DB →
+              <ShellLink href="/db/materials" className="text-xs text-white/75 dark:text-white/65 hover:text-cyan-200">
+                Browse Materials DB →
               </ShellLink>
             </div>
             <p className="text-xs text-white/70 leading-relaxed">
@@ -223,8 +223,8 @@ export function HomeSeoContent() {
           <div className="rounded-xl border border-white/10 bg-white/5 p-4 space-y-2">
             <div className="flex items-center justify-between">
               <span className="font-bold text-sm text-cyan-300">Weapons (1★ to 5★)</span>
-              <ShellLink href="/db/weapons" className="text-xs text-white/60 hover:text-cyan-200">
-                Browse DB →
+              <ShellLink href="/db/weapons" className="text-xs text-white/75 dark:text-white/65 hover:text-cyan-200">
+                Browse Weapons DB →
               </ShellLink>
             </div>
             <p className="text-xs text-white/70 leading-relaxed">
@@ -245,8 +245,8 @@ export function HomeSeoContent() {
           <div className="rounded-xl border border-white/10 bg-white/5 p-4 space-y-2">
             <div className="flex items-center justify-between">
               <span className="font-bold text-sm text-cyan-300">Artifacts &amp; Sub-stats</span>
-              <ShellLink href="/db/artifacts" className="text-xs text-white/60 hover:text-cyan-200">
-                Browse DB →
+              <ShellLink href="/db/artifacts" className="text-xs text-white/75 dark:text-white/65 hover:text-cyan-200">
+                Browse Artifacts DB →
               </ShellLink>
             </div>
             <p className="text-xs text-white/70 leading-relaxed">
@@ -267,8 +267,8 @@ export function HomeSeoContent() {
           <div className="rounded-xl border border-white/10 bg-white/5 p-4 space-y-2">
             <div className="flex items-center justify-between">
               <span className="font-bold text-sm text-cyan-300">Characters &amp; Roster</span>
-              <ShellLink href="/db/characters" className="text-xs text-white/60 hover:text-cyan-200">
-                Browse DB →
+              <ShellLink href="/db/characters" className="text-xs text-white/75 dark:text-white/65 hover:text-cyan-200">
+                Browse Characters DB →
               </ShellLink>
             </div>
             <p className="text-xs text-white/70 leading-relaxed">
@@ -367,7 +367,7 @@ export function HomeSeoContent() {
         <div className="space-y-1">
           <div className="flex items-center gap-2 text-cyan-300">
             <Download className="h-5 w-5" />
-            <h3 className="text-xs font-bold uppercase tracking-wider">Export Workflow</h3>
+            <span className="text-xs font-bold uppercase tracking-wider">Export Workflow</span>
           </div>
           <h3 className="text-lg font-bold text-white sm:text-xl">
             Direct Export to Genshin Optimizer, Genshin Track &amp; Seelie in GOOD Format
@@ -437,9 +437,9 @@ export function HomeSeoContent() {
           <table className="w-full min-w-[560px] text-left text-xs sm:text-sm">
             <thead>
               <tr className="border-b border-white/10 text-cyan-300">
-                <th className="pb-3 font-semibold">Feature</th>
-                <th className="pb-3 font-semibold">GI Helper (Web Scanner)</th>
-                <th className="pb-3 font-semibold text-white/60">Desktop Scanners (Kamera)</th>
+                <th scope="col" className="pb-3 font-semibold">Feature</th>
+                <th scope="col" className="pb-3 font-semibold">GI Helper (Web Scanner)</th>
+                <th scope="col" className="pb-3 font-semibold text-white/75 dark:text-white/60">Desktop Scanners (Kamera)</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-white/5 text-white/80">

@@ -11,7 +11,8 @@ import {
   ArrowRight,
   ShieldCheck,
 } from "lucide-react";
-import { pageMetadata, SITE } from "@/lib/seo";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { breadcrumbJsonLd, pageMetadata, PUBLISHER_ORG, SITE } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
   title: "Scan Genshin Inventory from Video & Screen Share – Video OCR Scanner",
@@ -70,17 +71,23 @@ export default function VideoInventoryScannerGuide() {
         description:
           "Rapid bulk inventory scanning using video screen recordings and client-side frame stitching.",
         url: `${SITE.url}/guides/video-inventory-scanner`,
+        image: `${SITE.url}/opengraph-image`,
+        author: PUBLISHER_ORG,
+        publisher: PUBLISHER_ORG,
       },
+      breadcrumbJsonLd([
+        { name: "Home", path: "/" },
+        { name: "Guides", path: "/guides" },
+        { name: "Video Scanner", path: "/guides/video-inventory-scanner" },
+      ]),
     ],
   };
 
   return (
     <div className="flex w-full flex-1 flex-col items-center justify-start px-4 pb-12 pt-4 sm:px-6 md:px-8">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
-      />
-      <article className="w-full max-w-4xl space-y-10">
+      <JsonLd data={jsonLd} />
+      <main className="w-full max-w-4xl">
+        <article className="space-y-10">
         {/* Breadcrumb */}
         <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs text-white/50">
           <ShellLink href="/" className="hover:text-cyan-300">
@@ -254,6 +261,7 @@ export default function VideoInventoryScannerGuide() {
           </div>
         </div>
       </article>
+      </main>
     </div>
   );
 }

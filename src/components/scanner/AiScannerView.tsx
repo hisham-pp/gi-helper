@@ -450,6 +450,8 @@ export function AiScannerView({
         modelName={activeConfig.model}
         scanningFiles={scanningFilesList}
         onFilesSelected={handleFiles}
+        inputId="ai-screenshot-upload"
+        inputLabel="Upload inventory screenshots for AI vision"
         sampleButtonIcon={<Sparkles />}
         compactOnMobile
         onSelectThumbnail={(idx) => {

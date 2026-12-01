@@ -87,17 +87,27 @@ export function PageShellSlot({ children }: { children: React.ReactNode }) {
   const router = useRouter();
   const loading = useSyncExternalStore(subscribe, getLoadingPath, getServerLoadingPath);
 
-  // Preload every public page once the browser is idle, including the footer's
-  // (often below the fold, so its links never prefetch on their own)
+  // Preload public pages once the browser is idle, including the footer's
+  // (often below the fold, so its links never prefetch on their own).
+  // Skip in crawlers/bots so Googlebot does not spend crawl budget on JS/RSC prefetches.
   useEffect(() => {
+    if (
+      "wrsParams" in window ||
+      /bot|googlebot|crawler|spider|robot|crawling|lighthouse/i.test(navigator.userAgent)
+    ) {
+      return;
+    }
     const preload = () => {
-      for (const page of Object.keys(PAGE_SHELLS)) router.prefetch(page as Route);
+      for (const page of Object.keys(PAGE_SHELLS)) {
+        if (page === "/settings" || page === "/more") continue;
+        router.prefetch(page as Route);
+      }
     };
     if ("requestIdleCallback" in window) {
-      const id = window.requestIdleCallback(preload, { timeout: 3000 });
+      const id = window.requestIdleCallback(preload, { timeout: 4000 });
       return () => window.cancelIdleCallback(id);
     }
-    const timer = setTimeout(preload, 1500);
+    const timer = setTimeout(preload, 2500);
     return () => clearTimeout(timer);
   }, [router]);
 

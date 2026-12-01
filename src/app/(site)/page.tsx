@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import { Scanner } from "@/components/scanner/Scanner";
 import { HomeSeoContent, SEO_FAQS } from "@/components/home/HomeSeoContent";
+import { JsonLd } from "@/components/seo/JsonLd";
 import { pageMetadata, SITE } from "@/lib/seo";
+import { getLatestVersion } from "@/lib/versions";
 
 export const metadata: Metadata = pageMetadata({
   title: "Genshin Inventory Scanner – Web-Based & Kamera Alternative | GI Helper",
@@ -9,6 +11,8 @@ export const metadata: Metadata = pageMetadata({
   description: SITE.description,
   path: "/",
 });
+
+const latestVersion = getLatestVersion()?.version;
 
 /** Structured data so search engines understand the web app, keywords, and FAQs. */
 const jsonLd = {
@@ -39,8 +43,10 @@ const jsonLd = {
       ],
       url: SITE.url,
       description: SITE.description,
-      applicationCategory: "UtilitiesApplication, GameApplication",
-      operatingSystem: "Any Web Browser (Chrome, Safari, Firefox, Edge, iOS, Android, PC, Mac, Linux)",
+      applicationCategory: "UtilitiesApplication",
+      operatingSystem: "Any",
+      ...(latestVersion ? { softwareVersion: latestVersion } : {}),
+      screenshot: `${SITE.url}/opengraph-image`,
       browserRequirements: "Requires JavaScript and modern browser with WebAssembly / Web Workers",
       isAccessibleForFree: true,
       offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
@@ -74,11 +80,7 @@ const jsonLd = {
 export default function ScannerPage() {
   return (
     <div className="flex w-full flex-1 flex-col px-4 sm:px-6 md:px-8">
-      <script
-        type="application/ld+json"
-        // Escape "<" so the JSON can never close the script tag
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
-      />
+      <JsonLd data={jsonLd} />
       {/* Main Scanner Container. */}
       <main className="flex w-full flex-1 flex-col items-center justify-start pb-6">
         <Scanner />

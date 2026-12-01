@@ -515,6 +515,7 @@ export function VideoScannerView({ id = "video-panel", ariaLabelledBy = "video-t
           onShareScreen={handleShareScreen}
           shareScreenButtonText="Share Screen"
           inputId="video-recording-upload"
+          inputLabel="Upload inventory screen recording"
           accept="video/*,.mp4,.m4v,.mov,.webm,.mkv"
           multiple={false}
           icon={<Film className="h-7 w-7 text-teal-300 drop-shadow-md sm:h-8 sm:w-8" />}

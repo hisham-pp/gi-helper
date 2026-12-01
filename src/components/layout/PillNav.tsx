@@ -111,12 +111,12 @@ export function PillNav({
             }}
             className={`relative z-10 flex select-none items-center justify-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-semibold transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400 ${
               isActive
-                ? "text-white drop-shadow-[0_1px_2px_rgba(0,0,0,0.4)]"
-                : "text-white/55 hover:text-white/85"
+                ? "text-white dark:drop-shadow-[0_1px_2px_rgba(0,0,0,0.4)]"
+                : "text-white/75 hover:text-white dark:text-white/60 dark:hover:text-white/90"
             }`}
           >
             <Icon
-              className={`h-3.5 w-3.5 shrink-0 transition-colors ${isActive ? "text-cyan-200" : "text-white/45"} ${iconClassName}`}
+              className={`h-3.5 w-3.5 shrink-0 transition-colors ${isActive ? "text-cyan-200" : "text-white/65 dark:text-white/50"} ${iconClassName}`}
             />
             <span className="whitespace-nowrap">{item.label}</span>
             {item.count !== undefined && (
@@ -124,7 +124,7 @@ export function PillNav({
                 className={`rounded-full px-1.5 text-[10px] transition-colors ${
                   isActive
                     ? "bg-white/20 text-white"
-                    : "bg-white/10 text-white/60"
+                    : "bg-white/10 text-white/75 dark:text-white/60"
                 }`}
               >
                 {item.count}

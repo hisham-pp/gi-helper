@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { History } from "lucide-react";
-import { pageMetadata } from "@/lib/seo";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { breadcrumbJsonLd, pageMetadata, SITE } from "@/lib/seo";
 import { OlderReleases } from "@/components/versions/OlderReleases";
 import { ReleaseCard } from "@/components/versions/ReleaseCard";
 import { getVersions, RELEASES_PER_PAGE } from "@/lib/versions";
@@ -15,9 +16,25 @@ export const metadata: Metadata = pageMetadata({
 export default function VersionsPage() {
   const versions = getVersions();
   const latest = versions[0];
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        name: "GI Helper Release Notes",
+        description: metadata.description,
+        url: `${SITE.url}/versions`,
+      },
+      breadcrumbJsonLd([
+        { name: "Home", path: "/" },
+        { name: "Release Notes", path: "/versions" },
+      ]),
+    ],
+  };
 
   return (
     <div className="flex w-full flex-1 flex-col items-center justify-start px-4 pb-4 pt-2 sm:px-6 sm:pt-4 md:px-8 md:pb-8">
+      <JsonLd data={jsonLd} />
       <main className="w-full max-w-4xl space-y-6 pb-12">
         {/* Hero Header */}
         <div className="glass-card glass-card--lg p-6 sm:p-8">

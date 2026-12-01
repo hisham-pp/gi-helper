@@ -1,5 +1,6 @@
 import { FeedbackBoard } from "@/components/feedback/FeedbackBoard";
-import { pageMetadata } from "@/lib/seo";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { breadcrumbJsonLd, pageMetadata, SITE } from "@/lib/seo";
 
 export const metadata = pageMetadata({
   title: "Feedback",
@@ -13,5 +14,25 @@ export const metadata = pageMetadata({
  * the page shows); FeedbackBoard loads the posts in the browser.
  */
 export default function FeedbackPage() {
-  return <FeedbackBoard />;
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        name: "GI Helper Feedback",
+        description: metadata.description,
+        url: `${SITE.url}/feedback`,
+      },
+      breadcrumbJsonLd([
+        { name: "Home", path: "/" },
+        { name: "Feedback", path: "/feedback" },
+      ]),
+    ],
+  };
+  return (
+    <>
+      <JsonLd data={jsonLd} />
+      <FeedbackBoard />
+    </>
+  );
 }
