@@ -148,6 +148,11 @@ const nextConfig: NextConfig = {
         source: "/data/materials.json",
         destination: "/api/materials",
       },
+      {
+        // Root-level IndexNow key file (<key>.txt) required to authorize all site URLs
+        source: "/:key([A-Za-z0-9-]{8,128}).txt",
+        destination: "/api/indexnow-key?key=:key",
+      },
     ];
   },
 };
