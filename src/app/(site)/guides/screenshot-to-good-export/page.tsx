@@ -14,9 +14,9 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { breadcrumbJsonLd, pageMetadata, PUBLISHER_ORG, SITE } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Screenshot to GOOD Format Export Guide – Genshin Optimizer Import",
+  title: "Screenshot to GOOD Export – Genshin Optimizer Guide",
   description:
-    "Learn how to export Genshin Impact screenshots and inventory scans into standard GOOD JSON format. Import artifacts, weapons, materials, and characters into Genshin Optimizer.",
+    "Export Genshin Impact screenshots and bag scans to standard GOOD JSON format. Import artifacts, weapons, materials & characters into Genshin Optimizer.",
   path: "/guides/screenshot-to-good-export",
 });
 

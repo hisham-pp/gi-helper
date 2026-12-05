@@ -16,9 +16,9 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { breadcrumbJsonLd, pageMetadata, PUBLISHER_ORG, SITE } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Genshin Inventory Scanner – Web-Based Online Kamera Alternative",
+  title: "Web Genshin Inventory Scanner & Kamera Alternative",
   description:
-    "Discover the free web-based Genshin Impact inventory scanner. Scan materials, weapons, artifacts and characters in your browser without downloads or macros. Full Kamera alternative.",
+    "Free web-based Genshin Impact inventory scanner. Scan materials, weapons, artifacts & characters in your browser without downloads—a fast Kamera alternative.",
   path: "/guides/genshin-inventory-scanner",
 });
 

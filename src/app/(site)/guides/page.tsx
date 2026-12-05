@@ -18,9 +18,9 @@ import { breadcrumbJsonLd, pageMetadata, SITE } from "@/lib/seo";
 import type { Route } from "next";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Genshin Scanner Guides & Tutorials – Video, OCR & GOOD Export",
+  title: "Genshin Scanner Guides – Video, OCR & GOOD Export",
   description:
-    "Master inventory scanning in Genshin Impact. Learn how to scan materials, weapons, artifacts and characters from screenshots or video, and export to Genshin Optimizer.",
+    "Learn how to scan Genshin Impact materials, weapons, artifacts & characters from screenshots or video in your browser and export to Genshin Optimizer.",
   path: "/guides",
 });
 

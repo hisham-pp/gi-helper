@@ -8,7 +8,7 @@ import { breadcrumbJsonLd, pageMetadata, SITE } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
   title: "All Genshin Impact Materials",
-  description: `Browse all ${materials.length + otherMaterials.length} Genshin Impact materials in in-game inventory order: ascension gems, talent books, weapon materials, enemy and boss drops, local specialties, cooking ingredients, fish, ores and wood.`,
+  description: `Browse all ${materials.length + otherMaterials.length} Genshin Impact materials in bag order: ascension gems, talent books, weapon drops, boss materials, specialties & ores.`,
   path: "/db/materials",
 });
 

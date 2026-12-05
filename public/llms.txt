@@ -1,0 +1,27 @@
+# GI Helper
+
+> Free, privacy-first web-based Genshin Impact inventory scanner and online Kamera alternative. Scan materials, weapons, artifacts, and characters in your browser and export to GOOD format.
+
+- Production URL: https://gi-helper.vercel.app
+- Sitemap: https://gi-helper.vercel.app/sitemap.xml
+
+## Core Tools
+
+- [Genshin Inventory Scanner](https://gi-helper.vercel.app/): Scan screenshots, screen recordings, or live screen shares of your Genshin Impact bag in-browser using WebAssembly OCR or optional AI Vision.
+- [Materials Database](https://gi-helper.vercel.app/db/materials): Browse all Genshin Impact materials in canonical in-game inventory order.
+- [Characters Database](https://gi-helper.vercel.app/db/characters): Browse playable Genshin Impact characters by element, weapon, region, and rarity.
+- [Weapons Database](https://gi-helper.vercel.app/db/weapons): Browse Genshin Impact weapons with max-level base ATK, substats, and passives.
+- [Artifact Sets Database](https://gi-helper.vercel.app/db/artifacts): Browse Genshin Impact artifact sets with 2-piece and 4-piece bonuses.
+
+## Guides
+
+- [Guides Index](https://gi-helper.vercel.app/guides): Tutorials for inventory scanning, video OCR, and GOOD export.
+- [Web-Based Genshin Inventory Scanner & Kamera Alternative](https://gi-helper.vercel.app/guides/genshin-inventory-scanner): Cross-platform browser scanning across Windows, Mac, Linux, iOS, Android, and PlayStation.
+- [Screenshot to GOOD Format Export](https://gi-helper.vercel.app/guides/screenshot-to-good-export): Export scanned inventory to GOOD JSON for Genshin Optimizer, Genshin Track, Seelie.me, and Akasha System.
+- [Video & Screen Share Inventory Scanner](https://gi-helper.vercel.app/guides/video-inventory-scanner): Bulk scan scrolling bag recordings with automatic frame deduplication.
+
+## Info
+
+- [About GI Helper](https://gi-helper.vercel.app/about): How GI Helper works, privacy guarantees, and data handling.
+- [Release Notes](https://gi-helper.vercel.app/versions): Version history and changelog.
+- [Feedback](https://gi-helper.vercel.app/feedback): Community feedback, bug reports, and feature requests.
