@@ -24,6 +24,7 @@ import type {
 } from "@/lib/types";
 import { materialThumbUrl } from "@/lib/materials/ui";
 import { recordScan } from "@/lib/stats";
+import { trackSpecialEvent } from "pulse-analytics-sdk";
 import {
   EQUIPMENT_KINDS,
   EquipmentStitcher,
@@ -467,6 +468,17 @@ export function ClassicScannerView({
           return;
         }
         recordScan("screenshot", files);
+        trackSpecialEvent(
+          "image_scanning",
+          {
+            fileCount: files.length,
+            materials: totals.materials,
+            weapons: totals.weapons,
+            artifacts: totals.artifacts,
+            characters: totals.characters,
+          },
+          { immediate: true },
+        );
         // Weapons and artifacts always get a review: their main stats and replace-or-add need a look.
         if (settings.autoReviewResults || equipment.length > 0) {
           setIsReviewOpen(true);

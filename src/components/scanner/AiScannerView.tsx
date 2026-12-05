@@ -12,6 +12,7 @@ import {
 import { DetectedItem, ScannedReviewItem } from "@/lib/types";
 import { materialThumbUrl } from "@/lib/materials/ui";
 import { recordScan } from "@/lib/stats";
+import { trackSpecialEvent } from "pulse-analytics-sdk";
 import {
   useScannerSettings,
   getActiveProviderConfig,
@@ -320,6 +321,14 @@ export function AiScannerView({
           return;
         }
         recordScan("ai", files);
+        trackSpecialEvent(
+          "ai_scanning",
+          {
+            fileCount: files.length,
+            itemsDetected: allDetected.length,
+          },
+          { immediate: true },
+        );
 
         setLastReviewItems(allReview);
 

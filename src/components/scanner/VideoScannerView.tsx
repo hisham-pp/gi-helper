@@ -33,6 +33,7 @@ import {
 } from "./equipment-review";
 import { materialThumbUrl } from "@/lib/materials/ui";
 import { recordScan } from "@/lib/stats";
+import { trackSpecialEvent } from "pulse-analytics-sdk";
 
 interface VideoScannerViewProps {
   id?: string;
@@ -331,6 +332,17 @@ export function VideoScannerView({ id = "video-panel", ariaLabelledBy = "video-t
           return;
         }
         recordScan("video", [file]);
+        trackSpecialEvent(
+          "video_scanning",
+          {
+            materials: review.length,
+            weapons,
+            artifacts,
+            characters,
+            seconds: Number((result.processingTimeMs / 1000).toFixed(2)),
+          },
+          { immediate: true },
+        );
         // Weapons and artifacts always get a review: their main stats and replace-or-add need a look.
         if (settings.autoReviewResults || equipment.length > 0) {
           setIsReviewOpen(true);

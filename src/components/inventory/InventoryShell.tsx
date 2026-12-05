@@ -13,6 +13,7 @@ import {
   shouldOfferScanFeedback,
 } from "@/lib/feedback/prompt";
 import { downloadGOOD } from "@gi/good";
+import { trackSpecialEvent } from "pulse-analytics-sdk";
 import type { ImportSummary } from "@gi/good";
 import { useGOODInventory } from "@gi/good";
 import { LazyImportGOODModal, preloadImportGOODModal } from "./lazy-modals";
@@ -86,6 +87,16 @@ export function InventoryShell({ children }: { children: React.ReactNode }) {
 
   const handleImported = useCallback(
     (summary: ImportSummary) => {
+      trackSpecialEvent(
+        "good_import",
+        {
+          characters: summary.characters,
+          weapons: summary.weapons,
+          artifacts: summary.artifacts,
+          materials: summary.materials + summary.extraMaterials,
+        },
+        { immediate: true },
+      );
       const parts = [
         summary.characters && `${summary.characters} characters`,
         summary.weapons && `${summary.weapons} weapons`,
@@ -117,6 +128,17 @@ export function InventoryShell({ children }: { children: React.ReactNode }) {
       return;
     }
     downloadGOOD(buildDocument());
+    trackSpecialEvent(
+      "good_export",
+      {
+        totalItems: total,
+        materials: counts.materials,
+        characters: counts.characters,
+        weapons: counts.weapons,
+        artifacts: counts.artifacts,
+      },
+      { immediate: true },
+    );
     const skipped = counts.artifactsWithoutMainStat;
     const note =
       skipped > 0
@@ -134,7 +156,7 @@ export function InventoryShell({ children }: { children: React.ReactNode }) {
       action: { label: "Give feedback", onClick: () => setFeedbackOpen(true) },
       duration: 12000,
     });
-  }, [total, buildDocument, counts.artifactsWithoutMainStat]);
+  }, [total, buildDocument, counts]);
 
   return (
     <InventoryActionsContext.Provider value={actions}>
