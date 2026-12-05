@@ -387,6 +387,19 @@ export function VideoScannerView({ id = "video-panel", ariaLabelledBy = "video-t
     (confirmed: DetectedItem[], equipment?: EquipmentConfirm) => {
       if (confirmed.length > 0) mergeIntoInventory(confirmed);
       const saved = equipment ? saveScannedEquipment(equipment) : { weapons: 0, artifacts: 0, characters: 0, skipped: 0 };
+      trackSpecialEvent(
+        "confirm_to_inventory",
+        {
+          scanner: "video",
+          materials: confirmed.length,
+          weapons: saved.weapons,
+          artifacts: saved.artifacts,
+          characters: saved.characters,
+          totalItems:
+            confirmed.length + saved.weapons + saved.artifacts + saved.characters,
+        },
+        { immediate: true },
+      );
       if (saved.skipped > 0) toast.info(`${saved.skipped} unidentified card${saved.skipped > 1 ? "s were" : " was"} left out.`);
       setIsReviewOpen(false);
       router.push(inventoryPageFor({ materials: confirmed.length, ...saved }));

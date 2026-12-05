@@ -559,6 +559,19 @@ export function ClassicScannerView({
       const saved = equipment
         ? saveScannedEquipment(equipment)
         : { weapons: 0, artifacts: 0, characters: 0, skipped: 0 };
+      trackSpecialEvent(
+        "confirm_to_inventory",
+        {
+          scanner: "screenshot",
+          materials: confirmed.length,
+          weapons: saved.weapons,
+          artifacts: saved.artifacts,
+          characters: saved.characters,
+          totalItems:
+            confirmed.length + saved.weapons + saved.artifacts + saved.characters,
+        },
+        { immediate: true },
+      );
       if (saved.skipped > 0)
         toast.info(
           `${saved.skipped} unidentified card${saved.skipped > 1 ? "s were" : " was"} left out.`,

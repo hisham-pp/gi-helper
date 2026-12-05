@@ -396,6 +396,18 @@ export function AiScannerView({
       }
       return merged;
     });
+    trackSpecialEvent(
+      "confirm_to_inventory",
+      {
+        scanner: "ai",
+        materials: confirmedItems.length,
+        weapons: 0,
+        artifacts: 0,
+        characters: 0,
+        totalItems: confirmedItems.length,
+      },
+      { immediate: true },
+    );
     setIsReviewModalOpen(false);
     router.push("/inventory/materials");
   }, [router]);
