@@ -25,3 +25,5 @@ tests/online-samples/files/
 
 # OCR engine for artifact panels, copied from node_modules on install (scripts/copy-ocr-assets.mjs)
 public/ocr/
+
+.vercel/
