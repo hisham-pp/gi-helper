@@ -8,7 +8,7 @@ import { SITE } from "./site";
  * social scrapers — Twitter/X, Discord, Slack — that do not honour Next.js's
  * `metadataBase` convention still resolve the image correctly.
  */
-const OG_IMAGE = {
+export const OG_IMAGE = {
   url: `${SITE.url}/opengraph-image`,
   width: 1200,
   height: 630,
@@ -27,6 +27,32 @@ interface PageSeo {
   path: string;
   /** Use the title exactly as given (skip the "| GI Helper" template). */
   absoluteTitle?: boolean;
+}
+
+/**
+ * Builds Next.js `verification` metadata for Google, Bing, Yandex, Naver, Baidu,
+ * and Pinterest from environment variables, omitting any unset providers.
+ */
+export function buildVerificationMetadata(): Metadata["verification"] {
+  const other: Record<string, string> = {};
+  const bing = process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION?.trim();
+  const naver = process.env.NEXT_PUBLIC_NAVER_SITE_VERIFICATION?.trim();
+  const baidu = process.env.NEXT_PUBLIC_BAIDU_SITE_VERIFICATION?.trim();
+  const pinterest = process.env.NEXT_PUBLIC_PINTEREST_SITE_VERIFICATION?.trim();
+
+  if (bing) other["msvalidate.01"] = bing;
+  if (naver) other["naver-site-verification"] = naver;
+  if (baidu) other["baidu-site-verification"] = baidu;
+  if (pinterest) other["p:domain_verify"] = pinterest;
+
+  const google = process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION?.trim();
+  const yandex = process.env.NEXT_PUBLIC_YANDEX_SITE_VERIFICATION?.trim();
+
+  return {
+    ...(google ? { google } : {}),
+    ...(yandex ? { yandex } : {}),
+    ...(Object.keys(other).length > 0 ? { other } : {}),
+  };
 }
 
 /**

@@ -3,7 +3,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { breadcrumbJsonLd, pageMetadata, SITE } from "@/lib/seo";
 
 export const metadata = pageMetadata({
-  title: "Feedback",
+  title: "Feedback & Bug Reports",
   description:
     "What travelers think of GI Helper, the Genshin Impact inventory scanner. Share your feedback, report a bug or suggest an idea.",
   path: "/feedback",

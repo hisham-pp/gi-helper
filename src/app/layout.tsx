@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { ThemeProvider } from "@/components/ThemeProvider";
 import { GlassToaster } from "@/components/ui/GlassToaster";
 import { BackgroundEffects } from "@/components/BackgroundEffects";
-import { SITE } from "@/lib/seo";
+import { buildVerificationMetadata, OG_IMAGE, SITE } from "@/lib/seo";
 import { ServiceWorkerRegistration } from "@/components/pwa/ServiceWorkerRegistration";
 import { ThemeColorMeta } from "@/components/ThemeColorMeta";
 import { PwaContextMenu } from "@/components/pwa/PwaContextMenu";
@@ -31,11 +31,13 @@ export const metadata: Metadata = {
     locale: SITE.locale,
     title: `${SITE.title} | ${SITE.name}`,
     description: SITE.description,
+    images: [OG_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
     title: `${SITE.title} | ${SITE.name}`,
     description: SITE.description,
+    images: [OG_IMAGE],
   },
   robots: {
     index: true,
@@ -47,9 +49,7 @@ export const metadata: Metadata = {
       "max-snippet": -1,
     },
   },
-  verification: {
-    google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION,
-  },
+  verification: buildVerificationMetadata(),
   appleWebApp: {
     capable: true,
     statusBarStyle: "black-translucent",

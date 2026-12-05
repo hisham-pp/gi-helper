@@ -15,9 +15,9 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { breadcrumbJsonLd, pageMetadata, PUBLISHER_ORG, SITE } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Scan Genshin Inventory from Video & Screen Share – Video OCR Scanner",
+  title: "Video & Screen Share Genshin Inventory Scanner Guide",
   description:
-    "How to scan hundreds of Genshin Impact materials, weapons, and artifacts in seconds using video screen recordings or live browser screen sharing. No software installation.",
+    "Scan hundreds of Genshin Impact materials, weapons, and artifacts in seconds using video screen recordings or live browser screen sharing. No installs.",
   path: "/guides/video-inventory-scanner",
 });
 

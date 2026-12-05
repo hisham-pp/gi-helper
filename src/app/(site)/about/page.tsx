@@ -19,9 +19,9 @@ import { breadcrumbJsonLd, pageMetadata, SITE } from "@/lib/seo";
 import { getLatestVersion } from "@/lib/versions";
 
 export const metadata: Metadata = pageMetadata({
-  title: "About – Web-Based Genshin Inventory Scanner & Kamera Alternative",
+  title: "About – Web Genshin Inventory Scanner & Kamera Alt",
   description:
-    "GI Helper is a free, web-based Genshin Impact inventory scanner and online Kamera alternative: recognise materials, weapons, artifacts and characters from screenshots or screen recordings on your device, review them, and export to GOOD format.",
+    "GI Helper is a free web-based Genshin Impact inventory scanner and Kamera alternative. Scan materials, weapons, artifacts & characters privately in-browser.",
   path: "/about",
 });
 

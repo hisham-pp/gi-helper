@@ -18,7 +18,7 @@ function resolveSiteUrl(): string {
 export const SITE = {
   name: "GI Helper",
   url: resolveSiteUrl(),
-  title: "Genshin Inventory Scanner – Web-Based & Kamera Alternative",
+  title: "Genshin Inventory Scanner – Web Kamera Alternative",
   description:
     "Free web-based Genshin Impact inventory scanner. Scan materials, weapons, artifacts & characters in your browser. Fast Kamera alternative with GOOD export.",
   keywords: [

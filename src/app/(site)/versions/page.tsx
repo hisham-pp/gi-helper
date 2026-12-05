@@ -7,7 +7,7 @@ import { ReleaseCard } from "@/components/versions/ReleaseCard";
 import { getVersions, RELEASES_PER_PAGE } from "@/lib/versions";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Release Notes",
+  title: "Release Notes & Changelog",
   description:
     "What's new in GI Helper: features, improvements and fixes in each version of the Genshin Impact inventory scanner.",
   path: "/versions",

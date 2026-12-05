@@ -107,6 +107,11 @@ const nextConfig: NextConfig = {
         ],
       },
       {
+        // Keep API and debug endpoints out of search engine indexes
+        source: "/:prefix(api|debug)/:path*",
+        headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
+      },
+      {
         // Service worker must always check for updates and be allowed at root scope
         source: "/sw.js",
         headers: [

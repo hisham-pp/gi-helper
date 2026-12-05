@@ -2,11 +2,11 @@ import type { Metadata } from "next";
 import { Scanner } from "@/components/scanner/Scanner";
 import { HomeSeoContent, SEO_FAQS } from "@/components/home/HomeSeoContent";
 import { JsonLd } from "@/components/seo/JsonLd";
-import { pageMetadata, SITE } from "@/lib/seo";
+import { pageMetadata, PUBLISHER_ORG, SITE } from "@/lib/seo";
 import { getLatestVersion } from "@/lib/versions";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Genshin Inventory Scanner – Web-Based & Kamera Alternative | GI Helper",
+  title: `${SITE.title} | ${SITE.name}`,
   absoluteTitle: true,
   description: SITE.description,
   path: "/",
@@ -31,6 +31,7 @@ const jsonLd = {
       ],
       description: SITE.description,
       inLanguage: "en",
+      publisher: PUBLISHER_ORG,
     },
     {
       "@type": "WebApplication",
