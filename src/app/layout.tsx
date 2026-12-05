@@ -9,6 +9,7 @@ import { PwaContextMenu } from "@/components/pwa/PwaContextMenu";
 import "./globals.css";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
+import { Analytics as PulseAnalytics } from "pulse-analytics-sdk";
 
 /**
  * Site-wide SEO defaults. Pages set their own title, description and canonical;
@@ -80,6 +81,13 @@ export default function RootLayout({
         >
           <ThemeColorMeta />
           <Analytics />
+          <PulseAnalytics
+            appId="gi-helper"
+            endpoint={
+              process.env.NEXT_PUBLIC_PULSE_ANALYTICS_ENDPOINT ||
+              "https://pulse-analytics-sand.vercel.app/api/collect"
+            }
+          />
           <SpeedInsights />
           <ServiceWorkerRegistration />
           <BackgroundEffects />

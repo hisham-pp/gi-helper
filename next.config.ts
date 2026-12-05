@@ -87,7 +87,7 @@ const nextConfig: NextConfig = {
       "media-src 'self' blob:",
       "font-src 'self' data:",
       "worker-src 'self' blob:",
-      "connect-src 'self' https://*.supabase.co wss://*.supabase.co https://ipwho.is https://vitals.vercel-insights.com https://va.vercel-scripts.com",
+      "connect-src 'self' https://*.supabase.co wss://*.supabase.co https://ipwho.is https://vitals.vercel-insights.com https://va.vercel-scripts.com https://pulse-analytics-sand.vercel.app",
       "object-src 'none'",
       "base-uri 'none'",
       "form-action 'self'",
