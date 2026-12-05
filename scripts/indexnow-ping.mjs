@@ -23,7 +23,7 @@ if (!indexNowKey && !baiduToken) {
 
 const host = new URL(siteUrl).host;
 const sitemapUrl = `${siteUrl}/sitemap.xml`;
-const keyLocation = `${siteUrl}/api/indexnow-key`;
+const keyLocation = `${siteUrl}/${indexNowKey}.txt`;
 
 const INDEXNOW_ENDPOINTS = [
   { name: "IndexNow Hub", url: "https://api.indexnow.org/indexnow" },
