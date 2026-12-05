@@ -59,6 +59,9 @@ importers:
       next-themes:
         specifier: ^0.4.6
         version: 0.4.6(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      pulse-analytics-sdk:
+        specifier: github:hisham-pp/pulse-analytics-sdk
+        version: https://codeload.github.com/hisham-pp/pulse-analytics-sdk/tar.gz/1fd91976573f53d7586af7b45a7cc7b0e5c52d1c(react@19.3.0)
       react:
         specifier: ^19.3.0
         version: 19.3.0
@@ -2068,6 +2071,12 @@ packages:
 
   prop-types@15.8.1:
     resolution: {integrity: sha512-oj87CgZICdulUohogVAR7AjlC0327U4el4L6eAvOqCeudMDVU0NThNaV+b9Df4dXgSP1gXMTnPdhfe/2qDH5cg==}
+
+  pulse-analytics-sdk@https://codeload.github.com/hisham-pp/pulse-analytics-sdk/tar.gz/1fd91976573f53d7586af7b45a7cc7b0e5c52d1c:
+    resolution: {tarball: https://codeload.github.com/hisham-pp/pulse-analytics-sdk/tar.gz/1fd91976573f53d7586af7b45a7cc7b0e5c52d1c}
+    version: 0.1.0
+    peerDependencies:
+      react: '>=18.0.0'
 
   punycode@2.3.1:
     resolution: {integrity: sha512-vYt7UD1U9Wg6138shLtLOvdAu+8DsC/ilFtEVHcH+wydcSpNE20AfSOduf6MkRFahL5FY7X1oU7nKVZFtfq8Fg==}
@@ -4207,6 +4216,10 @@ snapshots:
       loose-envify: 1.4.0
       object-assign: 4.1.1
       react-is: 16.13.1
+
+  pulse-analytics-sdk@https://codeload.github.com/hisham-pp/pulse-analytics-sdk/tar.gz/1fd91976573f53d7586af7b45a7cc7b0e5c52d1c(react@19.3.0):
+    dependencies:
+      react: 19.3.0
 
   punycode@2.3.1: {}
 
