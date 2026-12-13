@@ -1,11 +1,30 @@
 "use client";
 
-import React, { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
+import React, {
+  createContext,
+  useCallback,
+  useContext,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+} from "react";
 import type { Route } from "next";
 import { usePathname, useRouter } from "next/navigation";
-import { Backpack, Download, FileUp, Flower2, PackageCheck, Swords, Users } from "lucide-react";
+import {
+  Backpack,
+  Download,
+  FileUp,
+  Flower2,
+  PackageCheck,
+  Swords,
+  Users,
+} from "lucide-react";
 import { toast } from "sonner";
-import { LazySendFeedbackModal, preloadSendFeedbackModal } from "@/components/feedback/lazy-modals";
+import {
+  LazySendFeedbackModal,
+  preloadSendFeedbackModal,
+} from "@/components/feedback/lazy-modals";
 import { PillNav, type PillNavItem } from "@/components/layout/PillNav";
 import {
   markFeedbackAsked,
@@ -16,17 +35,34 @@ import { downloadGOOD } from "@gi/good";
 import { trackSpecialEvent } from "pulse-analytics-sdk";
 import type { ImportSummary } from "@gi/good";
 import { useGOODInventory } from "@gi/good";
-import { LazyImportGOODModal, preloadImportGOODModal } from "./lazy-modals";
+import {
+  LazyExportSupportModal,
+  LazyImportGOODModal,
+  preloadExportSupportModal,
+  preloadImportGOODModal,
+} from "./lazy-modals";
 import { useHydrated } from "./shared";
 
 const TABS = ["materials", "characters", "weapons", "artifacts"] as const;
 type Tab = (typeof TABS)[number];
 
 const TAB_ITEMS: Record<Tab, Omit<PillNavItem, "count">> = {
-  materials: { href: "/inventory/materials", label: "Materials", icon: PackageCheck },
-  characters: { href: "/inventory/characters", label: "Characters", icon: Users },
+  materials: {
+    href: "/inventory/materials",
+    label: "Materials",
+    icon: PackageCheck,
+  },
+  characters: {
+    href: "/inventory/characters",
+    label: "Characters",
+    icon: Users,
+  },
   weapons: { href: "/inventory/weapons", label: "Weapons", icon: Swords },
-  artifacts: { href: "/inventory/artifacts", label: "Artifacts", icon: Flower2 },
+  artifacts: {
+    href: "/inventory/artifacts",
+    label: "Artifacts",
+    icon: Flower2,
+  },
 };
 
 interface InventoryActions {
@@ -34,7 +70,9 @@ interface InventoryActions {
   openImport: () => void;
 }
 
-const InventoryActionsContext = createContext<InventoryActions>({ openImport: () => {} });
+const InventoryActionsContext = createContext<InventoryActions>({
+  openImport: () => {},
+});
 
 export function useInventoryActions(): InventoryActions {
   return useContext(InventoryActionsContext);
@@ -53,7 +91,12 @@ export function InventoryShell({ children }: { children: React.ReactNode }) {
   const router = useRouter();
   const { counts, buildDocument } = useGOODInventory();
   const [importOpen, setImportOpen] = useState(false);
-  // Send feedback form, offered after an export
+  // Post-export support & share modal, opened after a GOOD export
+  const [exportSupportState, setExportSupportState] = useState<{
+    skippedArtifacts: number;
+    askFeedback: boolean;
+  } | null>(null);
+  // Send feedback form, offered after scans or export
   const [feedbackOpen, setFeedbackOpen] = useState(false);
   const tabsRowRef = useRef<HTMLDivElement>(null);
 
@@ -65,7 +108,8 @@ export function InventoryShell({ children }: { children: React.ReactNode }) {
     markFeedbackAsked();
     preloadSendFeedbackModal();
     toast.message("Enjoying GI Helper?", {
-      description: "You've completed 3 scans! Quick feedback helps improve the scanner.",
+      description:
+        "You've completed 3 scans! Quick feedback helps improve the scanner.",
       action: { label: "Give feedback", onClick: () => setFeedbackOpen(true) },
       duration: 12000,
     });
@@ -78,8 +122,10 @@ export function InventoryShell({ children }: { children: React.ReactNode }) {
     if (!row || !active) return;
     const tabBox = active.getBoundingClientRect();
     const rowBox = row.getBoundingClientRect();
-    if (tabBox.left < rowBox.left) row.scrollBy({ left: tabBox.left - rowBox.left - 16 });
-    else if (tabBox.right > rowBox.right) row.scrollBy({ left: tabBox.right - rowBox.right + 16 });
+    if (tabBox.left < rowBox.left)
+      row.scrollBy({ left: tabBox.left - rowBox.left - 16 });
+    else if (tabBox.right > rowBox.right)
+      row.scrollBy({ left: tabBox.right - rowBox.right + 16 });
   }, [pathname]);
 
   const openImport = useCallback(() => setImportOpen(true), []);
@@ -120,7 +166,8 @@ export function InventoryShell({ children }: { children: React.ReactNode }) {
     [currentTab, router],
   );
 
-  const total = counts.materials + counts.characters + counts.weapons + counts.artifacts;
+  const total =
+    counts.materials + counts.characters + counts.weapons + counts.artifacts;
 
   const handleExport = useCallback(() => {
     if (total === 0) {
@@ -144,18 +191,18 @@ export function InventoryShell({ children }: { children: React.ReactNode }) {
       skipped > 0
         ? `${skipped} scanned artifact${skipped > 1 ? "s" : ""} without a main stat ${skipped > 1 ? "were" : "was"} left out.`
         : undefined;
-    if (!shouldAskForFeedback()) {
-      toast.success("Exported to GOOD format!", note ? { description: note } : undefined);
-      return;
+    toast.success(
+      "Exported to GOOD format!",
+      note ? { description: note } : undefined,
+    );
+
+    const askFeedback = shouldAskForFeedback();
+    if (askFeedback) {
+      // Right after an export is also a good moment to offer feedback if due
+      markFeedbackAsked();
+      preloadSendFeedbackModal();
     }
-    // Right after an export is a good moment to ask how the scan went
-    markFeedbackAsked();
-    preloadSendFeedbackModal();
-    toast.success("Exported to GOOD format!", {
-      description: [note, "How did the scan go? A quick note helps make GI Helper better."].filter(Boolean).join(" "),
-      action: { label: "Give feedback", onClick: () => setFeedbackOpen(true) },
-      duration: 12000,
-    });
+    setExportSupportState({ skippedArtifacts: skipped, askFeedback });
   }, [total, buildDocument, counts]);
 
   return (
@@ -175,8 +222,9 @@ export function InventoryShell({ children }: { children: React.ReactNode }) {
                   </h1>
                 </div>
                 <p className="max-w-2xl text-xs text-white/80 sm:text-sm">
-                  Your materials, characters, weapons and artifacts, saved in this browser. Scan or
-                  import a GOOD file, fix anything, then export to GOOD for your optimizer.
+                  Your materials, characters, weapons and artifacts, saved in
+                  this browser. Scan or import a GOOD file, fix anything, then
+                  export to GOOD for your optimizer.
                 </p>
               </div>
 
@@ -191,6 +239,8 @@ export function InventoryShell({ children }: { children: React.ReactNode }) {
                 {hydrated && total > 0 && (
                   <button
                     onClick={handleExport}
+                    onPointerEnter={preloadExportSupportModal}
+                    onFocus={preloadExportSupportModal}
                     className="glass-btn glass-btn--primary flex-1 justify-center whitespace-nowrap px-5 py-2 text-sm sm:flex-none"
                   >
                     <Download className="h-4 w-4" /> Export .GOOD
@@ -201,7 +251,10 @@ export function InventoryShell({ children }: { children: React.ReactNode }) {
           </div>
 
           {/* Scrolls sideways on narrow phones instead of widening the page */}
-          <div ref={tabsRowRef} className="no-scrollbar -mx-4 -my-3 flex overflow-x-auto px-4 py-3">
+          <div
+            ref={tabsRowRef}
+            className="no-scrollbar -mx-4 -my-3 flex overflow-x-auto px-4 py-3"
+          >
             <PillNav
               ariaLabel="Inventory sections"
               // shrink-0: keep its width and let the row scroll, rather than squeeze the labels
@@ -219,7 +272,21 @@ export function InventoryShell({ children }: { children: React.ReactNode }) {
         </div>
 
         {importOpen && (
-          <LazyImportGOODModal onClose={() => setImportOpen(false)} onImported={handleImported} />
+          <LazyImportGOODModal
+            onClose={() => setImportOpen(false)}
+            onImported={handleImported}
+          />
+        )}
+        {exportSupportState && (
+          <LazyExportSupportModal
+            skippedArtifacts={exportSupportState.skippedArtifacts}
+            showFeedbackPrompt={exportSupportState.askFeedback}
+            onClose={() => setExportSupportState(null)}
+            onFeedback={() => {
+              setExportSupportState(null);
+              setFeedbackOpen(true);
+            }}
+          />
         )}
         {feedbackOpen && (
           <LazySendFeedbackModal
