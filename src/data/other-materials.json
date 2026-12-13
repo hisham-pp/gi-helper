@@ -971,6 +971,30 @@
     "order": 10083
   },
   {
+    "id": "fairy-wormwood",
+    "name": "Fairy Wormwood",
+    "description": "A curious variety of wormwood that grows in Teplo Oasis. As it takes root, the plant draws minerals from deep beneath the earth, causing crystal-like deposits to form across its leaves.",
+    "type": "OTHER_MATERIAL",
+    "category": "SPECIALTY",
+    "region": "Snezhnaya",
+    "rarity": 1,
+    "image": "/images/material-thumbs/fairy-wormwood.webp",
+    "sortRank": 318,
+    "order": 10084
+  },
+  {
+    "id": "kristallfold",
+    "name": "Kristallfold",
+    "description": "A peculiar mushroom that grows along the veins of the Kresnik Kristall, named for its ridged cap, which resembles a pleated parasol carved from crystal.",
+    "type": "OTHER_MATERIAL",
+    "category": "SPECIALTY",
+    "region": "Snezhnaya",
+    "rarity": 1,
+    "image": "/images/material-thumbs/kristallfold.webp",
+    "sortRank": 318,
+    "order": 10085
+  },
+  {
     "id": "frostfairy-flower",
     "name": "Frostfairy Flower",
     "description": "A sacred flower that blooms no matter how harsh the wind and snow. It always radiates a faint, mesmerizing glow that draws the hearts of all who see it.",
@@ -980,7 +1004,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/frostfairy-flower.webp",
     "sortRank": 318,
-    "order": 10084
+    "order": 10086
   },
   {
     "id": "flockingweed",
@@ -992,7 +1016,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/flockingweed.webp",
     "sortRank": 318,
-    "order": 10085
+    "order": 10087
   },
   {
     "id": "golden-fern",
@@ -1004,7 +1028,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/golden-fern.webp",
     "sortRank": 318,
-    "order": 10086
+    "order": 10088
   },
   {
     "id": "horsetail",
@@ -1015,7 +1039,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/horsetail.webp",
     "sortRank": 320,
-    "order": 10087
+    "order": 10089
   },
   {
     "id": "mist-flower-corolla",
@@ -1026,7 +1050,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/mist-flower-corolla.webp",
     "sortRank": 320,
-    "order": 10088
+    "order": 10090
   },
   {
     "id": "flaming-flower-stamen",
@@ -1037,7 +1061,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/flaming-flower-stamen.webp",
     "sortRank": 320,
-    "order": 10089
+    "order": 10091
   },
   {
     "id": "electro-crystal",
@@ -1048,7 +1072,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/electro-crystal.webp",
     "sortRank": 320,
-    "order": 10090
+    "order": 10092
   },
   {
     "id": "butterfly-wings",
@@ -1059,7 +1083,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/butterfly-wings.webp",
     "sortRank": 320,
-    "order": 10091
+    "order": 10093
   },
   {
     "id": "frog",
@@ -1070,7 +1094,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/frog.webp",
     "sortRank": 320,
-    "order": 10092
+    "order": 10094
   },
   {
     "id": "luminescent-spine",
@@ -1081,7 +1105,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/luminescent-spine.webp",
     "sortRank": 320,
-    "order": 10093
+    "order": 10095
   },
   {
     "id": "lizard-tail",
@@ -1092,7 +1116,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/lizard-tail.webp",
     "sortRank": 320,
-    "order": 10094
+    "order": 10096
   },
   {
     "id": "crystal-core",
@@ -1103,7 +1127,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/crystal-core.webp",
     "sortRank": 320,
-    "order": 10095
+    "order": 10097
   },
   {
     "id": "loach-pearl",
@@ -1114,7 +1138,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/loach-pearl.webp",
     "sortRank": 320,
-    "order": 10096
+    "order": 10098
   },
   {
     "id": "viparyas",
@@ -1125,7 +1149,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/viparyas.webp",
     "sortRank": 320,
-    "order": 10097
+    "order": 10099
   },
   {
     "id": "pluie-lotus",
@@ -1136,7 +1160,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/pluie-lotus.webp",
     "sortRank": 320,
-    "order": 10098
+    "order": 10100
   },
   {
     "id": "cacahuatl",
@@ -1147,7 +1171,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/cacahuatl.webp",
     "sortRank": 320,
-    "order": 10099
+    "order": 10101
   },
   {
     "id": "embercore-flower",
@@ -1158,7 +1182,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/embercore-flower.webp",
     "sortRank": 320,
-    "order": 10100
+    "order": 10102
   },
   {
     "id": "icy-pebble",
@@ -1169,7 +1193,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/icy-pebble.webp",
     "sortRank": 320,
-    "order": 10101
+    "order": 10103
   },
   {
     "id": "nocturnal-blossom",
@@ -1180,7 +1204,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/nocturnal-blossom.webp",
     "sortRank": 320,
-    "order": 10102
+    "order": 10104
   },
   {
     "id": "lumifluorite",
@@ -1191,7 +1215,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/lumifluorite.webp",
     "sortRank": 320,
-    "order": 10103
+    "order": 10105
   },
   {
     "id": "mushroom",
@@ -1202,7 +1226,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/mushroom.webp",
     "sortRank": 321,
-    "order": 10104
+    "order": 10106
   },
   {
     "id": "sweet-flower",
@@ -1213,7 +1237,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/sweet-flower.webp",
     "sortRank": 321,
-    "order": 10105
+    "order": 10107
   },
   {
     "id": "carrot",
@@ -1224,7 +1248,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/carrot.webp",
     "sortRank": 321,
-    "order": 10106
+    "order": 10108
   },
   {
     "id": "radish",
@@ -1235,7 +1259,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/radish.webp",
     "sortRank": 321,
-    "order": 10107
+    "order": 10109
   },
   {
     "id": "snapdragon",
@@ -1246,7 +1270,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/snapdragon.webp",
     "sortRank": 321,
-    "order": 10108
+    "order": 10110
   },
   {
     "id": "mint",
@@ -1257,7 +1281,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/mint.webp",
     "sortRank": 321,
-    "order": 10109
+    "order": 10111
   },
   {
     "id": "wheat",
@@ -1268,7 +1292,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/wheat.webp",
     "sortRank": 321,
-    "order": 10110
+    "order": 10112
   },
   {
     "id": "cabbage",
@@ -1279,7 +1303,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/cabbage.webp",
     "sortRank": 321,
-    "order": 10111
+    "order": 10113
   },
   {
     "id": "silver-lotus",
@@ -1290,7 +1314,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/silver-lotus.webp",
     "sortRank": 321,
-    "order": 10112
+    "order": 10114
   },
   {
     "id": "pinecone",
@@ -1301,7 +1325,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/pinecone.webp",
     "sortRank": 321,
-    "order": 10113
+    "order": 10115
   },
   {
     "id": "lotus-head",
@@ -1312,7 +1336,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/lotus-head.webp",
     "sortRank": 321,
-    "order": 10114
+    "order": 10116
   },
   {
     "id": "berry",
@@ -1323,7 +1347,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/berry.webp",
     "sortRank": 321,
-    "order": 10115
+    "order": 10117
   },
   {
     "id": "raw-meat",
@@ -1334,7 +1358,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/raw-meat.webp",
     "sortRank": 321,
-    "order": 10116
+    "order": 10118
   },
   {
     "id": "bird-egg",
@@ -1345,7 +1369,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/bird-egg.webp",
     "sortRank": 321,
-    "order": 10117
+    "order": 10119
   },
   {
     "id": "matsutake",
@@ -1356,7 +1380,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/matsutake.webp",
     "sortRank": 321,
-    "order": 10118
+    "order": 10120
   },
   {
     "id": "fowl",
@@ -1367,7 +1391,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/fowl.webp",
     "sortRank": 321,
-    "order": 10119
+    "order": 10121
   },
   {
     "id": "crab",
@@ -1378,7 +1402,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/crab.webp",
     "sortRank": 321,
-    "order": 10120
+    "order": 10122
   },
   {
     "id": "salt",
@@ -1389,7 +1413,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/salt.webp",
     "sortRank": 321,
-    "order": 10121
+    "order": 10123
   },
   {
     "id": "onion",
@@ -1400,7 +1424,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/onion.webp",
     "sortRank": 321,
-    "order": 10122
+    "order": 10124
   },
   {
     "id": "pepper",
@@ -1411,7 +1435,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/pepper.webp",
     "sortRank": 321,
-    "order": 10123
+    "order": 10125
   },
   {
     "id": "milk",
@@ -1422,7 +1446,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/milk.webp",
     "sortRank": 321,
-    "order": 10124
+    "order": 10126
   },
   {
     "id": "tomato",
@@ -1433,7 +1457,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/tomato.webp",
     "sortRank": 321,
-    "order": 10125
+    "order": 10127
   },
   {
     "id": "potato",
@@ -1444,7 +1468,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/potato.webp",
     "sortRank": 321,
-    "order": 10126
+    "order": 10128
   },
   {
     "id": "fish",
@@ -1455,7 +1479,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/fish.webp",
     "sortRank": 321,
-    "order": 10127
+    "order": 10129
   },
   {
     "id": "tofu",
@@ -1466,7 +1490,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/tofu.webp",
     "sortRank": 321,
-    "order": 10128
+    "order": 10130
   },
   {
     "id": "almond",
@@ -1477,7 +1501,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/almond.webp",
     "sortRank": 321,
-    "order": 10129
+    "order": 10131
   },
   {
     "id": "bamboo-shoot",
@@ -1488,7 +1512,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/bamboo-shoot.webp",
     "sortRank": 321,
-    "order": 10130
+    "order": 10132
   },
   {
     "id": "rice",
@@ -1499,7 +1523,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/rice.webp",
     "sortRank": 321,
-    "order": 10131
+    "order": 10133
   },
   {
     "id": "shrimp-meat",
@@ -1510,7 +1534,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/shrimp-meat.webp",
     "sortRank": 321,
-    "order": 10132
+    "order": 10134
   },
   {
     "id": "chilled-meat",
@@ -1521,7 +1545,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/chilled-meat.webp",
     "sortRank": 321,
-    "order": 10133
+    "order": 10135
   },
   {
     "id": "eel-meat",
@@ -1532,7 +1556,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/eel-meat.webp",
     "sortRank": 321,
-    "order": 10134
+    "order": 10136
   },
   {
     "id": "glabrous-beans",
@@ -1543,7 +1567,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/glabrous-beans.webp",
     "sortRank": 321,
-    "order": 10135
+    "order": 10137
   },
   {
     "id": "mysterious-meat",
@@ -1554,7 +1578,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/mysterious-meat.webp",
     "sortRank": 321,
-    "order": 10136
+    "order": 10138
   },
   {
     "id": "coffee-beans",
@@ -1565,7 +1589,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/coffee-beans.webp",
     "sortRank": 321,
-    "order": 10137
+    "order": 10139
   },
   {
     "id": "fermented-juice",
@@ -1576,7 +1600,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/fermented-juice.webp",
     "sortRank": 321,
-    "order": 10138
+    "order": 10140
   },
   {
     "id": "rye",
@@ -1587,7 +1611,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/rye.webp",
     "sortRank": 321,
-    "order": 10139
+    "order": 10141
   },
   {
     "id": "seagrass",
@@ -1598,7 +1622,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/seagrass.webp",
     "sortRank": 321,
-    "order": 10140
+    "order": 10142
   },
   {
     "id": "lavender-melon",
@@ -1609,7 +1633,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/lavender-melon.webp",
     "sortRank": 321,
-    "order": 10141
+    "order": 10143
   },
   {
     "id": "harra-fruit",
@@ -1620,7 +1644,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/harra-fruit.webp",
     "sortRank": 321,
-    "order": 10142
+    "order": 10144
   },
   {
     "id": "zaytun-peach",
@@ -1631,7 +1655,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/zaytun-peach.webp",
     "sortRank": 321,
-    "order": 10143
+    "order": 10145
   },
   {
     "id": "sumeru-rose",
@@ -1642,7 +1666,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/sumeru-rose.webp",
     "sortRank": 321,
-    "order": 10144
+    "order": 10146
   },
   {
     "id": "ajilenakh-nut",
@@ -1653,7 +1677,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/ajilenakh-nut.webp",
     "sortRank": 321,
-    "order": 10145
+    "order": 10147
   },
   {
     "id": "marcotte",
@@ -1664,7 +1688,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/marcotte.webp",
     "sortRank": 321,
-    "order": 10146
+    "order": 10148
   },
   {
     "id": "tidalga",
@@ -1675,7 +1699,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/tidalga.webp",
     "sortRank": 321,
-    "order": 10147
+    "order": 10149
   },
   {
     "id": "chenyu-adeptea",
@@ -1686,7 +1710,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/chenyu-adeptea.webp",
     "sortRank": 321,
-    "order": 10148
+    "order": 10150
   },
   {
     "id": "grainfruit",
@@ -1697,7 +1721,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/grainfruit.webp",
     "sortRank": 321,
-    "order": 10149
+    "order": 10151
   },
   {
     "id": "spinel-fruit",
@@ -1708,7 +1732,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/spinel-fruit.webp",
     "sortRank": 321,
-    "order": 10150
+    "order": 10152
   },
   {
     "id": "red-berryshroom",
@@ -1719,7 +1743,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/red-berryshroom.webp",
     "sortRank": 321,
-    "order": 10151
+    "order": 10153
   },
   {
     "id": "lakkaberry",
@@ -1730,7 +1754,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/lakkaberry.webp",
     "sortRank": 321,
-    "order": 10152
+    "order": 10154
   },
   {
     "id": "midsommar-berry",
@@ -1741,7 +1765,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/midsommar-berry.webp",
     "sortRank": 321,
-    "order": 10153
+    "order": 10155
   },
   {
     "id": "windrest-flower",
@@ -1752,7 +1776,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/windrest-flower.webp",
     "sortRank": 321,
-    "order": 10154
+    "order": 10156
   },
   {
     "id": "red-beet",
@@ -1763,7 +1787,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/red-beet.webp",
     "sortRank": 321,
-    "order": 10155
+    "order": 10157
   },
   {
     "id": "glaciafruit",
@@ -1774,7 +1798,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/glaciafruit.webp",
     "sortRank": 321,
-    "order": 10156
+    "order": 10158
   },
   {
     "id": "snowball-flower",
@@ -1785,7 +1809,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/snowball-flower.webp",
     "sortRank": 321,
-    "order": 10157
+    "order": 10159
   },
   {
     "id": "rimecurrant",
@@ -1796,7 +1820,18 @@
     "rarity": 1,
     "image": "/images/material-thumbs/rimecurrant.webp",
     "sortRank": 321,
-    "order": 10158
+    "order": 10160
+  },
+  {
+    "id": "lanternberry",
+    "name": "Lanternberry",
+    "description": "A curious fruit shaped like a tiny lantern. Beneath its husk lies a tart berry that can lend brewed drinks a distinctive flavor.",
+    "type": "OTHER_MATERIAL",
+    "category": "INGREDIENT",
+    "rarity": 1,
+    "image": "/images/material-thumbs/lanternberry.webp",
+    "sortRank": 321,
+    "order": 10161
   },
   {
     "id": "honey",
@@ -1807,7 +1842,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/honey.webp",
     "sortRank": 321,
-    "order": 10159
+    "order": 10162
   },
   {
     "id": "crab-roe",
@@ -1818,7 +1853,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/crab-roe.webp",
     "sortRank": 322,
-    "order": 10160
+    "order": 10163
   },
   {
     "id": "flour",
@@ -1829,7 +1864,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/flour.webp",
     "sortRank": 322,
-    "order": 10161
+    "order": 10164
   },
   {
     "id": "cream",
@@ -1840,7 +1875,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/cream.webp",
     "sortRank": 322,
-    "order": 10162
+    "order": 10165
   },
   {
     "id": "smoked-fowl",
@@ -1851,7 +1886,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/smoked-fowl.webp",
     "sortRank": 322,
-    "order": 10163
+    "order": 10166
   },
   {
     "id": "butter",
@@ -1862,7 +1897,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/butter.webp",
     "sortRank": 322,
-    "order": 10164
+    "order": 10167
   },
   {
     "id": "ham",
@@ -1873,7 +1908,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/ham.webp",
     "sortRank": 322,
-    "order": 10165
+    "order": 10168
   },
   {
     "id": "sugar",
@@ -1884,7 +1919,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/sugar.webp",
     "sortRank": 322,
-    "order": 10166
+    "order": 10169
   },
   {
     "id": "jam",
@@ -1895,7 +1930,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/jam.webp",
     "sortRank": 322,
-    "order": 10167
+    "order": 10170
   },
   {
     "id": "cheese",
@@ -1906,7 +1941,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/cheese.webp",
     "sortRank": 322,
-    "order": 10168
+    "order": 10171
   },
   {
     "id": "bacon",
@@ -1917,7 +1952,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/bacon.webp",
     "sortRank": 322,
-    "order": 10169
+    "order": 10172
   },
   {
     "id": "sausage",
@@ -1928,7 +1963,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/sausage.webp",
     "sortRank": 322,
-    "order": 10170
+    "order": 10173
   },
   {
     "id": "smoked-fish",
@@ -1939,7 +1974,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/smoked-fish.webp",
     "sortRank": 322,
-    "order": 10171
+    "order": 10174
   },
   {
     "id": "dried-fish",
@@ -1950,7 +1985,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/dried-fish.webp",
     "sortRank": 322,
-    "order": 10172
+    "order": 10175
   },
   {
     "id": "spice",
@@ -1961,7 +1996,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/spice.webp",
     "sortRank": 322,
-    "order": 10173
+    "order": 10176
   },
   {
     "id": "smetana",
@@ -1972,7 +2007,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/smetana.webp",
     "sortRank": 322,
-    "order": 10174
+    "order": 10177
   },
   {
     "id": "rye-flour",
@@ -1983,7 +2018,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/rye-flour.webp",
     "sortRank": 322,
-    "order": 10175
+    "order": 10178
   },
   {
     "id": "birch-wood",
@@ -1994,7 +2029,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/birch-wood.webp",
     "sortRank": 330,
-    "order": 10176
+    "order": 10179
   },
   {
     "id": "cuihua-wood",
@@ -2005,7 +2040,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/cuihua-wood.webp",
     "sortRank": 330,
-    "order": 10177
+    "order": 10180
   },
   {
     "id": "pine-wood",
@@ -2016,7 +2051,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/pine-wood.webp",
     "sortRank": 330,
-    "order": 10178
+    "order": 10181
   },
   {
     "id": "sandbearer-wood",
@@ -2027,7 +2062,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/sandbearer-wood.webp",
     "sortRank": 330,
-    "order": 10179
+    "order": 10182
   },
   {
     "id": "bamboo-segment",
@@ -2038,7 +2073,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/bamboo-segment.webp",
     "sortRank": 330,
-    "order": 10180
+    "order": 10183
   },
   {
     "id": "fragrant-cedar-wood",
@@ -2049,7 +2084,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/fragrant-cedar-wood.webp",
     "sortRank": 330,
-    "order": 10181
+    "order": 10184
   },
   {
     "id": "fir-wood",
@@ -2060,7 +2095,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/fir-wood.webp",
     "sortRank": 330,
-    "order": 10182
+    "order": 10185
   },
   {
     "id": "yumemiru-wood",
@@ -2071,7 +2106,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/yumemiru-wood.webp",
     "sortRank": 330,
-    "order": 10183
+    "order": 10186
   },
   {
     "id": "maple-wood",
@@ -2082,7 +2117,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/maple-wood.webp",
     "sortRank": 330,
-    "order": 10184
+    "order": 10187
   },
   {
     "id": "aralia-wood",
@@ -2093,7 +2128,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/aralia-wood.webp",
     "sortRank": 330,
-    "order": 10185
+    "order": 10188
   },
   {
     "id": "otogi-wood",
@@ -2104,7 +2139,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/otogi-wood.webp",
     "sortRank": 330,
-    "order": 10186
+    "order": 10189
   },
   {
     "id": "brightwood",
@@ -2115,7 +2150,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/brightwood.webp",
     "sortRank": 330,
-    "order": 10187
+    "order": 10190
   },
   {
     "id": "karmaphala-wood",
@@ -2126,7 +2161,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/karmaphala-wood.webp",
     "sortRank": 330,
-    "order": 10188
+    "order": 10191
   },
   {
     "id": "adhigama-wood",
@@ -2137,7 +2172,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/adhigama-wood.webp",
     "sortRank": 330,
-    "order": 10189
+    "order": 10192
   },
   {
     "id": "mountain-date-wood",
@@ -2148,7 +2183,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/mountain-date-wood.webp",
     "sortRank": 330,
-    "order": 10190
+    "order": 10193
   },
   {
     "id": "athel-wood",
@@ -2159,7 +2194,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/athel-wood.webp",
     "sortRank": 330,
-    "order": 10191
+    "order": 10194
   },
   {
     "id": "mallow-wood",
@@ -2170,7 +2205,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/mallow-wood.webp",
     "sortRank": 330,
-    "order": 10192
+    "order": 10195
   },
   {
     "id": "linden-wood",
@@ -2181,7 +2216,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/linden-wood.webp",
     "sortRank": 330,
-    "order": 10193
+    "order": 10196
   },
   {
     "id": "ash-wood",
@@ -2192,7 +2227,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/ash-wood.webp",
     "sortRank": 330,
-    "order": 10194
+    "order": 10197
   },
   {
     "id": "cypress-wood",
@@ -2203,7 +2238,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/cypress-wood.webp",
     "sortRank": 330,
-    "order": 10195
+    "order": 10198
   },
   {
     "id": "torch-wood",
@@ -2214,7 +2249,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/torch-wood.webp",
     "sortRank": 330,
-    "order": 10196
+    "order": 10199
   },
   {
     "id": "white-chestnut-oak-wood",
@@ -2225,7 +2260,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/white-chestnut-oak-wood.webp",
     "sortRank": 330,
-    "order": 10197
+    "order": 10200
   },
   {
     "id": "ashen-aratiku-wood",
@@ -2236,7 +2271,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/ashen-aratiku-wood.webp",
     "sortRank": 330,
-    "order": 10198
+    "order": 10201
   },
   {
     "id": "flammabomb-wood",
@@ -2247,7 +2282,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/flammabomb-wood.webp",
     "sortRank": 330,
-    "order": 10199
+    "order": 10202
   },
   {
     "id": "peach-palm-wood",
@@ -2258,7 +2293,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/peach-palm-wood.webp",
     "sortRank": 330,
-    "order": 10200
+    "order": 10203
   },
   {
     "id": "silver-fir-wood",
@@ -2269,7 +2304,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/silver-fir-wood.webp",
     "sortRank": 330,
-    "order": 10201
+    "order": 10204
   },
   {
     "id": "hazelnut-wood",
@@ -2280,7 +2315,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/hazelnut-wood.webp",
     "sortRank": 330,
-    "order": 10202
+    "order": 10205
   },
   {
     "id": "pedunculate-oak-wood",
@@ -2291,7 +2326,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/pedunculate-oak-wood.webp",
     "sortRank": 330,
-    "order": 10203
+    "order": 10206
   },
   {
     "id": "alder-wood",
@@ -2302,7 +2337,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/alder-wood.webp",
     "sortRank": 330,
-    "order": 10204
+    "order": 10207
   },
   {
     "id": "snow-poplar-wood",
@@ -2313,7 +2348,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/snow-poplar-wood.webp",
     "sortRank": 330,
-    "order": 10205
+    "order": 10208
   },
   {
     "id": "white-birch-wood",
@@ -2324,7 +2359,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/white-birch-wood.webp",
     "sortRank": 330,
-    "order": 10206
+    "order": 10209
   },
   {
     "id": "bluebeech-wood",
@@ -2335,7 +2370,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/bluebeech-wood.webp",
     "sortRank": 330,
-    "order": 10207
+    "order": 10210
   },
   {
     "id": "larch-wood",
@@ -2346,7 +2381,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/larch-wood.webp",
     "sortRank": 330,
-    "order": 10208
+    "order": 10211
   },
   {
     "id": "fabric",
@@ -2357,7 +2392,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/fabric.webp",
     "sortRank": 331,
-    "order": 10209
+    "order": 10212
   },
   {
     "id": "red-dye",
@@ -2368,7 +2403,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/red-dye.webp",
     "sortRank": 331,
-    "order": 10210
+    "order": 10213
   },
   {
     "id": "yellow-dye",
@@ -2379,7 +2414,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/yellow-dye.webp",
     "sortRank": 331,
-    "order": 10211
+    "order": 10214
   },
   {
     "id": "blue-dye",
@@ -2390,7 +2425,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/blue-dye.webp",
     "sortRank": 331,
-    "order": 10212
+    "order": 10215
   },
   {
     "id": "fruit-paste-bait",
@@ -2401,7 +2436,7 @@
     "rarity": 2,
     "image": "/images/material-thumbs/fruit-paste-bait.webp",
     "sortRank": 340,
-    "order": 10213
+    "order": 10216
   },
   {
     "id": "redrot-bait",
@@ -2412,7 +2447,7 @@
     "rarity": 2,
     "image": "/images/material-thumbs/redrot-bait.webp",
     "sortRank": 340,
-    "order": 10214
+    "order": 10217
   },
   {
     "id": "false-worm-bait",
@@ -2423,7 +2458,7 @@
     "rarity": 2,
     "image": "/images/material-thumbs/false-worm-bait.webp",
     "sortRank": 340,
-    "order": 10215
+    "order": 10218
   },
   {
     "id": "fake-fly-bait",
@@ -2434,7 +2469,7 @@
     "rarity": 2,
     "image": "/images/material-thumbs/fake-fly-bait.webp",
     "sortRank": 340,
-    "order": 10216
+    "order": 10219
   },
   {
     "id": "glowgrass-bait",
@@ -2445,7 +2480,7 @@
     "rarity": 2,
     "image": "/images/material-thumbs/glowgrass-bait.webp",
     "sortRank": 340,
-    "order": 10217
+    "order": 10220
   },
   {
     "id": "sugardew-bait",
@@ -2456,7 +2491,7 @@
     "rarity": 2,
     "image": "/images/material-thumbs/sugardew-bait.webp",
     "sortRank": 340,
-    "order": 10218
+    "order": 10221
   },
   {
     "id": "sour-bait",
@@ -2467,7 +2502,7 @@
     "rarity": 2,
     "image": "/images/material-thumbs/sour-bait.webp",
     "sortRank": 340,
-    "order": 10219
+    "order": 10222
   },
   {
     "id": "flashing-maintenance-mek-bait",
@@ -2478,7 +2513,7 @@
     "rarity": 2,
     "image": "/images/material-thumbs/flashing-maintenance-mek-bait.webp",
     "sortRank": 340,
-    "order": 10220
+    "order": 10223
   },
   {
     "id": "spinelgrain-bait",
@@ -2489,7 +2524,7 @@
     "rarity": 2,
     "image": "/images/material-thumbs/spinelgrain-bait.webp",
     "sortRank": 340,
-    "order": 10221
+    "order": 10224
   },
   {
     "id": "emberglow-bait",
@@ -2500,7 +2535,7 @@
     "rarity": 2,
     "image": "/images/material-thumbs/emberglow-bait.webp",
     "sortRank": 340,
-    "order": 10222
+    "order": 10225
   },
   {
     "id": "berry-bait",
@@ -2511,7 +2546,7 @@
     "rarity": 2,
     "image": "/images/material-thumbs/berry-bait.webp",
     "sortRank": 340,
-    "order": 10223
+    "order": 10226
   },
   {
     "id": "refreshing-lakka-bait",
@@ -2522,7 +2557,7 @@
     "rarity": 2,
     "image": "/images/material-thumbs/refreshing-lakka-bait.webp",
     "sortRank": 340,
-    "order": 10224
+    "order": 10227
   },
   {
     "id": "glimmering-bait",
@@ -2533,7 +2568,7 @@
     "rarity": 2,
     "image": "/images/material-thumbs/glimmering-bait.webp",
     "sortRank": 340,
-    "order": 10225
+    "order": 10228
   },
   {
     "id": "medaka",
@@ -2544,7 +2579,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/medaka.webp",
     "sortRank": 341,
-    "order": 10226
+    "order": 10229
   },
   {
     "id": "glaze-medaka",
@@ -2555,7 +2590,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/glaze-medaka.webp",
     "sortRank": 341,
-    "order": 10227
+    "order": 10230
   },
   {
     "id": "sweet-flower-medaka",
@@ -2566,7 +2601,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/sweet-flower-medaka.webp",
     "sortRank": 341,
-    "order": 10228
+    "order": 10231
   },
   {
     "id": "aizen-medaka",
@@ -2577,7 +2612,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/aizen-medaka.webp",
     "sortRank": 341,
-    "order": 10229
+    "order": 10232
   },
   {
     "id": "dawncatcher",
@@ -2588,7 +2623,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/dawncatcher.webp",
     "sortRank": 341,
-    "order": 10230
+    "order": 10233
   },
   {
     "id": "crystalfish",
@@ -2599,7 +2634,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/crystalfish.webp",
     "sortRank": 341,
-    "order": 10231
+    "order": 10234
   },
   {
     "id": "lunged-stickleback",
@@ -2610,7 +2645,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/lunged-stickleback.webp",
     "sortRank": 341,
-    "order": 10232
+    "order": 10235
   },
   {
     "id": "betta",
@@ -2621,7 +2656,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/betta.webp",
     "sortRank": 341,
-    "order": 10233
+    "order": 10236
   },
   {
     "id": "venomspine-fish",
@@ -2632,7 +2667,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/venomspine-fish.webp",
     "sortRank": 341,
-    "order": 10234
+    "order": 10237
   },
   {
     "id": "akai-maou",
@@ -2643,7 +2678,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/akai-maou.webp",
     "sortRank": 341,
-    "order": 10235
+    "order": 10238
   },
   {
     "id": "snowstrider",
@@ -2654,7 +2689,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/snowstrider.webp",
     "sortRank": 341,
-    "order": 10236
+    "order": 10239
   },
   {
     "id": "golden-koi",
@@ -2665,7 +2700,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/golden-koi.webp",
     "sortRank": 341,
-    "order": 10237
+    "order": 10240
   },
   {
     "id": "rusty-koi",
@@ -2676,7 +2711,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/rusty-koi.webp",
     "sortRank": 341,
-    "order": 10238
+    "order": 10241
   },
   {
     "id": "cerulean-doppeldrake",
@@ -2687,7 +2722,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/cerulean-doppeldrake.webp",
     "sortRank": 341,
-    "order": 10239
+    "order": 10242
   },
   {
     "id": "brown-shirakodai",
@@ -2698,7 +2733,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/brown-shirakodai.webp",
     "sortRank": 342,
-    "order": 10240
+    "order": 10243
   },
   {
     "id": "purple-shirakodai",
@@ -2709,7 +2744,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/purple-shirakodai.webp",
     "sortRank": 342,
-    "order": 10241
+    "order": 10244
   },
   {
     "id": "tea-colored-shirakodai",
@@ -2720,7 +2755,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/tea-colored-shirakodai.webp",
     "sortRank": 342,
-    "order": 10242
+    "order": 10245
   },
   {
     "id": "abiding-angelfish",
@@ -2731,7 +2766,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/abiding-angelfish.webp",
     "sortRank": 342,
-    "order": 10243
+    "order": 10246
   },
   {
     "id": "raimei-angelfish",
@@ -2742,7 +2777,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/raimei-angelfish.webp",
     "sortRank": 342,
-    "order": 10244
+    "order": 10247
   },
   {
     "id": "pufferfish",
@@ -2753,7 +2788,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/pufferfish.webp",
     "sortRank": 342,
-    "order": 10245
+    "order": 10248
   },
   {
     "id": "bitter-pufferfish",
@@ -2764,7 +2799,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/bitter-pufferfish.webp",
     "sortRank": 342,
-    "order": 10246
+    "order": 10249
   },
   {
     "id": "divda-ray",
@@ -2775,7 +2810,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/divda-ray.webp",
     "sortRank": 342,
-    "order": 10247
+    "order": 10250
   },
   {
     "id": "formalo-ray",
@@ -2786,7 +2821,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/formalo-ray.webp",
     "sortRank": 342,
-    "order": 10248
+    "order": 10251
   },
   {
     "id": "true-fruit-angler",
@@ -2797,7 +2832,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/true-fruit-angler.webp",
     "sortRank": 342,
-    "order": 10249
+    "order": 10252
   },
   {
     "id": "peach-of-the-deep-waves",
@@ -2808,7 +2843,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/peach-of-the-deep-waves.webp",
     "sortRank": 342,
-    "order": 10250
+    "order": 10253
   },
   {
     "id": "sandstorm-angler",
@@ -2819,7 +2854,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/sandstorm-angler.webp",
     "sortRank": 342,
-    "order": 10251
+    "order": 10254
   },
   {
     "id": "sunset-cloud-angler",
@@ -2830,7 +2865,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/sunset-cloud-angler.webp",
     "sortRank": 342,
-    "order": 10252
+    "order": 10255
   },
   {
     "id": "lazurite-axe-marlin",
@@ -2841,7 +2876,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/lazurite-axe-marlin.webp",
     "sortRank": 342,
-    "order": 10253
+    "order": 10256
   },
   {
     "id": "halcyon-jade-axe-marlin",
@@ -2852,7 +2887,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/halcyon-jade-axe-marlin.webp",
     "sortRank": 342,
-    "order": 10254
+    "order": 10257
   },
   {
     "id": "streaming-axe-marlin",
@@ -2863,7 +2898,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/streaming-axe-marlin.webp",
     "sortRank": 342,
-    "order": 10255
+    "order": 10258
   },
   {
     "id": "rippling-heartfeather-bass",
@@ -2874,7 +2909,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/rippling-heartfeather-bass.webp",
     "sortRank": 342,
-    "order": 10256
+    "order": 10259
   },
   {
     "id": "blazing-heartfeather-bass",
@@ -2885,7 +2920,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/blazing-heartfeather-bass.webp",
     "sortRank": 342,
-    "order": 10257
+    "order": 10260
   },
   {
     "id": "jade-heartfeather-bass",
@@ -2896,7 +2931,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/jade-heartfeather-bass.webp",
     "sortRank": 342,
-    "order": 10258
+    "order": 10261
   },
   {
     "id": "maintenance-mek-initial-configuration",
@@ -2907,7 +2942,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/maintenance-mek-initial-configuration.webp",
     "sortRank": 343,
-    "order": 10259
+    "order": 10262
   },
   {
     "id": "maintenance-mek-water-body-cleaner",
@@ -2918,7 +2953,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/maintenance-mek-water-body-cleaner.webp",
     "sortRank": 343,
-    "order": 10260
+    "order": 10263
   },
   {
     "id": "maintenance-mek-situation-controller",
@@ -2929,7 +2964,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/maintenance-mek-situation-controller.webp",
     "sortRank": 343,
-    "order": 10261
+    "order": 10264
   },
   {
     "id": "maintenance-mek-platinum-collection",
@@ -2940,7 +2975,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/maintenance-mek-platinum-collection.webp",
     "sortRank": 343,
-    "order": 10262
+    "order": 10265
   },
   {
     "id": "maintenance-mek-gold-leader",
@@ -2951,7 +2986,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/maintenance-mek-gold-leader.webp",
     "sortRank": 343,
-    "order": 10263
+    "order": 10266
   },
   {
     "id": "floral-rapidfighting-fish",
@@ -2962,7 +2997,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/floral-rapidfighting-fish.webp",
     "sortRank": 344,
-    "order": 10264
+    "order": 10267
   },
   {
     "id": "diving-rapidfighting-fish",
@@ -2973,7 +3008,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/diving-rapidfighting-fish.webp",
     "sortRank": 344,
-    "order": 10265
+    "order": 10268
   },
   {
     "id": "magma-rapidfighting-fish",
@@ -2984,7 +3019,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/magma-rapidfighting-fish.webp",
     "sortRank": 344,
-    "order": 10266
+    "order": 10269
   },
   {
     "id": "greenwave-sunfish",
@@ -2995,7 +3030,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/greenwave-sunfish.webp",
     "sortRank": 344,
-    "order": 10267
+    "order": 10270
   },
   {
     "id": "dusk-sunfish",
@@ -3006,7 +3041,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/dusk-sunfish.webp",
     "sortRank": 344,
-    "order": 10268
+    "order": 10271
   },
   {
     "id": "phony-phlogiston-unihornfish",
@@ -3017,7 +3052,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/phony-phlogiston-unihornfish.webp",
     "sortRank": 344,
-    "order": 10269
+    "order": 10272
   },
   {
     "id": "pseudoshark-unihornfish",
@@ -3028,7 +3063,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/pseudoshark-unihornfish.webp",
     "sortRank": 344,
-    "order": 10270
+    "order": 10273
   },
   {
     "id": "secret-source-scout-sweeper",
@@ -3039,7 +3074,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/secret-source-scout-sweeper.webp",
     "sortRank": 344,
-    "order": 10271
+    "order": 10274
   },
   {
     "id": "common-axehead-fish",
@@ -3050,7 +3085,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/common-axehead-fish.webp",
     "sortRank": 345,
-    "order": 10272
+    "order": 10275
   },
   {
     "id": "frosted-axehead-fish",
@@ -3061,7 +3096,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/frosted-axehead-fish.webp",
     "sortRank": 345,
-    "order": 10273
+    "order": 10276
   },
   {
     "id": "blazing-axehead-fish",
@@ -3072,7 +3107,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/blazing-axehead-fish.webp",
     "sortRank": 345,
-    "order": 10274
+    "order": 10277
   },
   {
     "id": "veggie-mauler-shark",
@@ -3083,7 +3118,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/veggie-mauler-shark.webp",
     "sortRank": 345,
-    "order": 10275
+    "order": 10278
   },
   {
     "id": "neon-mauler-shark",
@@ -3094,7 +3129,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/neon-mauler-shark.webp",
     "sortRank": 345,
-    "order": 10276
+    "order": 10279
   },
   {
     "id": "azuregaze-crystal-eye",
@@ -3105,7 +3140,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/azuregaze-crystal-eye.webp",
     "sortRank": 345,
-    "order": 10277
+    "order": 10280
   },
   {
     "id": "nightgaze-crystal-eye",
@@ -3116,7 +3151,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/nightgaze-crystal-eye.webp",
     "sortRank": 345,
-    "order": 10278
+    "order": 10281
   },
   {
     "id": "charcoal-snowfin",
@@ -3127,7 +3162,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/charcoal-snowfin.webp",
     "sortRank": 346,
-    "order": 10279
+    "order": 10282
   },
   {
     "id": "cream-snowfin",
@@ -3138,7 +3173,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/cream-snowfin.webp",
     "sortRank": 346,
-    "order": 10280
+    "order": 10283
   },
   {
     "id": "moonlight-snowfin",
@@ -3149,7 +3184,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/moonlight-snowfin.webp",
     "sortRank": 346,
-    "order": 10281
+    "order": 10284
   },
   {
     "id": "ruby-starbloom-fish",
@@ -3160,7 +3195,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/ruby-starbloom-fish.webp",
     "sortRank": 346,
-    "order": 10282
+    "order": 10285
   },
   {
     "id": "frostpetal-starbloom-fish",
@@ -3171,7 +3206,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/frostpetal-starbloom-fish.webp",
     "sortRank": 346,
-    "order": 10283
+    "order": 10286
   },
   {
     "id": "iridescent-starbloom-fish",
@@ -3182,7 +3217,7 @@
     "rarity": 3,
     "image": "/images/material-thumbs/iridescent-starbloom-fish.webp",
     "sortRank": 346,
-    "order": 10284
+    "order": 10287
   },
   {
     "id": "small-pretty-crystal",
@@ -3193,7 +3228,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/small-pretty-crystal.webp",
     "sortRank": 430051,
-    "order": 10285
+    "order": 10288
   },
   {
     "id": "medium-pretty-crystal",
@@ -3204,7 +3239,7 @@
     "rarity": 1,
     "image": "/images/material-thumbs/medium-pretty-crystal.webp",
     "sortRank": 430051,
-    "order": 10286
+    "order": 10289
   },
   {
     "id": "big-pretty-crystal",
@@ -3215,6 +3250,6 @@
     "rarity": 1,
     "image": "/images/material-thumbs/big-pretty-crystal.webp",
     "sortRank": 430051,
-    "order": 10287
+    "order": 10290
   }
 ]
