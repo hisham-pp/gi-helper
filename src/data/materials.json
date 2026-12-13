@@ -1360,8 +1360,8 @@
     "rarity": 4,
     "image": "/images/materials/accreted-growth.png",
     "sortRank": 10148,
-    "order": 127,
-    "family": "Volkodlak Brute Materials"
+    "family": "Volkodlak Brute Materials",
+    "order": 127
   },
   {
     "id": "accreted-mass",
@@ -1426,8 +1426,8 @@
     "rarity": 4,
     "image": "/images/materials/snowborn-heart-of-ignorance.png",
     "sortRank": 10150,
-    "order": 133,
-    "family": "Mindless Iceborn Materials"
+    "family": "Mindless Iceborn Materials",
+    "order": 133
   },
   {
     "id": "snowborn-mirrorheart",
@@ -1437,8 +1437,8 @@
     "rarity": 3,
     "image": "/images/materials/snowborn-mirrorheart.png",
     "sortRank": 10150,
-    "order": 134,
-    "family": "Mindless Iceborn Materials"
+    "family": "Mindless Iceborn Materials",
+    "order": 134
   },
   {
     "id": "snowborn-heartshard",
@@ -1448,8 +1448,8 @@
     "rarity": 2,
     "image": "/images/materials/snowborn-heartshard.png",
     "sortRank": 10150,
-    "order": 135,
-    "family": "Mindless Iceborn Materials"
+    "family": "Mindless Iceborn Materials",
+    "order": 135
   },
   {
     "id": "slime-concentrate",
@@ -2998,8 +2998,8 @@
     "rarity": 4,
     "image": "/images/materials/shattered-stability-anchor.png",
     "sortRank": 11101,
-    "order": 276,
-    "family": "Normal Boss Drops"
+    "family": "Normal Boss Drops",
+    "order": 276
   },
   {
     "id": "smoldering-pearl",
