@@ -2211,6 +2211,39 @@
     "order": 204
   },
   {
+    "id": "effulgent-illusion-s-armor",
+    "name": "Effulgent Illusion's Armor",
+    "description": "Armor that fell from the body of the Matrix of Eternally Transcendent Algorithms after it was subdued.\nThe armor of illusion is both a wall and a prison, the armor of righteousness and the cloak of vengeance. For it repays each according to their deeds, so that from the setting of the sun, the name of the king of the heavens shall be feared, and from the rising of the sun, the glory of heaven's supreme truth shall be revered.",
+    "type": "AVATAR_MATERIAL",
+    "rarity": 5,
+    "image": "/images/materials/effulgent-illusion-s-armor.png",
+    "sortRank": 11101,
+    "order": 205,
+    "family": "Matrix of Eternally Transcendent Algorithms Materials"
+  },
+  {
+    "id": "effulgent-illusion-s-crown",
+    "name": "Effulgent Illusion's Crown",
+    "description": "A crown that fell from the brow of the Matrix of Eternally Transcendent Algorithms after it was subdued.\nThe crown of illusion is both truth and delusion, both the helmet of salvation and a splendor that beguiles the world. For it shall proclaim the name of the One upon the throne among all nations, uphold all things through the commands of divine power, and exalt the One upon the throne above all existence in this heaven and earth.",
+    "type": "AVATAR_MATERIAL",
+    "rarity": 5,
+    "image": "/images/materials/effulgent-illusion-s-crown.png",
+    "sortRank": 11101,
+    "order": 206,
+    "family": "Matrix of Eternally Transcendent Algorithms Materials"
+  },
+  {
+    "id": "effulgent-illusion-s-essence",
+    "name": "Effulgent Illusion's Essence",
+    "description": "The essence that emerged from the core of the Matrix of Eternally Transcendent Algorithms after it was subdued.\nThe essence of illusion is both past and future, both the fading memories of countless millennia and the designs that lead to the end of the world. For it understands that the small realm cradled in that cold embrace has now become more important than the entire universe.",
+    "type": "AVATAR_MATERIAL",
+    "rarity": 5,
+    "image": "/images/materials/effulgent-illusion-s-essence.png",
+    "sortRank": 11101,
+    "order": 207,
+    "family": "Matrix of Eternally Transcendent Algorithms Materials"
+  },
+  {
     "id": "elixir-of-the-heretic",
     "name": "Elixir of the Heretic",
     "description": "A vial found in the heretical testing grounds after defeating the false god that usurped the moon.\nFor centuries, self-proclaimed scholars have crawled beneath the weight of the six cardinal prohibitions, their studies little more than circular reasoning and empty words. The pursuit of truth should know no bounds — by this measure, those condemned as heretics by the world are the truest seekers of knowledge.",
@@ -2219,7 +2252,7 @@
     "image": "/images/materials/elixir-of-the-heretic.png",
     "sortRank": 11101,
     "family": "The Doctor Materials",
-    "order": 205
+    "order": 208
   },
   {
     "id": "eroded-horn",
@@ -2230,7 +2263,7 @@
     "image": "/images/materials/eroded-horn.png",
     "sortRank": 11101,
     "family": "Lord of Eroded Primal Fire Materials",
-    "order": 206
+    "order": 209
   },
   {
     "id": "eroded-scale-feather",
@@ -2241,7 +2274,7 @@
     "image": "/images/materials/eroded-scale-feather.png",
     "sortRank": 11101,
     "family": "Lord of Eroded Primal Fire Materials",
-    "order": 207
+    "order": 210
   },
   {
     "id": "eroded-sunfire",
@@ -2252,7 +2285,7 @@
     "image": "/images/materials/eroded-sunfire.png",
     "sortRank": 11101,
     "family": "Lord of Eroded Primal Fire Materials",
-    "order": 208
+    "order": 211
   },
   {
     "id": "everamber",
@@ -2263,7 +2296,7 @@
     "image": "/images/materials/everamber.png",
     "sortRank": 11101,
     "family": "Guardian of Apep's Oasis Materials",
-    "order": 209
+    "order": 212
   },
   {
     "id": "fading-candle",
@@ -2274,7 +2307,7 @@
     "image": "/images/materials/fading-candle.png",
     "sortRank": 11101,
     "family": "The Knave Materials",
-    "order": 210
+    "order": 213
   },
   {
     "id": "gilded-scale",
@@ -2285,7 +2318,7 @@
     "image": "/images/materials/gilded-scale.png",
     "sortRank": 11101,
     "family": "Azhdaha Materials",
-    "order": 211
+    "order": 214
   },
   {
     "id": "hellfire-butterfly",
@@ -2296,7 +2329,7 @@
     "image": "/images/materials/hellfire-butterfly.png",
     "sortRank": 11101,
     "family": "La Signora Materials",
-    "order": 212
+    "order": 215
   },
   {
     "id": "lightless-eye-of-the-maelstrom",
@@ -2307,7 +2340,7 @@
     "image": "/images/materials/lightless-eye-of-the-maelstrom.png",
     "sortRank": 11101,
     "family": "All-Devouring Narwhal Materials",
-    "order": 213
+    "order": 216
   },
   {
     "id": "lightless-mass",
@@ -2318,7 +2351,7 @@
     "image": "/images/materials/lightless-mass.png",
     "sortRank": 11101,
     "family": "All-Devouring Narwhal Materials",
-    "order": 214
+    "order": 217
   },
   {
     "id": "lightless-silk-string",
@@ -2329,7 +2362,7 @@
     "image": "/images/materials/lightless-silk-string.png",
     "sortRank": 11101,
     "family": "All-Devouring Narwhal Materials",
-    "order": 215
+    "order": 218
   },
   {
     "id": "madman-s-restraint",
@@ -2340,7 +2373,7 @@
     "image": "/images/materials/madman-s-restraint.png",
     "sortRank": 11101,
     "family": "The Doctor Materials",
-    "order": 216
+    "order": 219
   },
   {
     "id": "mask-of-the-virtuous-doctor",
@@ -2351,7 +2384,7 @@
     "image": "/images/materials/mask-of-the-virtuous-doctor.png",
     "sortRank": 11101,
     "family": "The Doctor Materials",
-    "order": 217
+    "order": 220
   },
   {
     "id": "mirror-of-mushin",
@@ -2362,7 +2395,7 @@
     "image": "/images/materials/mirror-of-mushin.png",
     "sortRank": 11101,
     "family": "Everlasting Lord of Arcane Wisdom Materials",
-    "order": 218
+    "order": 221
   },
   {
     "id": "molten-moment",
@@ -2373,7 +2406,7 @@
     "image": "/images/materials/molten-moment.png",
     "sortRank": 11101,
     "family": "La Signora Materials",
-    "order": 219
+    "order": 222
   },
   {
     "id": "mudra-of-the-malefic-general",
@@ -2384,7 +2417,7 @@
     "image": "/images/materials/mudra-of-the-malefic-general.png",
     "sortRank": 11101,
     "family": "Magatsu Mitake Narukami no Mikoto Materials",
-    "order": 220
+    "order": 223
   },
   {
     "id": "primordial-greenbloom",
@@ -2395,7 +2428,7 @@
     "image": "/images/materials/primordial-greenbloom.png",
     "sortRank": 11101,
     "family": "Guardian of Apep's Oasis Materials",
-    "order": 221
+    "order": 224
   },
   {
     "id": "profaned-sprout",
@@ -2406,7 +2439,7 @@
     "image": "/images/materials/profaned-sprout.png",
     "sortRank": 11101,
     "family": "Il Dottore Materials",
-    "order": 222
+    "order": 225
   },
   {
     "id": "puppet-strings",
@@ -2417,7 +2450,7 @@
     "image": "/images/materials/puppet-strings.png",
     "sortRank": 11101,
     "family": "Everlasting Lord of Arcane Wisdom Materials",
-    "order": 223
+    "order": 226
   },
   {
     "id": "ring-of-boreas",
@@ -2428,7 +2461,7 @@
     "image": "/images/materials/ring-of-boreas.png",
     "sortRank": 11101,
     "family": "Lupus Boreas Materials",
-    "order": 224
+    "order": 227
   },
   {
     "id": "shadow-of-the-warrior",
@@ -2439,7 +2472,7 @@
     "image": "/images/materials/shadow-of-the-warrior.png",
     "sortRank": 11101,
     "family": "Childe Materials",
-    "order": 225
+    "order": 228
   },
   {
     "id": "shard-of-a-foul-legacy",
@@ -2450,7 +2483,7 @@
     "image": "/images/materials/shard-of-a-foul-legacy.png",
     "sortRank": 11101,
     "family": "Childe Materials",
-    "order": 226
+    "order": 229
   },
   {
     "id": "silken-feather",
@@ -2461,7 +2494,7 @@
     "image": "/images/materials/silken-feather.png",
     "sortRank": 11101,
     "family": "The Knave Materials",
-    "order": 227
+    "order": 230
   },
   {
     "id": "spirit-locket-of-boreas",
@@ -2472,7 +2505,7 @@
     "image": "/images/materials/spirit-locket-of-boreas.png",
     "sortRank": 11101,
     "family": "Lupus Boreas Materials",
-    "order": 228
+    "order": 231
   },
   {
     "id": "tail-of-boreas",
@@ -2483,7 +2516,7 @@
     "image": "/images/materials/tail-of-boreas.png",
     "sortRank": 11101,
     "family": "Lupus Boreas Materials",
-    "order": 229
+    "order": 232
   },
   {
     "id": "tears-of-the-calamitous-god",
@@ -2494,7 +2527,7 @@
     "image": "/images/materials/tears-of-the-calamitous-god.png",
     "sortRank": 11101,
     "family": "Magatsu Mitake Narukami no Mikoto Materials",
-    "order": 230
+    "order": 233
   },
   {
     "id": "the-cornerstone-of-stars-and-flames",
@@ -2504,7 +2537,7 @@
     "rarity": 5,
     "image": "/images/materials/the-cornerstone-of-stars-and-flames.png",
     "sortRank": 11101,
-    "order": 231
+    "order": 234
   },
   {
     "id": "the-meaning-of-aeons",
@@ -2515,7 +2548,7 @@
     "image": "/images/materials/the-meaning-of-aeons.png",
     "sortRank": 11101,
     "family": "Magatsu Mitake Narukami no Mikoto Materials",
-    "order": 232
+    "order": 235
   },
   {
     "id": "tusk-of-monoceros-caeli",
@@ -2526,7 +2559,7 @@
     "image": "/images/materials/tusk-of-monoceros-caeli.png",
     "sortRank": 11101,
     "family": "Childe Materials",
-    "order": 233
+    "order": 236
   },
   {
     "id": "twisted-withered-branch",
@@ -2537,7 +2570,7 @@
     "image": "/images/materials/twisted-withered-branch.png",
     "sortRank": 11101,
     "family": "Il Dottore Materials",
-    "order": 234
+    "order": 237
   },
   {
     "id": "worldspan-fern",
@@ -2548,7 +2581,7 @@
     "image": "/images/materials/worldspan-fern.png",
     "sortRank": 11101,
     "family": "Guardian of Apep's Oasis Materials",
-    "order": 235
+    "order": 238
   },
   {
     "id": "-tourbillon-device-",
@@ -2559,7 +2592,7 @@
     "image": "/images/materials/-tourbillon-device-.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 236
+    "order": 239
   },
   {
     "id": "artificed-spare-clockwork-component-coppelia",
@@ -2570,7 +2603,7 @@
     "image": "/images/materials/artificed-spare-clockwork-component-coppelia.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 237
+    "order": 240
   },
   {
     "id": "artificed-spare-clockwork-component-coppelius",
@@ -2581,7 +2614,7 @@
     "image": "/images/materials/artificed-spare-clockwork-component-coppelius.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 238
+    "order": 241
   },
   {
     "id": "basalt-pillar",
@@ -2592,7 +2625,7 @@
     "image": "/images/materials/basalt-pillar.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 239
+    "order": 242
   },
   {
     "id": "cleansing-heart",
@@ -2603,7 +2636,7 @@
     "image": "/images/materials/cleansing-heart.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 240
+    "order": 243
   },
   {
     "id": "cloudseam-scale",
@@ -2614,7 +2647,7 @@
     "image": "/images/materials/cloudseam-scale.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 241
+    "order": 244
   },
   {
     "id": "crystalline-bloom",
@@ -2625,7 +2658,7 @@
     "image": "/images/materials/crystalline-bloom.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 242
+    "order": 245
   },
   {
     "id": "cyclic-military-kuuvahki-core",
@@ -2636,7 +2669,18 @@
     "image": "/images/materials/cyclic-military-kuuvahki-core.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 243
+    "order": 246
+  },
+  {
+    "id": "damaged-flint",
+    "name": "Damaged Flint",
+    "description": "A flint that is damaged, yet clearly has been carefully preserved.\nIt is said that Aberrant Chimeric Monsters retain some of the traits of their constituent creatures. For instance, their soft-bodied parts may instinctively seek out hard materials to form an almost indestructible shell, while the parts resembling sea otters naturally retain a favorite stone, holding on to it until they have no choice but to let go of the little pocket beneath their armpit.",
+    "type": "AVATAR_MATERIAL",
+    "rarity": 4,
+    "image": "/images/materials/damaged-flint.png",
+    "sortRank": 11101,
+    "order": 247,
+    "family": "Normal Boss Drops"
   },
   {
     "id": "dew-of-repudiation",
@@ -2647,7 +2691,7 @@
     "image": "/images/materials/dew-of-repudiation.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 244
+    "order": 248
   },
   {
     "id": "dragonheir-s-false-fin",
@@ -2658,7 +2702,7 @@
     "image": "/images/materials/dragonheir-s-false-fin.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 245
+    "order": 249
   },
   {
     "id": "emperor-s-resolution",
@@ -2669,7 +2713,7 @@
     "image": "/images/materials/emperor-s-resolution.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 246
+    "order": 250
   },
   {
     "id": "ensnaring-gaze",
@@ -2680,7 +2724,7 @@
     "image": "/images/materials/ensnaring-gaze.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 247
+    "order": 251
   },
   {
     "id": "everflame-seed",
@@ -2691,7 +2735,7 @@
     "image": "/images/materials/everflame-seed.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 248
+    "order": 252
   },
   {
     "id": "evergloom-ring",
@@ -2702,7 +2746,7 @@
     "image": "/images/materials/evergloom-ring.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 249
+    "order": 253
   },
   {
     "id": "fontemer-unihorn",
@@ -2713,7 +2757,7 @@
     "image": "/images/materials/fontemer-unihorn.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 250
+    "order": 254
   },
   {
     "id": "fragment-of-a-golden-melody",
@@ -2724,7 +2768,7 @@
     "image": "/images/materials/fragment-of-a-golden-melody.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 251
+    "order": 255
   },
   {
     "id": "gold-inscribed-secret-source-core",
@@ -2735,7 +2779,7 @@
     "image": "/images/materials/gold-inscribed-secret-source-core.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 252
+    "order": 256
   },
   {
     "id": "hoarfrost-core",
@@ -2746,7 +2790,7 @@
     "image": "/images/materials/hoarfrost-core.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 253
+    "order": 257
   },
   {
     "id": "hurricane-seed",
@@ -2757,7 +2801,7 @@
     "image": "/images/materials/hurricane-seed.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 254
+    "order": 258
   },
   {
     "id": "juvenile-jade",
@@ -2768,7 +2812,7 @@
     "image": "/images/materials/juvenile-jade.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 255
+    "order": 259
   },
   {
     "id": "light-guiding-tetrahedron",
@@ -2779,7 +2823,7 @@
     "image": "/images/materials/light-guiding-tetrahedron.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 256
+    "order": 260
   },
   {
     "id": "lightbearing-scale-feather",
@@ -2790,7 +2834,7 @@
     "image": "/images/materials/lightbearing-scale-feather.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 257
+    "order": 261
   },
   {
     "id": "lightning-prism",
@@ -2801,7 +2845,7 @@
     "image": "/images/materials/lightning-prism.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 258
+    "order": 262
   },
   {
     "id": "majestic-hooked-beak",
@@ -2812,7 +2856,7 @@
     "image": "/images/materials/majestic-hooked-beak.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 259
+    "order": 263
   },
   {
     "id": "marionette-core",
@@ -2823,7 +2867,7 @@
     "image": "/images/materials/marionette-core.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 260
+    "order": 264
   },
   {
     "id": "mark-of-the-binding-blessing",
@@ -2834,7 +2878,7 @@
     "image": "/images/materials/mark-of-the-binding-blessing.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 261
+    "order": 265
   },
   {
     "id": "overripe-flamegranate",
@@ -2845,7 +2889,7 @@
     "image": "/images/materials/overripe-flamegranate.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 262
+    "order": 266
   },
   {
     "id": "perpetual-caliber",
@@ -2856,7 +2900,7 @@
     "image": "/images/materials/perpetual-caliber.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 263
+    "order": 267
   },
   {
     "id": "perpetual-heart",
@@ -2867,7 +2911,7 @@
     "image": "/images/materials/perpetual-heart.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 264
+    "order": 268
   },
   {
     "id": "plume-of-the-fallen-watcher",
@@ -2878,7 +2922,7 @@
     "image": "/images/materials/plume-of-the-fallen-watcher.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 265
+    "order": 269
   },
   {
     "id": "precision-kuuvahki-stamping-die",
@@ -2889,7 +2933,7 @@
     "image": "/images/materials/precision-kuuvahki-stamping-die.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 266
+    "order": 270
   },
   {
     "id": "prismatic-severed-tail",
@@ -2900,7 +2944,7 @@
     "image": "/images/materials/prismatic-severed-tail.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 267
+    "order": 271
   },
   {
     "id": "pseudo-stamens",
@@ -2911,7 +2955,7 @@
     "image": "/images/materials/pseudo-stamens.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 268
+    "order": 272
   },
   {
     "id": "quelled-creeper",
@@ -2922,7 +2966,7 @@
     "image": "/images/materials/quelled-creeper.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 269
+    "order": 273
   },
   {
     "id": "radiant-antler",
@@ -2933,7 +2977,7 @@
     "image": "/images/materials/radiant-antler.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 270
+    "order": 274
   },
   {
     "id": "remnant-of-the-dreadwing",
@@ -2944,7 +2988,7 @@
     "image": "/images/materials/remnant-of-the-dreadwing.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 271
+    "order": 275
   },
   {
     "id": "riftborn-regalia",
@@ -2955,7 +2999,7 @@
     "image": "/images/materials/riftborn-regalia.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 272
+    "order": 276
   },
   {
     "id": "runic-fang",
@@ -2966,7 +3010,7 @@
     "image": "/images/materials/runic-fang.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 273
+    "order": 277
   },
   {
     "id": "secret-source-airflow-accumulator",
@@ -2977,7 +3021,7 @@
     "image": "/images/materials/secret-source-airflow-accumulator.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 274
+    "order": 278
   },
   {
     "id": "severed-tail-of-the-sky-roamer",
@@ -2988,7 +3032,7 @@
     "image": "/images/materials/severed-tail-of-the-sky-roamer.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 275
+    "order": 279
   },
   {
     "id": "shattered-stability-anchor",
@@ -2999,7 +3043,7 @@
     "image": "/images/materials/shattered-stability-anchor.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 276
+    "order": 280
   },
   {
     "id": "smoldering-pearl",
@@ -3010,7 +3054,7 @@
     "image": "/images/materials/smoldering-pearl.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 277
+    "order": 281
   },
   {
     "id": "sparkless-statue-core",
@@ -3021,7 +3065,7 @@
     "image": "/images/materials/sparkless-statue-core.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 278
+    "order": 282
   },
   {
     "id": "storm-beads",
@@ -3032,7 +3076,7 @@
     "image": "/images/materials/storm-beads.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 279
+    "order": 283
   },
   {
     "id": "talisman-of-the-enigmatic-land",
@@ -3043,7 +3087,7 @@
     "image": "/images/materials/talisman-of-the-enigmatic-land.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 280
+    "order": 284
   },
   {
     "id": "thunderclap-fruitcore",
@@ -3054,7 +3098,7 @@
     "image": "/images/materials/thunderclap-fruitcore.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 281
+    "order": 285
   },
   {
     "id": "unscorched-blossom-branch",
@@ -3065,7 +3109,7 @@
     "image": "/images/materials/unscorched-blossom-branch.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 282
+    "order": 286
   },
   {
     "id": "vagabond-s-cracked-armor",
@@ -3076,7 +3120,7 @@
     "image": "/images/materials/vagabond-s-cracked-armor.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 283
+    "order": 287
   },
   {
     "id": "water-that-failed-to-transcend",
@@ -3087,7 +3131,7 @@
     "image": "/images/materials/water-that-failed-to-transcend.png",
     "sortRank": 11101,
     "family": "Normal Boss Drops",
-    "order": 284
+    "order": 288
   },
   {
     "id": "brilliant-diamond-gemstone",
@@ -3098,7 +3142,7 @@
     "image": "/images/materials/brilliant-diamond-gemstone.png",
     "sortRank": 12101,
     "family": "Brilliant Diamond",
-    "order": 285
+    "order": 289
   },
   {
     "id": "brilliant-diamond-chunk",
@@ -3109,7 +3153,7 @@
     "image": "/images/materials/brilliant-diamond-chunk.png",
     "sortRank": 12101,
     "family": "Brilliant Diamond",
-    "order": 286
+    "order": 290
   },
   {
     "id": "brilliant-diamond-fragment",
@@ -3120,7 +3164,7 @@
     "image": "/images/materials/brilliant-diamond-fragment.png",
     "sortRank": 12101,
     "family": "Brilliant Diamond",
-    "order": 287
+    "order": 291
   },
   {
     "id": "brilliant-diamond-sliver",
@@ -3131,7 +3175,7 @@
     "image": "/images/materials/brilliant-diamond-sliver.png",
     "sortRank": 12101,
     "family": "Brilliant Diamond",
-    "order": 288
+    "order": 292
   },
   {
     "id": "agnidus-agate-gemstone",
@@ -3142,7 +3186,7 @@
     "image": "/images/materials/agnidus-agate-gemstone.png",
     "sortRank": 12102,
     "family": "Agnidus Agate",
-    "order": 289
+    "order": 293
   },
   {
     "id": "agnidus-agate-chunk",
@@ -3153,7 +3197,7 @@
     "image": "/images/materials/agnidus-agate-chunk.png",
     "sortRank": 12102,
     "family": "Agnidus Agate",
-    "order": 290
+    "order": 294
   },
   {
     "id": "agnidus-agate-fragment",
@@ -3164,7 +3208,7 @@
     "image": "/images/materials/agnidus-agate-fragment.png",
     "sortRank": 12102,
     "family": "Agnidus Agate",
-    "order": 291
+    "order": 295
   },
   {
     "id": "agnidus-agate-sliver",
@@ -3175,7 +3219,7 @@
     "image": "/images/materials/agnidus-agate-sliver.png",
     "sortRank": 12102,
     "family": "Agnidus Agate",
-    "order": 292
+    "order": 296
   },
   {
     "id": "varunada-lazurite-gemstone",
@@ -3186,7 +3230,7 @@
     "image": "/images/materials/varunada-lazurite-gemstone.png",
     "sortRank": 12103,
     "family": "Varunada Lazurite",
-    "order": 293
+    "order": 297
   },
   {
     "id": "varunada-lazurite-chunk",
@@ -3197,7 +3241,7 @@
     "image": "/images/materials/varunada-lazurite-chunk.png",
     "sortRank": 12103,
     "family": "Varunada Lazurite",
-    "order": 294
+    "order": 298
   },
   {
     "id": "varunada-lazurite-fragment",
@@ -3208,7 +3252,7 @@
     "image": "/images/materials/varunada-lazurite-fragment.png",
     "sortRank": 12103,
     "family": "Varunada Lazurite",
-    "order": 295
+    "order": 299
   },
   {
     "id": "varunada-lazurite-sliver",
@@ -3219,7 +3263,7 @@
     "image": "/images/materials/varunada-lazurite-sliver.png",
     "sortRank": 12103,
     "family": "Varunada Lazurite",
-    "order": 296
+    "order": 300
   },
   {
     "id": "nagadus-emerald-gemstone",
@@ -3230,7 +3274,7 @@
     "image": "/images/materials/nagadus-emerald-gemstone.png",
     "sortRank": 12104,
     "family": "Nagadus Emerald",
-    "order": 297
+    "order": 301
   },
   {
     "id": "nagadus-emerald-chunk",
@@ -3241,7 +3285,7 @@
     "image": "/images/materials/nagadus-emerald-chunk.png",
     "sortRank": 12104,
     "family": "Nagadus Emerald",
-    "order": 298
+    "order": 302
   },
   {
     "id": "nagadus-emerald-fragment",
@@ -3252,7 +3296,7 @@
     "image": "/images/materials/nagadus-emerald-fragment.png",
     "sortRank": 12104,
     "family": "Nagadus Emerald",
-    "order": 299
+    "order": 303
   },
   {
     "id": "nagadus-emerald-sliver",
@@ -3263,7 +3307,7 @@
     "image": "/images/materials/nagadus-emerald-sliver.png",
     "sortRank": 12104,
     "family": "Nagadus Emerald",
-    "order": 300
+    "order": 304
   },
   {
     "id": "vajrada-amethyst-gemstone",
@@ -3274,7 +3318,7 @@
     "image": "/images/materials/vajrada-amethyst-gemstone.png",
     "sortRank": 12105,
     "family": "Vajrada Amethyst",
-    "order": 301
+    "order": 305
   },
   {
     "id": "vajrada-amethyst-chunk",
@@ -3285,7 +3329,7 @@
     "image": "/images/materials/vajrada-amethyst-chunk.png",
     "sortRank": 12105,
     "family": "Vajrada Amethyst",
-    "order": 302
+    "order": 306
   },
   {
     "id": "vajrada-amethyst-fragment",
@@ -3296,7 +3340,7 @@
     "image": "/images/materials/vajrada-amethyst-fragment.png",
     "sortRank": 12105,
     "family": "Vajrada Amethyst",
-    "order": 303
+    "order": 307
   },
   {
     "id": "vajrada-amethyst-sliver",
@@ -3307,7 +3351,7 @@
     "image": "/images/materials/vajrada-amethyst-sliver.png",
     "sortRank": 12105,
     "family": "Vajrada Amethyst",
-    "order": 304
+    "order": 308
   },
   {
     "id": "vayuda-turquoise-gemstone",
@@ -3318,7 +3362,7 @@
     "image": "/images/materials/vayuda-turquoise-gemstone.png",
     "sortRank": 12106,
     "family": "Vayuda Turquoise",
-    "order": 305
+    "order": 309
   },
   {
     "id": "vayuda-turquoise-chunk",
@@ -3329,7 +3373,7 @@
     "image": "/images/materials/vayuda-turquoise-chunk.png",
     "sortRank": 12106,
     "family": "Vayuda Turquoise",
-    "order": 306
+    "order": 310
   },
   {
     "id": "vayuda-turquoise-fragment",
@@ -3340,7 +3384,7 @@
     "image": "/images/materials/vayuda-turquoise-fragment.png",
     "sortRank": 12106,
     "family": "Vayuda Turquoise",
-    "order": 307
+    "order": 311
   },
   {
     "id": "vayuda-turquoise-sliver",
@@ -3351,7 +3395,7 @@
     "image": "/images/materials/vayuda-turquoise-sliver.png",
     "sortRank": 12106,
     "family": "Vayuda Turquoise",
-    "order": 308
+    "order": 312
   },
   {
     "id": "shivada-jade-gemstone",
@@ -3362,7 +3406,7 @@
     "image": "/images/materials/shivada-jade-gemstone.png",
     "sortRank": 12107,
     "family": "Shivada Jade",
-    "order": 309
+    "order": 313
   },
   {
     "id": "shivada-jade-chunk",
@@ -3373,7 +3417,7 @@
     "image": "/images/materials/shivada-jade-chunk.png",
     "sortRank": 12107,
     "family": "Shivada Jade",
-    "order": 310
+    "order": 314
   },
   {
     "id": "shivada-jade-fragment",
@@ -3384,7 +3428,7 @@
     "image": "/images/materials/shivada-jade-fragment.png",
     "sortRank": 12107,
     "family": "Shivada Jade",
-    "order": 311
+    "order": 315
   },
   {
     "id": "shivada-jade-sliver",
@@ -3395,7 +3439,7 @@
     "image": "/images/materials/shivada-jade-sliver.png",
     "sortRank": 12107,
     "family": "Shivada Jade",
-    "order": 312
+    "order": 316
   },
   {
     "id": "prithiva-topaz-gemstone",
@@ -3406,7 +3450,7 @@
     "image": "/images/materials/prithiva-topaz-gemstone.png",
     "sortRank": 12108,
     "family": "Prithiva Topaz",
-    "order": 313
+    "order": 317
   },
   {
     "id": "prithiva-topaz-chunk",
@@ -3417,7 +3461,7 @@
     "image": "/images/materials/prithiva-topaz-chunk.png",
     "sortRank": 12108,
     "family": "Prithiva Topaz",
-    "order": 314
+    "order": 318
   },
   {
     "id": "prithiva-topaz-fragment",
@@ -3428,7 +3472,7 @@
     "image": "/images/materials/prithiva-topaz-fragment.png",
     "sortRank": 12108,
     "family": "Prithiva Topaz",
-    "order": 315
+    "order": 319
   },
   {
     "id": "prithiva-topaz-sliver",
@@ -3439,7 +3483,7 @@
     "image": "/images/materials/prithiva-topaz-sliver.png",
     "sortRank": 12108,
     "family": "Prithiva Topaz",
-    "order": 316
+    "order": 320
   },
   {
     "id": "philosophies-of-freedom",
@@ -3450,7 +3494,7 @@
     "image": "/images/materials/philosophies-of-freedom.png",
     "sortRank": 13101,
     "family": "Freedom Books",
-    "order": 317
+    "order": 321
   },
   {
     "id": "guide-to-freedom",
@@ -3461,7 +3505,7 @@
     "image": "/images/materials/guide-to-freedom.png",
     "sortRank": 13101,
     "family": "Freedom Books",
-    "order": 318
+    "order": 322
   },
   {
     "id": "teachings-of-freedom",
@@ -3472,7 +3516,7 @@
     "image": "/images/materials/teachings-of-freedom.png",
     "sortRank": 13101,
     "family": "Freedom Books",
-    "order": 319
+    "order": 323
   },
   {
     "id": "philosophies-of-resistance",
@@ -3483,7 +3527,7 @@
     "image": "/images/materials/philosophies-of-resistance.png",
     "sortRank": 13102,
     "family": "Resistance Books",
-    "order": 320
+    "order": 324
   },
   {
     "id": "guide-to-resistance",
@@ -3494,7 +3538,7 @@
     "image": "/images/materials/guide-to-resistance.png",
     "sortRank": 13102,
     "family": "Resistance Books",
-    "order": 321
+    "order": 325
   },
   {
     "id": "teachings-of-resistance",
@@ -3505,7 +3549,7 @@
     "image": "/images/materials/teachings-of-resistance.png",
     "sortRank": 13102,
     "family": "Resistance Books",
-    "order": 322
+    "order": 326
   },
   {
     "id": "philosophies-of-ballad",
@@ -3516,7 +3560,7 @@
     "image": "/images/materials/philosophies-of-ballad.png",
     "sortRank": 13103,
     "family": "Ballad Books",
-    "order": 323
+    "order": 327
   },
   {
     "id": "guide-to-ballad",
@@ -3527,7 +3571,7 @@
     "image": "/images/materials/guide-to-ballad.png",
     "sortRank": 13103,
     "family": "Ballad Books",
-    "order": 324
+    "order": 328
   },
   {
     "id": "teachings-of-ballad",
@@ -3538,7 +3582,7 @@
     "image": "/images/materials/teachings-of-ballad.png",
     "sortRank": 13103,
     "family": "Ballad Books",
-    "order": 325
+    "order": 329
   },
   {
     "id": "philosophies-of-prosperity",
@@ -3549,7 +3593,7 @@
     "image": "/images/materials/philosophies-of-prosperity.png",
     "sortRank": 13104,
     "family": "Prosperity Books",
-    "order": 326
+    "order": 330
   },
   {
     "id": "guide-to-prosperity",
@@ -3560,7 +3604,7 @@
     "image": "/images/materials/guide-to-prosperity.png",
     "sortRank": 13104,
     "family": "Prosperity Books",
-    "order": 327
+    "order": 331
   },
   {
     "id": "teachings-of-prosperity",
@@ -3571,7 +3615,7 @@
     "image": "/images/materials/teachings-of-prosperity.png",
     "sortRank": 13104,
     "family": "Prosperity Books",
-    "order": 328
+    "order": 332
   },
   {
     "id": "philosophies-of-diligence",
@@ -3582,7 +3626,7 @@
     "image": "/images/materials/philosophies-of-diligence.png",
     "sortRank": 13105,
     "family": "Diligence Books",
-    "order": 329
+    "order": 333
   },
   {
     "id": "guide-to-diligence",
@@ -3593,7 +3637,7 @@
     "image": "/images/materials/guide-to-diligence.png",
     "sortRank": 13105,
     "family": "Diligence Books",
-    "order": 330
+    "order": 334
   },
   {
     "id": "teachings-of-diligence",
@@ -3604,7 +3648,7 @@
     "image": "/images/materials/teachings-of-diligence.png",
     "sortRank": 13105,
     "family": "Diligence Books",
-    "order": 331
+    "order": 335
   },
   {
     "id": "philosophies-of-gold",
@@ -3615,7 +3659,7 @@
     "image": "/images/materials/philosophies-of-gold.png",
     "sortRank": 13106,
     "family": "Gold Books",
-    "order": 332
+    "order": 336
   },
   {
     "id": "guide-to-gold",
@@ -3626,7 +3670,7 @@
     "image": "/images/materials/guide-to-gold.png",
     "sortRank": 13106,
     "family": "Gold Books",
-    "order": 333
+    "order": 337
   },
   {
     "id": "teachings-of-gold",
@@ -3637,7 +3681,7 @@
     "image": "/images/materials/teachings-of-gold.png",
     "sortRank": 13106,
     "family": "Gold Books",
-    "order": 334
+    "order": 338
   },
   {
     "id": "philosophies-of-transience",
@@ -3648,7 +3692,7 @@
     "image": "/images/materials/philosophies-of-transience.png",
     "sortRank": 13107,
     "family": "Transience Books",
-    "order": 335
+    "order": 339
   },
   {
     "id": "guide-to-transience",
@@ -3659,7 +3703,7 @@
     "image": "/images/materials/guide-to-transience.png",
     "sortRank": 13107,
     "family": "Transience Books",
-    "order": 336
+    "order": 340
   },
   {
     "id": "teachings-of-transience",
@@ -3670,7 +3714,7 @@
     "image": "/images/materials/teachings-of-transience.png",
     "sortRank": 13107,
     "family": "Transience Books",
-    "order": 337
+    "order": 341
   },
   {
     "id": "philosophies-of-elegance",
@@ -3681,7 +3725,7 @@
     "image": "/images/materials/philosophies-of-elegance.png",
     "sortRank": 13108,
     "family": "Elegance Books",
-    "order": 338
+    "order": 342
   },
   {
     "id": "guide-to-elegance",
@@ -3692,7 +3736,7 @@
     "image": "/images/materials/guide-to-elegance.png",
     "sortRank": 13108,
     "family": "Elegance Books",
-    "order": 339
+    "order": 343
   },
   {
     "id": "teachings-of-elegance",
@@ -3703,7 +3747,7 @@
     "image": "/images/materials/teachings-of-elegance.png",
     "sortRank": 13108,
     "family": "Elegance Books",
-    "order": 340
+    "order": 344
   },
   {
     "id": "philosophies-of-light",
@@ -3714,7 +3758,7 @@
     "image": "/images/materials/philosophies-of-light.png",
     "sortRank": 13109,
     "family": "Light Books",
-    "order": 341
+    "order": 345
   },
   {
     "id": "guide-to-light",
@@ -3725,7 +3769,7 @@
     "image": "/images/materials/guide-to-light.png",
     "sortRank": 13109,
     "family": "Light Books",
-    "order": 342
+    "order": 346
   },
   {
     "id": "teachings-of-light",
@@ -3736,7 +3780,7 @@
     "image": "/images/materials/teachings-of-light.png",
     "sortRank": 13109,
     "family": "Light Books",
-    "order": 343
+    "order": 347
   },
   {
     "id": "philosophies-of-admonition",
@@ -3747,7 +3791,7 @@
     "image": "/images/materials/philosophies-of-admonition.png",
     "sortRank": 13110,
     "family": "Admonition Books",
-    "order": 344
+    "order": 348
   },
   {
     "id": "guide-to-admonition",
@@ -3758,7 +3802,7 @@
     "image": "/images/materials/guide-to-admonition.png",
     "sortRank": 13110,
     "family": "Admonition Books",
-    "order": 345
+    "order": 349
   },
   {
     "id": "teachings-of-admonition",
@@ -3769,7 +3813,7 @@
     "image": "/images/materials/teachings-of-admonition.png",
     "sortRank": 13110,
     "family": "Admonition Books",
-    "order": 346
+    "order": 350
   },
   {
     "id": "philosophies-of-ingenuity",
@@ -3780,7 +3824,7 @@
     "image": "/images/materials/philosophies-of-ingenuity.png",
     "sortRank": 13111,
     "family": "Ingenuity Books",
-    "order": 347
+    "order": 351
   },
   {
     "id": "guide-to-ingenuity",
@@ -3791,7 +3835,7 @@
     "image": "/images/materials/guide-to-ingenuity.png",
     "sortRank": 13111,
     "family": "Ingenuity Books",
-    "order": 348
+    "order": 352
   },
   {
     "id": "teachings-of-ingenuity",
@@ -3802,7 +3846,7 @@
     "image": "/images/materials/teachings-of-ingenuity.png",
     "sortRank": 13111,
     "family": "Ingenuity Books",
-    "order": 349
+    "order": 353
   },
   {
     "id": "philosophies-of-praxis",
@@ -3813,7 +3857,7 @@
     "image": "/images/materials/philosophies-of-praxis.png",
     "sortRank": 13112,
     "family": "Praxis Books",
-    "order": 350
+    "order": 354
   },
   {
     "id": "guide-to-praxis",
@@ -3824,7 +3868,7 @@
     "image": "/images/materials/guide-to-praxis.png",
     "sortRank": 13112,
     "family": "Praxis Books",
-    "order": 351
+    "order": 355
   },
   {
     "id": "teachings-of-praxis",
@@ -3835,7 +3879,7 @@
     "image": "/images/materials/teachings-of-praxis.png",
     "sortRank": 13112,
     "family": "Praxis Books",
-    "order": 352
+    "order": 356
   },
   {
     "id": "philosophies-of-equity",
@@ -3846,7 +3890,7 @@
     "image": "/images/materials/philosophies-of-equity.png",
     "sortRank": 13113,
     "family": "Equity Books",
-    "order": 353
+    "order": 357
   },
   {
     "id": "guide-to-equity",
@@ -3857,7 +3901,7 @@
     "image": "/images/materials/guide-to-equity.png",
     "sortRank": 13113,
     "family": "Equity Books",
-    "order": 354
+    "order": 358
   },
   {
     "id": "teachings-of-equity",
@@ -3868,7 +3912,7 @@
     "image": "/images/materials/teachings-of-equity.png",
     "sortRank": 13113,
     "family": "Equity Books",
-    "order": 355
+    "order": 359
   },
   {
     "id": "philosophies-of-justice",
@@ -3879,7 +3923,7 @@
     "image": "/images/materials/philosophies-of-justice.png",
     "sortRank": 13114,
     "family": "Justice Books",
-    "order": 356
+    "order": 360
   },
   {
     "id": "guide-to-justice",
@@ -3890,7 +3934,7 @@
     "image": "/images/materials/guide-to-justice.png",
     "sortRank": 13114,
     "family": "Justice Books",
-    "order": 357
+    "order": 361
   },
   {
     "id": "teachings-of-justice",
@@ -3901,7 +3945,7 @@
     "image": "/images/materials/teachings-of-justice.png",
     "sortRank": 13114,
     "family": "Justice Books",
-    "order": 358
+    "order": 362
   },
   {
     "id": "philosophies-of-order",
@@ -3912,7 +3956,7 @@
     "image": "/images/materials/philosophies-of-order.png",
     "sortRank": 13115,
     "family": "Order Books",
-    "order": 359
+    "order": 363
   },
   {
     "id": "guide-to-order",
@@ -3923,7 +3967,7 @@
     "image": "/images/materials/guide-to-order.png",
     "sortRank": 13115,
     "family": "Order Books",
-    "order": 360
+    "order": 364
   },
   {
     "id": "teachings-of-order",
@@ -3934,7 +3978,7 @@
     "image": "/images/materials/teachings-of-order.png",
     "sortRank": 13115,
     "family": "Order Books",
-    "order": 361
+    "order": 365
   },
   {
     "id": "philosophies-of-contention",
@@ -3945,7 +3989,7 @@
     "image": "/images/materials/philosophies-of-contention.png",
     "sortRank": 13116,
     "family": "Contention Books",
-    "order": 362
+    "order": 366
   },
   {
     "id": "guide-to-contention",
@@ -3956,7 +4000,7 @@
     "image": "/images/materials/guide-to-contention.png",
     "sortRank": 13116,
     "family": "Contention Books",
-    "order": 363
+    "order": 367
   },
   {
     "id": "teachings-of-contention",
@@ -3967,7 +4011,7 @@
     "image": "/images/materials/teachings-of-contention.png",
     "sortRank": 13116,
     "family": "Contention Books",
-    "order": 364
+    "order": 368
   },
   {
     "id": "philosophies-of-kindling",
@@ -3978,7 +4022,7 @@
     "image": "/images/materials/philosophies-of-kindling.png",
     "sortRank": 13117,
     "family": "Kindling Books",
-    "order": 365
+    "order": 369
   },
   {
     "id": "guide-to-kindling",
@@ -3989,7 +4033,7 @@
     "image": "/images/materials/guide-to-kindling.png",
     "sortRank": 13117,
     "family": "Kindling Books",
-    "order": 366
+    "order": 370
   },
   {
     "id": "teachings-of-kindling",
@@ -4000,7 +4044,7 @@
     "image": "/images/materials/teachings-of-kindling.png",
     "sortRank": 13117,
     "family": "Kindling Books",
-    "order": 367
+    "order": 371
   },
   {
     "id": "philosophies-of-conflict",
@@ -4011,7 +4055,7 @@
     "image": "/images/materials/philosophies-of-conflict.png",
     "sortRank": 13118,
     "family": "Conflict Books",
-    "order": 368
+    "order": 372
   },
   {
     "id": "guide-to-conflict",
@@ -4022,7 +4066,7 @@
     "image": "/images/materials/guide-to-conflict.png",
     "sortRank": 13118,
     "family": "Conflict Books",
-    "order": 369
+    "order": 373
   },
   {
     "id": "teachings-of-conflict",
@@ -4033,7 +4077,7 @@
     "image": "/images/materials/teachings-of-conflict.png",
     "sortRank": 13118,
     "family": "Conflict Books",
-    "order": 370
+    "order": 374
   },
   {
     "id": "philosophies-of-moonlight",
@@ -4044,7 +4088,7 @@
     "image": "/images/materials/philosophies-of-moonlight.png",
     "sortRank": 13119,
     "family": "Moonlight Books",
-    "order": 371
+    "order": 375
   },
   {
     "id": "guide-to-moonlight",
@@ -4055,7 +4099,7 @@
     "image": "/images/materials/guide-to-moonlight.png",
     "sortRank": 13119,
     "family": "Moonlight Books",
-    "order": 372
+    "order": 376
   },
   {
     "id": "teachings-of-moonlight",
@@ -4066,7 +4110,7 @@
     "image": "/images/materials/teachings-of-moonlight.png",
     "sortRank": 13119,
     "family": "Moonlight Books",
-    "order": 373
+    "order": 377
   },
   {
     "id": "philosophies-of-elysium",
@@ -4077,7 +4121,7 @@
     "image": "/images/materials/philosophies-of-elysium.png",
     "sortRank": 13120,
     "family": "Elysium Books",
-    "order": 374
+    "order": 378
   },
   {
     "id": "guide-to-elysium",
@@ -4088,7 +4132,7 @@
     "image": "/images/materials/guide-to-elysium.png",
     "sortRank": 13120,
     "family": "Elysium Books",
-    "order": 375
+    "order": 379
   },
   {
     "id": "teachings-of-elysium",
@@ -4099,7 +4143,7 @@
     "image": "/images/materials/teachings-of-elysium.png",
     "sortRank": 13120,
     "family": "Elysium Books",
-    "order": 376
+    "order": 380
   },
   {
     "id": "philosophies-of-vagrancy",
@@ -4110,7 +4154,7 @@
     "image": "/images/materials/philosophies-of-vagrancy.png",
     "sortRank": 13121,
     "family": "Vagrancy Books",
-    "order": 377
+    "order": 381
   },
   {
     "id": "guide-to-vagrancy",
@@ -4121,7 +4165,7 @@
     "image": "/images/materials/guide-to-vagrancy.png",
     "sortRank": 13121,
     "family": "Vagrancy Books",
-    "order": 378
+    "order": 382
   },
   {
     "id": "teachings-of-vagrancy",
@@ -4132,7 +4176,7 @@
     "image": "/images/materials/teachings-of-vagrancy.png",
     "sortRank": 13121,
     "family": "Vagrancy Books",
-    "order": 379
+    "order": 383
   },
   {
     "id": "philosophies-of-charity",
@@ -4143,7 +4187,7 @@
     "image": "/images/materials/philosophies-of-charity.png",
     "sortRank": 13122,
     "family": "Charity Books",
-    "order": 380
+    "order": 384
   },
   {
     "id": "guide-to-charity",
@@ -4154,7 +4198,7 @@
     "image": "/images/materials/guide-to-charity.png",
     "sortRank": 13122,
     "family": "Charity Books",
-    "order": 381
+    "order": 385
   },
   {
     "id": "teachings-of-charity",
@@ -4165,7 +4209,7 @@
     "image": "/images/materials/teachings-of-charity.png",
     "sortRank": 13122,
     "family": "Charity Books",
-    "order": 382
+    "order": 386
   },
   {
     "id": "philosophies-of-fortitude",
@@ -4176,7 +4220,7 @@
     "image": "/images/materials/philosophies-of-fortitude.png",
     "sortRank": 13123,
     "family": "Fortitude Books",
-    "order": 383
+    "order": 387
   },
   {
     "id": "guide-to-fortitude",
@@ -4187,7 +4231,7 @@
     "image": "/images/materials/guide-to-fortitude.png",
     "sortRank": 13123,
     "family": "Fortitude Books",
-    "order": 384
+    "order": 388
   },
   {
     "id": "teachings-of-fortitude",
@@ -4198,7 +4242,7 @@
     "image": "/images/materials/teachings-of-fortitude.png",
     "sortRank": 13123,
     "family": "Fortitude Books",
-    "order": 385
+    "order": 389
   },
   {
     "id": "philosophies-of-glory",
@@ -4209,7 +4253,7 @@
     "image": "/images/materials/philosophies-of-glory.png",
     "sortRank": 13124,
     "family": "Glory Books",
-    "order": 386
+    "order": 390
   },
   {
     "id": "guide-to-glory",
@@ -4220,7 +4264,7 @@
     "image": "/images/materials/guide-to-glory.png",
     "sortRank": 13124,
     "family": "Glory Books",
-    "order": 387
+    "order": 391
   },
   {
     "id": "teachings-of-glory",
@@ -4231,7 +4275,7 @@
     "image": "/images/materials/teachings-of-glory.png",
     "sortRank": 13124,
     "family": "Glory Books",
-    "order": 388
+    "order": 392
   },
   {
     "id": "crown-of-insight",
@@ -4241,7 +4285,7 @@
     "rarity": 5,
     "image": "/images/materials/crown-of-insight.png",
     "sortRank": 14101,
-    "order": 389
+    "order": 393
   },
   {
     "id": "scattered-piece-of-decarabian-s-dream",
@@ -4252,7 +4296,7 @@
     "image": "/images/materials/scattered-piece-of-decarabian-s-dream.png",
     "sortRank": 15101,
     "family": "Decarabian Tiles",
-    "order": 390
+    "order": 394
   },
   {
     "id": "fragment-of-decarabian-s-epic",
@@ -4263,7 +4307,7 @@
     "image": "/images/materials/fragment-of-decarabian-s-epic.png",
     "sortRank": 15101,
     "family": "Decarabian Tiles",
-    "order": 391
+    "order": 395
   },
   {
     "id": "debris-of-decarabian-s-city",
@@ -4274,7 +4318,7 @@
     "image": "/images/materials/debris-of-decarabian-s-city.png",
     "sortRank": 15101,
     "family": "Decarabian Tiles",
-    "order": 392
+    "order": 396
   },
   {
     "id": "tile-of-decarabian-s-tower",
@@ -4285,7 +4329,7 @@
     "image": "/images/materials/tile-of-decarabian-s-tower.png",
     "sortRank": 15101,
     "family": "Decarabian Tiles",
-    "order": 393
+    "order": 397
   },
   {
     "id": "boreal-wolf-s-nostalgia",
@@ -4296,7 +4340,7 @@
     "image": "/images/materials/boreal-wolf-s-nostalgia.png",
     "sortRank": 15102,
     "family": "Boreal Wolf Teeth",
-    "order": 394
+    "order": 398
   },
   {
     "id": "boreal-wolf-s-broken-fang",
@@ -4307,7 +4351,7 @@
     "image": "/images/materials/boreal-wolf-s-broken-fang.png",
     "sortRank": 15102,
     "family": "Boreal Wolf Teeth",
-    "order": 395
+    "order": 399
   },
   {
     "id": "boreal-wolf-s-cracked-tooth",
@@ -4318,7 +4362,7 @@
     "image": "/images/materials/boreal-wolf-s-cracked-tooth.png",
     "sortRank": 15102,
     "family": "Boreal Wolf Teeth",
-    "order": 396
+    "order": 400
   },
   {
     "id": "boreal-wolf-s-milk-tooth",
@@ -4329,7 +4373,7 @@
     "image": "/images/materials/boreal-wolf-s-milk-tooth.png",
     "sortRank": 15102,
     "family": "Boreal Wolf Teeth",
-    "order": 397
+    "order": 401
   },
   {
     "id": "dream-of-the-dandelion-gladiator",
@@ -4340,7 +4384,7 @@
     "image": "/images/materials/dream-of-the-dandelion-gladiator.png",
     "sortRank": 15103,
     "family": "Gladiator Shackles",
-    "order": 398
+    "order": 402
   },
   {
     "id": "shackles-of-the-dandelion-gladiator",
@@ -4351,7 +4395,7 @@
     "image": "/images/materials/shackles-of-the-dandelion-gladiator.png",
     "sortRank": 15103,
     "family": "Gladiator Shackles",
-    "order": 399
+    "order": 403
   },
   {
     "id": "chains-of-the-dandelion-gladiator",
@@ -4362,7 +4406,7 @@
     "image": "/images/materials/chains-of-the-dandelion-gladiator.png",
     "sortRank": 15103,
     "family": "Gladiator Shackles",
-    "order": 400
+    "order": 404
   },
   {
     "id": "fetters-of-the-dandelion-gladiator",
@@ -4373,7 +4417,7 @@
     "image": "/images/materials/fetters-of-the-dandelion-gladiator.png",
     "sortRank": 15103,
     "family": "Gladiator Shackles",
-    "order": 401
+    "order": 405
   },
   {
     "id": "divine-body-from-guyun",
@@ -4384,7 +4428,7 @@
     "image": "/images/materials/divine-body-from-guyun.png",
     "sortRank": 15104,
     "family": "Guyun Pillars",
-    "order": 402
+    "order": 406
   },
   {
     "id": "relic-from-guyun",
@@ -4395,7 +4439,7 @@
     "image": "/images/materials/relic-from-guyun.png",
     "sortRank": 15104,
     "family": "Guyun Pillars",
-    "order": 403
+    "order": 407
   },
   {
     "id": "lustrous-stone-from-guyun",
@@ -4406,7 +4450,7 @@
     "image": "/images/materials/lustrous-stone-from-guyun.png",
     "sortRank": 15104,
     "family": "Guyun Pillars",
-    "order": 404
+    "order": 408
   },
   {
     "id": "luminous-sands-from-guyun",
@@ -4417,7 +4461,7 @@
     "image": "/images/materials/luminous-sands-from-guyun.png",
     "sortRank": 15104,
     "family": "Guyun Pillars",
-    "order": 405
+    "order": 409
   },
   {
     "id": "mist-veiled-primo-elixir",
@@ -4428,7 +4472,7 @@
     "image": "/images/materials/mist-veiled-primo-elixir.png",
     "sortRank": 15105,
     "family": "Elixirs",
-    "order": 406
+    "order": 410
   },
   {
     "id": "mist-veiled-gold-elixir",
@@ -4439,7 +4483,7 @@
     "image": "/images/materials/mist-veiled-gold-elixir.png",
     "sortRank": 15105,
     "family": "Elixirs",
-    "order": 407
+    "order": 411
   },
   {
     "id": "mist-veiled-mercury-elixir",
@@ -4450,7 +4494,7 @@
     "image": "/images/materials/mist-veiled-mercury-elixir.png",
     "sortRank": 15105,
     "family": "Elixirs",
-    "order": 408
+    "order": 412
   },
   {
     "id": "mist-veiled-lead-elixir",
@@ -4461,7 +4505,7 @@
     "image": "/images/materials/mist-veiled-lead-elixir.png",
     "sortRank": 15105,
     "family": "Elixirs",
-    "order": 409
+    "order": 413
   },
   {
     "id": "chunk-of-aerosiderite",
@@ -4472,7 +4516,7 @@
     "image": "/images/materials/chunk-of-aerosiderite.png",
     "sortRank": 15106,
     "family": "Aerosiderite",
-    "order": 410
+    "order": 414
   },
   {
     "id": "bit-of-aerosiderite",
@@ -4483,7 +4527,7 @@
     "image": "/images/materials/bit-of-aerosiderite.png",
     "sortRank": 15106,
     "family": "Aerosiderite",
-    "order": 411
+    "order": 415
   },
   {
     "id": "piece-of-aerosiderite",
@@ -4494,7 +4538,7 @@
     "image": "/images/materials/piece-of-aerosiderite.png",
     "sortRank": 15106,
     "family": "Aerosiderite",
-    "order": 412
+    "order": 416
   },
   {
     "id": "grain-of-aerosiderite",
@@ -4505,7 +4549,7 @@
     "image": "/images/materials/grain-of-aerosiderite.png",
     "sortRank": 15106,
     "family": "Aerosiderite",
-    "order": 413
+    "order": 417
   },
   {
     "id": "golden-branch-of-a-distant-sea",
@@ -4516,7 +4560,7 @@
     "image": "/images/materials/golden-branch-of-a-distant-sea.png",
     "sortRank": 15107,
     "family": "Branches of a Distant Sea",
-    "order": 414
+    "order": 418
   },
   {
     "id": "jade-branch-of-a-distant-sea",
@@ -4527,7 +4571,7 @@
     "image": "/images/materials/jade-branch-of-a-distant-sea.png",
     "sortRank": 15107,
     "family": "Branches of a Distant Sea",
-    "order": 415
+    "order": 419
   },
   {
     "id": "jeweled-branch-of-a-distant-sea",
@@ -4538,7 +4582,7 @@
     "image": "/images/materials/jeweled-branch-of-a-distant-sea.png",
     "sortRank": 15107,
     "family": "Branches of a Distant Sea",
-    "order": 416
+    "order": 420
   },
   {
     "id": "coral-branch-of-a-distant-sea",
@@ -4549,7 +4593,7 @@
     "image": "/images/materials/coral-branch-of-a-distant-sea.png",
     "sortRank": 15107,
     "family": "Branches of a Distant Sea",
-    "order": 417
+    "order": 421
   },
   {
     "id": "narukami-s-valor",
@@ -4560,7 +4604,7 @@
     "image": "/images/materials/narukami-s-valor.png",
     "sortRank": 15108,
     "family": "Narukami's Magatamas",
-    "order": 418
+    "order": 422
   },
   {
     "id": "narukami-s-affection",
@@ -4571,7 +4615,7 @@
     "image": "/images/materials/narukami-s-affection.png",
     "sortRank": 15108,
     "family": "Narukami's Magatamas",
-    "order": 419
+    "order": 423
   },
   {
     "id": "narukami-s-joy",
@@ -4582,7 +4626,7 @@
     "image": "/images/materials/narukami-s-joy.png",
     "sortRank": 15108,
     "family": "Narukami's Magatamas",
-    "order": 420
+    "order": 424
   },
   {
     "id": "narukami-s-wisdom",
@@ -4593,7 +4637,7 @@
     "image": "/images/materials/narukami-s-wisdom.png",
     "sortRank": 15108,
     "family": "Narukami's Magatamas",
-    "order": 421
+    "order": 425
   },
   {
     "id": "mask-of-the-kijin",
@@ -4604,7 +4648,7 @@
     "image": "/images/materials/mask-of-the-kijin.png",
     "sortRank": 15109,
     "family": "Oni Masks",
-    "order": 422
+    "order": 426
   },
   {
     "id": "mask-of-the-one-horned",
@@ -4615,7 +4659,7 @@
     "image": "/images/materials/mask-of-the-one-horned.png",
     "sortRank": 15109,
     "family": "Oni Masks",
-    "order": 423
+    "order": 427
   },
   {
     "id": "mask-of-the-tiger-s-bite",
@@ -4626,7 +4670,7 @@
     "image": "/images/materials/mask-of-the-tiger-s-bite.png",
     "sortRank": 15109,
     "family": "Oni Masks",
-    "order": 424
+    "order": 428
   },
   {
     "id": "mask-of-the-wicked-lieutenant",
@@ -4637,7 +4681,7 @@
     "image": "/images/materials/mask-of-the-wicked-lieutenant.png",
     "sortRank": 15109,
     "family": "Oni Masks",
-    "order": 425
+    "order": 429
   },
   {
     "id": "golden-talisman-of-the-forest-dew",
@@ -4648,7 +4692,7 @@
     "image": "/images/materials/golden-talisman-of-the-forest-dew.png",
     "sortRank": 15110,
     "family": "Talismans of the Forest Dew",
-    "order": 426
+    "order": 430
   },
   {
     "id": "silver-talisman-of-the-forest-dew",
@@ -4659,7 +4703,7 @@
     "image": "/images/materials/silver-talisman-of-the-forest-dew.png",
     "sortRank": 15110,
     "family": "Talismans of the Forest Dew",
-    "order": 427
+    "order": 431
   },
   {
     "id": "iron-talisman-of-the-forest-dew",
@@ -4670,7 +4714,7 @@
     "image": "/images/materials/iron-talisman-of-the-forest-dew.png",
     "sortRank": 15110,
     "family": "Talismans of the Forest Dew",
-    "order": 428
+    "order": 432
   },
   {
     "id": "copper-talisman-of-the-forest-dew",
@@ -4681,7 +4725,7 @@
     "image": "/images/materials/copper-talisman-of-the-forest-dew.png",
     "sortRank": 15110,
     "family": "Talismans of the Forest Dew",
-    "order": 429
+    "order": 433
   },
   {
     "id": "oasis-garden-s-truth",
@@ -4692,7 +4736,7 @@
     "image": "/images/materials/oasis-garden-s-truth.png",
     "sortRank": 15111,
     "family": "Oasis Gardens",
-    "order": 430
+    "order": 434
   },
   {
     "id": "oasis-garden-s-mourning",
@@ -4703,7 +4747,7 @@
     "image": "/images/materials/oasis-garden-s-mourning.png",
     "sortRank": 15111,
     "family": "Oasis Gardens",
-    "order": 431
+    "order": 435
   },
   {
     "id": "oasis-garden-s-kindness",
@@ -4714,7 +4758,7 @@
     "image": "/images/materials/oasis-garden-s-kindness.png",
     "sortRank": 15111,
     "family": "Oasis Gardens",
-    "order": 432
+    "order": 436
   },
   {
     "id": "oasis-garden-s-reminiscence",
@@ -4725,7 +4769,7 @@
     "image": "/images/materials/oasis-garden-s-reminiscence.png",
     "sortRank": 15111,
     "family": "Oasis Gardens",
-    "order": 433
+    "order": 437
   },
   {
     "id": "olden-days-of-scorching-might",
@@ -4736,7 +4780,7 @@
     "image": "/images/materials/olden-days-of-scorching-might.png",
     "sortRank": 15112,
     "family": "Scorching Mights",
-    "order": 434
+    "order": 438
   },
   {
     "id": "dream-of-scorching-might",
@@ -4747,7 +4791,7 @@
     "image": "/images/materials/dream-of-scorching-might.png",
     "sortRank": 15112,
     "family": "Scorching Mights",
-    "order": 435
+    "order": 439
   },
   {
     "id": "remnant-glow-of-scorching-might",
@@ -4758,7 +4802,7 @@
     "image": "/images/materials/remnant-glow-of-scorching-might.png",
     "sortRank": 15112,
     "family": "Scorching Mights",
-    "order": 436
+    "order": 440
   },
   {
     "id": "echo-of-scorching-might",
@@ -4769,7 +4813,7 @@
     "image": "/images/materials/echo-of-scorching-might.png",
     "sortRank": 15112,
     "family": "Scorching Mights",
-    "order": 437
+    "order": 441
   },
   {
     "id": "echo-of-an-ancient-chord",
@@ -4780,7 +4824,7 @@
     "image": "/images/materials/echo-of-an-ancient-chord.png",
     "sortRank": 15113,
     "family": "Ancient Chords",
-    "order": 438
+    "order": 442
   },
   {
     "id": "movement-of-an-ancient-chord",
@@ -4791,7 +4835,7 @@
     "image": "/images/materials/movement-of-an-ancient-chord.png",
     "sortRank": 15113,
     "family": "Ancient Chords",
-    "order": 439
+    "order": 443
   },
   {
     "id": "chapter-of-an-ancient-chord",
@@ -4802,7 +4846,7 @@
     "image": "/images/materials/chapter-of-an-ancient-chord.png",
     "sortRank": 15113,
     "family": "Ancient Chords",
-    "order": 440
+    "order": 444
   },
   {
     "id": "fragment-of-an-ancient-chord",
@@ -4813,7 +4857,7 @@
     "image": "/images/materials/fragment-of-an-ancient-chord.png",
     "sortRank": 15113,
     "family": "Ancient Chords",
-    "order": 441
+    "order": 445
   },
   {
     "id": "essence-of-pure-sacred-dewdrop",
@@ -4824,7 +4868,7 @@
     "image": "/images/materials/essence-of-pure-sacred-dewdrop.png",
     "sortRank": 15114,
     "family": "Sacred Dewdrops",
-    "order": 442
+    "order": 446
   },
   {
     "id": "spring-of-pure-sacred-dewdrop",
@@ -4835,7 +4879,7 @@
     "image": "/images/materials/spring-of-pure-sacred-dewdrop.png",
     "sortRank": 15114,
     "family": "Sacred Dewdrops",
-    "order": 443
+    "order": 447
   },
   {
     "id": "sublimation-of-pure-sacred-dewdrop",
@@ -4846,7 +4890,7 @@
     "image": "/images/materials/sublimation-of-pure-sacred-dewdrop.png",
     "sortRank": 15114,
     "family": "Sacred Dewdrops",
-    "order": 444
+    "order": 448
   },
   {
     "id": "dross-of-pure-sacred-dewdrop",
@@ -4857,7 +4901,7 @@
     "image": "/images/materials/dross-of-pure-sacred-dewdrop.png",
     "sortRank": 15114,
     "family": "Sacred Dewdrops",
-    "order": 445
+    "order": 449
   },
   {
     "id": "golden-goblet-of-the-pristine-sea",
@@ -4868,7 +4912,7 @@
     "image": "/images/materials/golden-goblet-of-the-pristine-sea.png",
     "sortRank": 15115,
     "family": "Goblets of the Pristine Sea",
-    "order": 446
+    "order": 450
   },
   {
     "id": "silver-goblet-of-the-pristine-sea",
@@ -4879,7 +4923,7 @@
     "image": "/images/materials/silver-goblet-of-the-pristine-sea.png",
     "sortRank": 15115,
     "family": "Goblets of the Pristine Sea",
-    "order": 447
+    "order": 451
   },
   {
     "id": "wine-goblet-of-the-pristine-sea",
@@ -4890,7 +4934,7 @@
     "image": "/images/materials/wine-goblet-of-the-pristine-sea.png",
     "sortRank": 15115,
     "family": "Goblets of the Pristine Sea",
-    "order": 448
+    "order": 452
   },
   {
     "id": "broken-goblet-of-the-pristine-sea",
@@ -4901,7 +4945,7 @@
     "image": "/images/materials/broken-goblet-of-the-pristine-sea.png",
     "sortRank": 15115,
     "family": "Goblets of the Pristine Sea",
-    "order": 449
+    "order": 453
   },
   {
     "id": "blazing-sacrificial-heart-s-splendor",
@@ -4912,7 +4956,7 @@
     "image": "/images/materials/blazing-sacrificial-heart-s-splendor.png",
     "sortRank": 15116,
     "family": "Blazing Sacrificial Hearts",
-    "order": 450
+    "order": 454
   },
   {
     "id": "blazing-sacrificial-heart-s-resolve",
@@ -4923,7 +4967,7 @@
     "image": "/images/materials/blazing-sacrificial-heart-s-resolve.png",
     "sortRank": 15116,
     "family": "Blazing Sacrificial Hearts",
-    "order": 451
+    "order": 455
   },
   {
     "id": "blazing-sacrificial-heart-s-hesitance",
@@ -4934,7 +4978,7 @@
     "image": "/images/materials/blazing-sacrificial-heart-s-hesitance.png",
     "sortRank": 15116,
     "family": "Blazing Sacrificial Hearts",
-    "order": 452
+    "order": 456
   },
   {
     "id": "blazing-sacrificial-heart-s-terror",
@@ -4945,7 +4989,7 @@
     "image": "/images/materials/blazing-sacrificial-heart-s-terror.png",
     "sortRank": 15116,
     "family": "Blazing Sacrificial Hearts",
-    "order": 453
+    "order": 457
   },
   {
     "id": "delirious-divinity-of-the-sacred-lord",
@@ -4956,7 +5000,7 @@
     "image": "/images/materials/delirious-divinity-of-the-sacred-lord.png",
     "sortRank": 15117,
     "family": "Delirious Masks of the Sacred Lord",
-    "order": 454
+    "order": 458
   },
   {
     "id": "delirious-demeanor-of-the-sacred-lord",
@@ -4967,7 +5011,7 @@
     "image": "/images/materials/delirious-demeanor-of-the-sacred-lord.png",
     "sortRank": 15117,
     "family": "Delirious Masks of the Sacred Lord",
-    "order": 455
+    "order": 459
   },
   {
     "id": "delirious-desolation-of-the-sacred-lord",
@@ -4978,7 +5022,7 @@
     "image": "/images/materials/delirious-desolation-of-the-sacred-lord.png",
     "sortRank": 15117,
     "family": "Delirious Masks of the Sacred Lord",
-    "order": 456
+    "order": 460
   },
   {
     "id": "delirious-decadence-of-the-sacred-lord",
@@ -4989,7 +5033,7 @@
     "image": "/images/materials/delirious-decadence-of-the-sacred-lord.png",
     "sortRank": 15117,
     "family": "Delirious Masks of the Sacred Lord",
-    "order": 457
+    "order": 461
   },
   {
     "id": "night-wind-s-mystic-revelation",
@@ -5000,7 +5044,7 @@
     "image": "/images/materials/night-wind-s-mystic-revelation.png",
     "sortRank": 15118,
     "family": "Night-Wind's Mystics",
-    "order": 458
+    "order": 462
   },
   {
     "id": "night-wind-s-mystic-augury",
@@ -5011,7 +5055,7 @@
     "image": "/images/materials/night-wind-s-mystic-augury.png",
     "sortRank": 15118,
     "family": "Night-Wind's Mystics",
-    "order": 459
+    "order": 463
   },
   {
     "id": "night-wind-s-mystic-premonition",
@@ -5022,7 +5066,7 @@
     "image": "/images/materials/night-wind-s-mystic-premonition.png",
     "sortRank": 15118,
     "family": "Night-Wind's Mystics",
-    "order": 460
+    "order": 464
   },
   {
     "id": "night-wind-s-mystic-consideration",
@@ -5033,7 +5077,7 @@
     "image": "/images/materials/night-wind-s-mystic-consideration.png",
     "sortRank": 15118,
     "family": "Night-Wind's Mystics",
-    "order": 461
+    "order": 465
   },
   {
     "id": "artful-device-wish",
@@ -5044,7 +5088,7 @@
     "image": "/images/materials/artful-device-wish.png",
     "sortRank": 15119,
     "family": "Artful Devices",
-    "order": 462
+    "order": 466
   },
   {
     "id": "artful-device-inheritance",
@@ -5055,7 +5099,7 @@
     "image": "/images/materials/artful-device-inheritance.png",
     "sortRank": 15119,
     "family": "Artful Devices",
-    "order": 463
+    "order": 467
   },
   {
     "id": "artful-device-replica",
@@ -5066,7 +5110,7 @@
     "image": "/images/materials/artful-device-replica.png",
     "sortRank": 15119,
     "family": "Artful Devices",
-    "order": 464
+    "order": 468
   },
   {
     "id": "artful-device-fragment",
@@ -5077,7 +5121,7 @@
     "image": "/images/materials/artful-device-fragment.png",
     "sortRank": 15119,
     "family": "Artful Devices",
-    "order": 465
+    "order": 469
   },
   {
     "id": "blaze-of-long-night-flint",
@@ -5088,7 +5132,7 @@
     "image": "/images/materials/blaze-of-long-night-flint.png",
     "sortRank": 15120,
     "family": "Long Night Flints",
-    "order": 466
+    "order": 470
   },
   {
     "id": "flare-of-long-night-flint",
@@ -5099,7 +5143,7 @@
     "image": "/images/materials/flare-of-long-night-flint.png",
     "sortRank": 15120,
     "family": "Long Night Flints",
-    "order": 467
+    "order": 471
   },
   {
     "id": "afterglow-of-long-night-flint",
@@ -5110,7 +5154,7 @@
     "image": "/images/materials/afterglow-of-long-night-flint.png",
     "sortRank": 15120,
     "family": "Long Night Flints",
-    "order": 468
+    "order": 472
   },
   {
     "id": "ember-of-long-night-flint",
@@ -5121,7 +5165,7 @@
     "image": "/images/materials/ember-of-long-night-flint.png",
     "sortRank": 15120,
     "family": "Long Night Flints",
-    "order": 469
+    "order": 473
   },
   {
     "id": "aureate-radiance-of-the-far-north-scions",
@@ -5132,7 +5176,7 @@
     "image": "/images/materials/aureate-radiance-of-the-far-north-scions.png",
     "sortRank": 15121,
     "family": "The Far-North Scions",
-    "order": 470
+    "order": 474
   },
   {
     "id": "oblation-of-the-far-north-scions",
@@ -5143,7 +5187,7 @@
     "image": "/images/materials/oblation-of-the-far-north-scions.png",
     "sortRank": 15121,
     "family": "The Far-North Scions",
-    "order": 471
+    "order": 475
   },
   {
     "id": "unyielding-delusion-of-the-far-north-scions",
@@ -5154,7 +5198,7 @@
     "image": "/images/materials/unyielding-delusion-of-the-far-north-scions.png",
     "sortRank": 15121,
     "family": "The Far-North Scions",
-    "order": 472
+    "order": 476
   },
   {
     "id": "sundered-glory-of-the-far-north-scions",
@@ -5165,7 +5209,7 @@
     "image": "/images/materials/sundered-glory-of-the-far-north-scions.png",
     "sortRank": 15121,
     "family": "The Far-North Scions",
-    "order": 473
+    "order": 477
   },
   {
     "id": "triumph-of-the-pale-star-army",
@@ -5176,7 +5220,7 @@
     "image": "/images/materials/triumph-of-the-pale-star-army.png",
     "sortRank": 15122,
     "family": "Pale Star Army",
-    "order": 474
+    "order": 478
   },
   {
     "id": "clarion-of-the-pale-star-army",
@@ -5187,7 +5231,7 @@
     "image": "/images/materials/clarion-of-the-pale-star-army.png",
     "sortRank": 15122,
     "family": "Pale Star Army",
-    "order": 475
+    "order": 479
   },
   {
     "id": "muster-of-the-pale-star-army",
@@ -5198,7 +5242,7 @@
     "image": "/images/materials/muster-of-the-pale-star-army.png",
     "sortRank": 15122,
     "family": "Pale Star Army",
-    "order": 476
+    "order": 480
   },
   {
     "id": "rise-of-the-pale-star-army",
@@ -5209,7 +5253,7 @@
     "image": "/images/materials/rise-of-the-pale-star-army.png",
     "sortRank": 15122,
     "family": "Pale Star Army",
-    "order": 477
+    "order": 481
   },
   {
     "id": "revelry-of-the-cellared-spiritual-nectar",
@@ -5220,7 +5264,7 @@
     "image": "/images/materials/revelry-of-the-cellared-spiritual-nectar.png",
     "sortRank": 15123,
     "family": "Cellared Spiritual Nectar",
-    "order": 478
+    "order": 482
   },
   {
     "id": "exhilaration-of-the-cellared-spiritual-nectar",
@@ -5231,7 +5275,7 @@
     "image": "/images/materials/exhilaration-of-the-cellared-spiritual-nectar.png",
     "sortRank": 15123,
     "family": "Cellared Spiritual Nectar",
-    "order": 479
+    "order": 483
   },
   {
     "id": "intoxication-of-the-cellared-spiritual-nectar",
@@ -5242,7 +5286,7 @@
     "image": "/images/materials/intoxication-of-the-cellared-spiritual-nectar.png",
     "sortRank": 15123,
     "family": "Cellared Spiritual Nectar",
-    "order": 480
+    "order": 484
   },
   {
     "id": "measured-pour-of-the-cellared-spiritual-nectar",
@@ -5253,7 +5297,7 @@
     "image": "/images/materials/measured-pour-of-the-cellared-spiritual-nectar.png",
     "sortRank": 15123,
     "family": "Cellared Spiritual Nectar",
-    "order": 481
+    "order": 485
   },
   {
     "id": "the-frost-emperor-s-farewell",
@@ -5264,7 +5308,7 @@
     "image": "/images/materials/the-frost-emperor-s-farewell.png",
     "sortRank": 15124,
     "family": "The Frost Emperor",
-    "order": 482
+    "order": 486
   },
   {
     "id": "the-frost-emperor-s-lament",
@@ -5275,7 +5319,7 @@
     "image": "/images/materials/the-frost-emperor-s-lament.png",
     "sortRank": 15124,
     "family": "The Frost Emperor",
-    "order": 483
+    "order": 487
   },
   {
     "id": "the-frost-emperor-s-ceremony",
@@ -5286,7 +5330,7 @@
     "image": "/images/materials/the-frost-emperor-s-ceremony.png",
     "sortRank": 15124,
     "family": "The Frost Emperor",
-    "order": 484
+    "order": 488
   },
   {
     "id": "the-frost-emperor-s-revival",
@@ -5297,6 +5341,6 @@
     "image": "/images/materials/the-frost-emperor-s-revival.png",
     "sortRank": 15124,
     "family": "The Frost Emperor",
-    "order": 485
+    "order": 489
   }
 ]
