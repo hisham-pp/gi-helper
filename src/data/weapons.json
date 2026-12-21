@@ -624,6 +624,19 @@
     "passive": "Essence of Falsity"
   },
   {
+    "id": "silverdawn",
+    "key": "Silverdawn",
+    "name": "Silverdawn",
+    "rarity": 5,
+    "type": "bow",
+    "atk": 674,
+    "substat": {
+      "name": "CRIT DMG",
+      "value": "44.1%"
+    },
+    "passive": "White Star Overture"
+  },
+  {
     "id": "silvershower-heartstrings",
     "key": "SilvershowerHeartstrings",
     "name": "Silvershower Heartstrings",
@@ -895,6 +908,19 @@
       "value": "88.2%"
     },
     "passive": "Aeon Wave"
+  },
+  {
+    "id": "torrents-of-spring",
+    "key": "TorrentsOfSpring",
+    "name": "Torrents of Spring",
+    "rarity": 5,
+    "type": "claymore",
+    "atk": 741,
+    "substat": {
+      "name": "ATK",
+      "value": "16.5%"
+    },
+    "passive": "Wavebreaking Thunder"
   },
   {
     "id": "tulaytullah-s-remembrance",
@@ -1181,6 +1207,19 @@
       "value": "27.6%"
     },
     "passive": "Repentance and Redemption"
+  },
+  {
+    "id": "blazing-lionfang",
+    "key": "BlazingLionfang",
+    "name": "Blazing Lionfang",
+    "rarity": 4,
+    "type": "claymore",
+    "atk": 510,
+    "substat": {
+      "name": "Energy Recharge",
+      "value": "45.9%"
+    },
+    "passive": "Song of Our Covenant"
   },
   {
     "id": "breezeborne-refrain",

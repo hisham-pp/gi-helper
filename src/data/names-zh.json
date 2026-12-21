@@ -17,6 +17,8 @@
   "disenchantment-in-deep-shadow": "影中沉凝的幻灭",
   "echoes-of-an-offering": "来歆余响",
   "emblem-of-severed-fate": "绝缘之旗印",
+  "empyrean-sojourn": "遥天奉翠华引",
+  "epochal-advent": "肇史之遗",
   "finale-of-the-deep-galleries": "深廊终曲",
   "flower-of-paradise-lost": "乐园遗落之花",
   "fragment-of-harmonic-whimsy": "谐律异想断章",
@@ -177,6 +179,20 @@
    "sands": "雷云之笼",
    "goblet": "绯花之壶",
    "circlet": "华饰之兜"
+  },
+  "empyrean-sojourn": {
+   "flower": "尘露一捻",
+   "plume": "清溪拾羽",
+   "sands": "玉漏眠迟",
+   "goblet": "韶景倾杯",
+   "circlet": "晴云选冠"
+  },
+  "epochal-advent": {
+   "flower": "恩典之华",
+   "plume": "承命之翎",
+   "sands": "含信之晷",
+   "goblet": "坚贞之盏",
+   "circlet": "公义之冕"
   },
   "finale-of-the-deep-galleries": {
    "flower": "深廊的回奏之歌",
@@ -500,6 +516,7 @@
   "aloy": "埃洛伊",
   "alyosha": "阿罗夏",
   "amber": "安柏",
+  "anastasya": "安娜丝塔夏",
   "arataki-itto": "荒泷一斗",
   "arlecchino": "阿蕾奇诺",
   "baizhu": "白术",
@@ -518,6 +535,7 @@
   "columbina": "哥伦比娅",
   "cyno": "赛诺",
   "dahlia": "塔利雅",
+  "danica": "达妮卡",
   "dehya": "迪希雅",
   "diluc": "迪卢克",
   "diona": "迪奥娜",

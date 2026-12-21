@@ -115,6 +115,20 @@
     }
   },
   {
+    "id": "anastasya",
+    "key": "Anastasya",
+    "name": "Anastasya",
+    "title": "Frostcrown Revival",
+    "rarity": 5,
+    "element": "Cryo",
+    "weaponType": "bow",
+    "region": "Snezhnaya",
+    "talentBoosts": {
+      "c3": "burst",
+      "c5": "skill"
+    }
+  },
+  {
     "id": "arataki-itto",
     "key": "AratakiItto",
     "name": "Arataki Itto",
@@ -361,6 +375,20 @@
     "element": "Hydro",
     "weaponType": "sword",
     "region": "Mondstadt",
+    "talentBoosts": {
+      "c3": "burst",
+      "c5": "skill"
+    }
+  },
+  {
+    "id": "danica",
+    "key": "Danica",
+    "name": "Danica",
+    "title": "Winter Palace's Attendant Shadow",
+    "rarity": 5,
+    "element": "Electro",
+    "weaponType": "claymore",
+    "region": "Snezhnaya",
     "talentBoosts": {
       "c3": "burst",
       "c5": "skill"

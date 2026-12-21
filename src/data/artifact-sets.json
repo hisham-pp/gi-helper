@@ -321,6 +321,46 @@
     }
   },
   {
+    "id": "empyrean-sojourn",
+    "key": "EmpyreanSojourn",
+    "name": "Empyrean Sojourn",
+    "rarities": [
+      4,
+      5
+    ],
+    "pieces": {
+      "flower": "Blossom of the Ephemeral Dawn",
+      "plume": "Plume of the Crystal Rill",
+      "sands": "Sundial of the Lingering Hours",
+      "goblet": "Goblet of Vernal Splendor",
+      "circlet": "Circlet of the Sunlit Firmament"
+    },
+    "bonuses": {
+      "2": "Energy Recharge +20%.",
+      "4": "Increases the equipping character's Elemental Skill and Elemental Burst DMG by 25%.\nThis may gain completely new blessings once the Xiao Lanterns rise high in the sky once more..."
+    }
+  },
+  {
+    "id": "epochal-advent",
+    "key": "EpochalAdvent",
+    "name": "Epochal Advent",
+    "rarities": [
+      4,
+      5
+    ],
+    "pieces": {
+      "flower": "Blossom of Grace",
+      "plume": "Pinion of Ordained Duty",
+      "sands": "Sundial of the Everfaithful",
+      "goblet": "Chalice of Steadfastness",
+      "circlet": "Crown of Righteousness"
+    },
+    "bonuses": {
+      "2": "ATK +18%.",
+      "4": "The equipping character gains 1 Starspark when they use an Elemental Skill, Elemental Burst, or perform a Normal Attack. Up to 2 Starsparks can be held at once. The equipping character gains Undying Radiance while holding at least 1 Starspark. This effect increases the CRIT Rate of their Cryo DMG by 20%, with an additional 20% CRIT Rate if that DMG is Stellar Glimmer reaction DMG. The equipping character loses 1 Starspark every 3s while on the field. Undying Radiance ends when all Starsparks are extinguished."
+    }
+  },
+  {
     "id": "finale-of-the-deep-galleries",
     "key": "FinaleOfTheDeepGalleries",
     "name": "Finale of the Deep Galleries",
