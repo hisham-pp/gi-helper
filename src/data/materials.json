@@ -2228,8 +2228,8 @@
     "rarity": 5,
     "image": "/images/materials/effulgent-illusion-s-armor.png",
     "sortRank": 11101,
-    "order": 206,
-    "family": "Matrix of Eternally Transcendent Algorithms Materials"
+    "family": "Matrix of Eternally Transcendent Algorithms Materials",
+    "order": 206
   },
   {
     "id": "effulgent-illusion-s-crown",
@@ -2239,8 +2239,8 @@
     "rarity": 5,
     "image": "/images/materials/effulgent-illusion-s-crown.png",
     "sortRank": 11101,
-    "order": 207,
-    "family": "Matrix of Eternally Transcendent Algorithms Materials"
+    "family": "Matrix of Eternally Transcendent Algorithms Materials",
+    "order": 207
   },
   {
     "id": "effulgent-illusion-s-essence",
@@ -2250,8 +2250,8 @@
     "rarity": 5,
     "image": "/images/materials/effulgent-illusion-s-essence.png",
     "sortRank": 11101,
-    "order": 208,
-    "family": "Matrix of Eternally Transcendent Algorithms Materials"
+    "family": "Matrix of Eternally Transcendent Algorithms Materials",
+    "order": 208
   },
   {
     "id": "elixir-of-the-heretic",
@@ -2689,8 +2689,8 @@
     "rarity": 4,
     "image": "/images/materials/damaged-flint.png",
     "sortRank": 11101,
-    "order": 248,
-    "family": "Normal Boss Drops"
+    "family": "Normal Boss Drops",
+    "order": 248
   },
   {
     "id": "dew-of-repudiation",
